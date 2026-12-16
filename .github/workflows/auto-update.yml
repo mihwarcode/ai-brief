@@ -40,3 +40,24 @@ jobs:
             git commit -m "chore(agent): auto-update verified AI news [skip ci]"
             git push
           fi
+
+      - name: Check Firebase service account secret
+        id: check_firebase_secret
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -n "$FIREBASE_SERVICE_ACCOUNT" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "FIREBASE_SERVICE_ACCOUNT secret is not set yet; skipping Firebase Hosting deploy."
+          fi
+
+      - name: Deploy updated site to Firebase Hosting
+        if: steps.check_firebase_secret.outputs.enabled == 'true'
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: '${{ secrets.GITHUB_TOKEN }}'
+          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT }}'
+          channelId: live
+          projectId: ai-brief-mihwarcode
