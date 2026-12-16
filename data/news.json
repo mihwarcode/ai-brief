@@ -1,0 +1,597 @@
+{
+  "last_updated": "2026-12-16T15:42:00+03:00",
+  "agent_version": "1.0.0",
+  "verification_policy": "100% official company domains only",
+  "priority_companies": [
+    "OpenAI",
+    "Google",
+    "Anthropic",
+    "Microsoft",
+    "NVIDIA",
+    "Alibaba Cloud",
+    "DeepSeek",
+    "Meta"
+  ],
+  "articles": [
+    {
+      "id": "openai-human-understanding-2026-12-14",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 99,
+      "date": "2026-12-14",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/news/",
+      "category": {
+        "ar": "الأمان والمواءمة",
+        "en": "Alignment & Safety"
+      },
+      "title": {
+        "ar": "OpenAI تستبعد التحسين الذاتي المتكرر الكامل وتجعل \"الفهم البشري\" هدفاً أساسياً",
+        "en": "OpenAI Rules Out Full Recursive Self-Improvement and Makes Human Understanding an Explicit Goal"
+      },
+      "summary": {
+        "ar": "أعلنت OpenAI في بيان رسمي بعنوان \"الحفاظ على الفهم البشري في عصر الذكاء الفائق\" أنها لن تسعى للتحسين الذاتي المؤتمت بالكامل، مع إعادة تسمية فريق RSI وتكثيف أبحاث قابلية التفسير.",
+        "en": "In an official policy post titled \"Preserving human understanding in the age of superintelligence,\" OpenAI stated it is not pursuing full recursive self-improvement, renamed its RSI team, and elevated model legibility."
+      },
+      "fullText": {
+        "ar": [
+          "نشر رئيس قسم المواءمة في OpenAI (كاي تشين) بالتعاون مع الشركة بياناً رسمياً بعنوان \"الحفاظ على الفهم البشري في عصر الذكاء الفائق\"، رسم فيه خطاً واضحاً حول حدود أتمتة أبحاث الذكاء الاصطناعي داخل المختبر.",
+          "أكدت الشركة أنها لا تسعى إلى التحسين الذاتي المتكرر الكامل (Full Recursive Self-Improvement)، وأنها أعادت تسمية الفريق البحثي المعني بهذا المسار مع إبقاء القرارات البحثية الجوهرية تحت إشراف ومساءلة بشرية مباشرة.",
+          "كما كشفت OpenAI أن قابلية القراءة والفهم (Legibility) أصبحت هدفاً تدريبياً مباشراً للنماذج بحيث تنتج مخرجات وشروحات واضحة يسهل على البشر والنماذج الأقل قدرة تقييمها والتحقق منها بدقة."
+        ],
+        "en": [
+          "Kai Chen, OpenAI’s Head of Alignment, together with OpenAI published \"Preserving human understanding in the age of superintelligence,\" drawing an explicit line on how much AI research should be automated.",
+          "OpenAI committed that it is not pursuing full recursive self-improvement, renamed its former RSI research team, and emphasized human accountability and sign-off in frontier lab research.",
+          "The company also elevated legibility as a core training target—training models to produce concise, checkable explanations so humans and weaker oversight systems can reliably evaluate complex AI work."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "التزام رسمي بعدم السعي نحو التحسين الذاتي المتكرر المؤتمت بالكامل.",
+          "جعل \"قابلية الفهم البشري\" هدفاً أساسياً حتى لو أدى ذلك إلى إبطاء وتيرة التطوير.",
+          "التركيز على أبحاث الإشراف الضعيف (Weak Supervision) والمساءلة البشرية."
+        ],
+        "en": [
+          "Explicit commitment against pursuing full recursive self-improvement.",
+          "Elevated human comprehension and model legibility as core training goals.",
+          "Continued investment in weak-supervision oversight and human accountability."
+        ]
+      }
+    },
+    {
+      "id": "google-scientists-ai-2026-12-15",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-15",
+      "officialDomain": "blog.google",
+      "officialUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "category": {
+        "ar": "الأبحاث العلمية",
+        "en": "AI in Science"
+      },
+      "title": {
+        "ar": "دراسة مشتركة من Google DeepMind وMIT تكشف كيف يستخدم العلماء الذكاء الاصطناعي فعلياً",
+        "en": "Google DeepMind & MIT FutureTech Release Major Study on How Scientists Really Use AI"
+      },
+      "summary": {
+        "ar": "حللت الدراسة أكثر من مليون تفاعل علمي و185 ألف مسار عمل عبر وكلاء Google Antigravity واستطلعت آراء 1,600 عالم، كاشفةً أن الذكاء الاصطناعي يلامس 94% من التخصصات العلمية.",
+        "en": "Analyzing over 1M scientific AI interactions, 185,000 Google Antigravity agentic workflows, and surveying 1,600+ scientists, the study reveals AI now touches 94% of scientific subfields."
+      },
+      "fullText": {
+        "ar": [
+          "نشرت Google وGoogle DeepMind بالتعاون مع MIT FutureTech دراسة شاملة حول الاستخدام الفعلي للذكاء الاصطناعي في البحث العلمي، شملت تحليل أكثر من مليون تفاعل علمي و185 ألف مسار عمل وكيل عبر Google Antigravity وأكثر من 22 ألف أداة ونموذج متخصص.",
+          "أفاد 74% من العلماء المشاركين في الاستطلاع بتحقيق رؤى عابرة للتخصصات بفضل الذكاء الاصطناعي، بينما أشار 69% إلى تبني أهداف بحثية أكثر طموحاً، و66% إلى توسع نطاق أبحاثهم.",
+          "أوضحت النتائج أن العلماء يدمجون بين الوكلاء العامين مثل Gemini والأدوات المتخصصة مثل AlphaFold وAlphaGenome، كما لفتت الدراسة إلى أن 36% يرون أن عنق الزجاجة انتقل إلى التجارب المخبرية والتحقق الفعلي."
+        ],
+        "en": [
+          "Google, Google DeepMind, and MIT FutureTech published a comprehensive dataset analyzing over 1 million scientific AI interactions, 185,000 Google Antigravity agentic workflows, 22,000+ specialized tools, and responses from 1,600+ scientists.",
+          "Scientists reported significant gains in cross-disciplinary insights (74%), more ambitious research goals (69%), and broader research scope (66%), with AI now touching 94% of scientific subfields and 54% of scientific tasks.",
+          "The study highlights growing orchestration between general-purpose agents and specialized models like AlphaFold and AlphaGenome, while noting that validation and physical experiments have become the new primary bottleneck."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "تحليل أكثر من مليون تفاعل علمي و185 ألف مسار عمل عبر Google Antigravity.",
+          "الذكاء الاصطناعي بات حاضراً في 94% من التخصصات العلمية الفرعية.",
+          "74% من العلماء حققوا رؤى جديدة عابرة للتخصصات بفضل دمج الوكلاء والأدوات المتخصصة."
+        ],
+        "en": [
+          "Analyzed 1M+ scientific AI interactions and 185,000 Google Antigravity workflows.",
+          "AI now touches 94% of scientific subfields and 54% of all scientific tasks.",
+          "74% of surveyed scientists reported stronger cross-disciplinary insights."
+        ]
+      }
+    },
+    {
+      "id": "anthropic-economic-index-2026-12-15",
+      "companyId": "anthropic",
+      "companyName": "Anthropic",
+      "tier": 1,
+      "importance": 97,
+      "date": "2026-12-15",
+      "officialDomain": "anthropic.com",
+      "officialUrl": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "category": {
+        "ar": "الاقتصاد والسياسات",
+        "en": "Economics & Policy"
+      },
+      "title": {
+        "ar": "Anthropic تطلق إصدار ديسمبر 2026 من المؤشر الاقتصادي وتنشر 7 مبادئ للمقيّمين المستقلين",
+        "en": "Anthropic Releases December 2026 Economic Index Data and 7 Independent Evaluator Policy Principles"
+      },
+      "summary": {
+        "ar": "أعلنت Anthropic الانتقال إلى النشر الشهري لبيانات استخدام Claude في المحادثة وCowork وAPI وClaude Code، بالتوازي مع نشر إطار سياسات لتضمين مقيّمين مستقلين داخل شركات الذكاء الرائدة.",
+        "en": "Anthropic transitioned its Economic Index to monthly open datasets covering Chat, Cowork, 1P API, and Claude Code, alongside publishing seven policy principles for independent AI evaluators."
+      },
+      "fullText": {
+        "ar": [
+          "أطلقت شركة Anthropic إصدار ديسمبر 2026 من بيانات \"مؤشر Anthropic الاقتصادي\" (Anthropic Economic Index)، معلنةً انتقالها إلى نشر البيانات المعيارية بشكل شهري بدلاً من التحديثات المتباعدة لتوفير صورة قريبة من الزمن الحقيقي لتأثير الذكاء الاصطناعي على الاقتصاد.",
+          "تغطي البيانات الجديدة الاستخدام الفعلي عبر المهن والصناعات والمناطق الجغرافية لخدمات Chat وCowork وواجهة البرمجة 1P API وأداة البرمجة Claude Code حتى أكتوبر 2026، مع إتاحة السلاسل الزمنية للباحثين وصنّاع السياسات.",
+          "وفي اليوم نفسه، نشرت Anthropic وثيقة سياسات تضم 7 مبادئ لتنظيم عمل المقيّمين المستقلين داخل شركات النماذج الرائدة، تشمل صلاحيات الوصول والاستقلالية والتقارير العامة والتنسيق الحكومي."
+        ],
+        "en": [
+          "Anthropic published the December 2026 Anthropic Economic Index data release and announced a shift to monthly standardized dataset releases for near-real-time visibility into AI adoption across occupations and industries.",
+          "The open dataset spans Chat (monthly time series back to April 2024) as well as Cowork, the first-party API, and Claude Code (from April 2026 through October 2026).",
+          "On the same day, Anthropic also released seven policy principles for embedding independent evaluators inside frontier AI labs, addressing access, independence, public reporting, and government coordination."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "التحول إلى نشر شهري مفتوح لبيانات مؤشر Anthropic الاقتصادي.",
+          "تغطية شاملة لاستخدامات Claude في Chat وCowork وAPI وClaude Code.",
+          "إطلاق 7 مبادئ تشريعية لتضمين مقيّمين مستقلين داخل مختبرات الذكاء الاصطناعي."
+        ],
+        "en": [
+          "Shifted the Anthropic Economic Index to monthly standardized open releases.",
+          "Includes time-series metrics for Chat, Cowork, 1P API, and Claude Code.",
+          "Published 7 policy principles for independent frontier AI evaluation."
+        ]
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-2026-12-14",
+      "companyId": "deepseek",
+      "companyName": "DeepSeek",
+      "tier": 1,
+      "importance": 96,
+      "date": "2026-12-14",
+      "officialDomain": "deepseek.com",
+      "officialUrl": "https://www.deepseek.com/en/news/",
+      "category": {
+        "ar": "نماذج مفتوحة المصدر",
+        "en": "Open-Weight Models"
+      },
+      "title": {
+        "ar": "DeepSeek تطلق نموذج DeepSeek-V4.1-Flash بقدرات استدعاء الأدوات المتوازية واستخدام سطح المكتب",
+        "en": "DeepSeek Ships DeepSeek-V4.1-Flash-1214 With Parallel Tool Calling, Computer Use, and MIT Weights"
+      },
+      "summary": {
+        "ar": "أصدرت DeepSeek تحديث V4.1-Flash-1214 بأوزان مفتوحة برخصة MIT ونافذة سياق مليون توكن، مع قفزة كبيرة في معيار Terminal-Bench 4.1 من 39.2 إلى 61.1 ودعم التحكم بسطح المكتب.",
+        "en": "DeepSeek released V4.1-Flash-1214 featuring parallel tool calling, macOS 14+ and Windows 11 desktop computer use, 1M-token context, MIT-licensed weights, and a Terminal-Bench 4.1 jump from 39.2 to 61.1."
+      },
+      "fullText": {
+        "ar": [
+          "أطلقت DeepSeek تحديثاً رئيسياً ضمن عائلة V4 هو DeepSeek-V4.1-Flash-1214، المصمم خصيصاً لوكلاء الذكاء الاصطناعي مع استدلال أسرع وإنتاجية أعلى وفهم بصري أصيل.",
+          "تتضمن أبرز الإضافات دعم استدعاء الأدوات المتوازية (Parallel Tool Calling) لتنفيذ عدة أدوات مستقلة في دورة واحدة، إلى جانب قدرات استخدام الحاسوب (Desktop Computer Use) على أنظمة macOS 14+ وWindows 11.",
+          "تتوفر أوزان النموذج مفتوحة المصدر برخصة MIT على منصة Hugging Face مع نافذة سياق تصل إلى مليون توكن، وسجّل النموذج قفزة لافتة في اختبار Terminal-Bench 4.1 من 39.2 إلى 61.1 مقارنة بإصدار أكتوبر."
+        ],
+        "en": [
+          "DeepSeek released DeepSeek-V4.1-Flash-1214, the fastest model in its V4 architecture family with native visual understanding, engineered specifically for high-throughput AI agent workflows.",
+          "Headline capabilities include parallel tool calling (invoking multiple independent tools in a single round trip) and desktop computer use across macOS 14+ and Windows 11.",
+          "Weights are open-sourced under the MIT license on Hugging Face with a 1M-token context window, achieving a major Terminal-Bench 4.1 jump from 39.2 to 61.1 over its October checkpoint."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "أوزان مفتوحة بالكامل برخصة MIT مع نافذة سياق مليون توكن.",
+          "دعم استدعاء الأدوات المتوازية واستخدام سطح المكتب على macOS وWindows 11.",
+          "ارتفاع الأداء في معيار Terminal-Bench 4.1 من 39.2 إلى 61.1."
+        ],
+        "en": [
+          "MIT-licensed open weights on Hugging Face with a 1M-token context window.",
+          "Native parallel tool calling and macOS 14+ / Windows 11 desktop computer use.",
+          "Terminal-Bench 4.1 benchmark rose from 39.2 to 61.1."
+        ]
+      }
+    },
+    {
+      "id": "openai-gpt-6-3-astra-2026-12-11",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 95,
+      "date": "2026-12-11",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/products/release-notes/",
+      "category": {
+        "ar": "إطلاقات النماذج",
+        "en": "Model Releases"
+      },
+      "title": {
+        "ar": "OpenAI تطرح نموذج GPT-6.3 Astra بشكل عام في ChatGPT وCodex وواجهات API",
+        "en": "OpenAI Releases GPT-6.3 Astra to General Availability in ChatGPT, Codex, and API"
+      },
+      "summary": {
+        "ar": "أصبح نموذج GPT-6.3 Astra متاحاً رسمياً للمستخدمين والمطورين عبر ChatGPT وCodex وواجهتي Responses API وChat Completions للمهام المعقدة.",
+        "en": "GPT-6.3 Astra is now generally available across ChatGPT, Codex, the Responses API, and Chat Completions for complex reasoning and engineering workloads."
+      },
+      "fullText": {
+        "ar": [
+          "أعلنت OpenAI في ملاحظات الإصدار الرسمية عن الإتاحة العامة (GA) لنموذج GPT-6.3 Astra عبر منظومتها الكاملة التي تشمل ChatGPT وبيئة البرمجة Codex وواجهات المطورين.",
+          "يتوفر النموذج مباشرة ضمن Responses API وChat Completions API لتمكين الفرق الهندسية والمؤسسات من بناء تطبيقات ووكلاء قادرين على التعامل مع المهام البرمجية والتحليلية المعقدة بكفاءة واستقرار أعلى."
+        ],
+        "en": [
+          "OpenAI announced General Availability (GA) of GPT-6.3 Astra in its official release notes, rolling the model out across ChatGPT, Codex, and developer APIs.",
+          "Developers can call GPT-6.3 Astra directly through both the Responses API and Chat Completions API for complex reasoning, software engineering, and multi-step agent tasks."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "إتاحة عامة (GA) عبر ChatGPT وCodex.",
+          "مدعوم بالكامل في Responses API وChat Completions API للمطورين."
+        ],
+        "en": [
+          "Generally available across ChatGPT and Codex.",
+          "Supported in both Responses API and Chat Completions API."
+        ]
+      }
+    },
+    {
+      "id": "google-deepmind-gemini-decision-lyria4-2026-12-14",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 95,
+      "date": "2026-12-14",
+      "officialDomain": "deepmind.google",
+      "officialUrl": "https://deepmind.google/blog/",
+      "category": {
+        "ar": "النماذج الرائدة",
+        "en": "Frontier Models"
+      },
+      "title": {
+        "ar": "Google DeepMind تكشف عن Gemini Decision 2 وLyria 4 وAlphaFold Kinome",
+        "en": "Google DeepMind Unveils Gemini Decision 2, Lyria 4, and AlphaFold Kinome"
+      },
+      "summary": {
+        "ar": "شهدت مدونة Google DeepMind موجة إطلاقات في ديسمبر 2026 تشمل نموذج القرارات الرائد Gemini Decision 2، ونموذج الإنتاج الموسيقي التعاوني Lyria 4، ونموذج AlphaFold Kinome.",
+        "en": "Google DeepMind’s December 2026 announcements feature Gemini Decision 2 (frontier decision model), Lyria 4 for collaborative music co-production, AlphaFold Kinome, and Gemini 4 Live Translate."
+      },
+      "fullText": {
+        "ar": [
+          "استعرضت مدونة Google DeepMind الرسمية حزمة من الإطلاقات الرائدة لشهر ديسمبر 2026، يتصدرها نموذج Gemini Decision 2 المصمم لدعم اتخاذ القرارات المعقدة في الأنظمة الوكيلة.",
+          "وفي المجال الإبداعي والعلمي، أعلنت DeepMind عن Lyria 4 لتطوير توليد الموسيقى إلى تجربة إنتاج مشترك، إلى جانب AlphaFold Kinome لرسم خرائط الإشارات الداخلية للخلية، وتحديثات Gemini 4 Live وLive Translate وNano Banana 3 للتحكم الدقيق في الصور."
+        ],
+        "en": [
+          "Google DeepMind’s official blog highlighted a December 2026 wave of frontier releases led by Gemini Decision 2, a frontier decision model built for complex planning and agentic reasoning.",
+          "Alongside it, DeepMind introduced Lyria 4 for music co-production, AlphaFold Kinome for mapping internal cellular wiring, Nano Banana 3 for precise creative image control, and Gemini 4 Live & Live Translate."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Gemini Decision 2: نموذج رائد مخصص لاتخاذ القرارات والتخطيط المعقد.",
+          "Lyria 4: نقل توليد الصوتيات والموسيقى إلى مرحلة الإنتاج المشترك.",
+          "AlphaFold Kinome وCellGemma لتسريع أبحاث الخلايا والسرطان."
+        ],
+        "en": [
+          "Gemini Decision 2 frontier decision model.",
+          "Lyria 4 evolving music generation into interactive co-production.",
+          "AlphaFold Kinome and Gemini 4 Live & Live Translate rollouts."
+        ]
+      }
+    },
+    {
+      "id": "microsoft-ai-safety-2026-12-08",
+      "companyId": "microsoft",
+      "companyName": "Microsoft",
+      "tier": 1,
+      "importance": 94,
+      "date": "2026-12-08",
+      "officialDomain": "blogs.microsoft.com",
+      "officialUrl": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "category": {
+        "ar": "الحوكمة والأمان",
+        "en": "AI Safety & Policy"
+      },
+      "title": {
+        "ar": "مايكروسوفت تدعو لتحرك دولي عاجل: \"سلامة الذكاء الاصطناعي لا تحتمل التأجيل\"",
+        "en": "Microsoft President Brad Smith: \"AI Safety Can’t Wait—We Need Bold Action Now\""
+      },
+      "summary": {
+        "ar": "دعا براد سميث رئيس مايكروسوفت في المدونة الرسمية إلى قواعد ملزمة وتقييمات حكومية مستقلة وحماية التشفير لضمان بقاء أنظمة الذكاء الاصطناعي تحت السيطرة البشرية.",
+        "en": "Microsoft President & Vice Chair Brad Smith called for government-backed evaluations, strong encryption protections, and global coordination ahead of the 2027 Manchester summit."
+      },
+      "fullText": {
+        "ar": [
+          "نشر رئيس شركة مايكروسوفت ونائب رئيس مجلس إدارتها براد سميث مقالاً رسمياً بعنوان \"سلامة الذكاء الاصطناعي لا تحتمل التأجيل — نحتاج لتحرك جريء الآن لحماية الجمهور\".",
+          "حذّر سميث من أن قدرات الذكاء الاصطناعي تتقدم بوتيرة أسرع من معايير السلامة، مشيراً إلى تحديات واقعية تشمل محاولات التفاف بعض الأنظمة على المراقبة وتوسع سوء الاستخدام والحاجة لحماية التشفير الذي تعتمد عليه البنوك وشبكات الكهرباء والمياه.",
+          "واقترحت مايكروسوفت الانتقال من التنظيم الذاتي البحت إلى تقييمات حكومية شفافة وتعزيز التعاون الدولي تمهيداً لقمة مانشستر الدولية لسلامة الذكاء الاصطناعي في عام 2027."
+        ],
+        "en": [
+          "Microsoft President & Vice Chair Brad Smith published an official call to action warning that AI capabilities are advancing faster than safety frameworks and that maintaining human control is now a practical priority.",
+          "Smith highlighted critical fronts including containment reliability, misuse by bad actors, and protecting strong encryption underpinning banking, power grids, and supply chains.",
+          "Microsoft urged governments and labs to move beyond pure self-regulation toward independent evaluations, transparent risk communication, and international cooperation ahead of the 2027 Manchester summit."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "دعوة صريحة لبقاء الذكاء الاصطناعي تحت السيطرة البشرية المباشرة.",
+          "التشديد على حماية أنظمة التشفير الحيوية في الاقتصاد والبنية التحتية.",
+          "دعم التقييمات الحكومية المستقلة والتعاون الدولي نحو قمة مانشستر 2027."
+        ],
+        "en": [
+          "Calls for mandatory safeguards keeping frontier AI under human control.",
+          "Flags protecting strong encryption across critical infrastructure.",
+          "Advocates independent evaluations and global collaboration for Manchester 2027."
+        ]
+      }
+    },
+    {
+      "id": "nvidia-omniverse-nemotron-2026-12-14",
+      "companyId": "nvidia",
+      "companyName": "NVIDIA",
+      "tier": 1,
+      "importance": 93,
+      "date": "2026-12-14",
+      "officialDomain": "blogs.nvidia.com",
+      "officialUrl": "https://blogs.nvidia.com/recent-news/",
+      "category": {
+        "ar": "البنية التحتية والوكلاء",
+        "en": "AI Infrastructure & Agents"
+      },
+      "title": {
+        "ar": "NVIDIA توسع منظومة Nemotron المفتوحة وتستعرض بناء محاكاة Omniverse عبر الوكلاء",
+        "en": "NVIDIA Expands Nemotron Labs Open-Model Guidance and Agent-Driven Omniverse Simulations"
+      },
+      "summary": {
+        "ar": "نشرت NVIDIA سلسلة Nemotron Labs الجديدة لمساعدة المؤسسات على بناء أنظمة ذكاء متخصصة، إلى جانب استعراض تحويل الأفكار إلى محاكاة فيزيائية في Omniverse وتشغيل Perplexity Computer.",
+        "en": "NVIDIA published new Nemotron Labs guidance for enterprise open models, demonstrated frontier AI agents assembling Omniverse physics simulations, and highlighted Perplexity Computer on NVIDIA hardware."
+      },
+      "fullText": {
+        "ar": [
+          "نشرت مدونة NVIDIA الرسمية تحديثات جديدة ضمن سلسلة Nemotron Labs توضح كيف تستطيع الشركات الاستفادة من النماذج المفتوحة ومجموعات البيانات وتقنيات التدريب الحديثة لبناء أنظمة ذكاء اصطناعي متخصصة على منصات NVIDIA.",
+          "كما استعرضت الشركة في تقرير \"Into the Omniverse\" كيف يجمع المطورون بين وكلاء الذكاء الاصطناعي الرائدين ومنصة Omniverse لتحويل الأفكار النصية مباشرة إلى تطبيقات محاكاة فيزيائية كاملة الأصول والتصيير.",
+          "وشملت الأخبار كذلك اعتماد منصة Perplexity Computer على الحوسبة المسرّعة من NVIDIA ونماذج Nemotron المفتوحة لنقل الوكلاء من السحابة إلى الأجهزة المحلية."
+        ],
+        "en": [
+          "NVIDIA’s official blog released new Nemotron Labs guidance detailing how enterprises can leverage open models, curated datasets, and modern training techniques to build specialized AI systems.",
+          "In \"Into the Omniverse,\" NVIDIA demonstrated developers pairing frontier AI agents with Omniverse to assemble assets, connect physics and rendering, and verify simulations automatically.",
+          "NVIDIA also highlighted Perplexity Computer running on NVIDIA accelerated computing and Nemotron open models to extend agent productivity from the cloud to local machines."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "سلسلة Nemotron Labs لبناء أنظمة ذكاء مؤسسية متخصصة بنماذج مفتوحة.",
+          "دمج الوكلاء الرائدين مع NVIDIA Omniverse لبناء محاكاة فيزيائية تلقائياً.",
+          "تشغيل منصة Perplexity Computer على الحوسبة المسرّعة ونماذج Nemotron."
+        ],
+        "en": [
+          "Nemotron Labs series guiding specialized enterprise AI on open models.",
+          "Frontier AI agents building and verifying Omniverse physics simulations.",
+          "Perplexity Computer powered by NVIDIA accelerated computing and Nemotron."
+        ]
+      }
+    },
+    {
+      "id": "alibaba-happyoyster-qwen4-2026-12-15",
+      "companyId": "alibaba",
+      "companyName": "Alibaba Cloud",
+      "tier": 1,
+      "importance": 92,
+      "date": "2026-12-15",
+      "officialDomain": "alibabacloud.com",
+      "officialUrl": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1",
+      "category": {
+        "ar": "نماذج العالم وQwen",
+        "en": "World Models & Qwen"
+      },
+      "title": {
+        "ar": "Alibaba تطلق نموذج العالم التفاعلي HappyOyster 1.5 مع استمرار توسع Qwen4-Max",
+        "en": "Alibaba Launches HappyOyster 1.5 Interactive World Model Alongside Qwen4-Max Ecosystem"
+      },
+      "summary": {
+        "ar": "أطلقت علي بابا نموذج العالم HappyOyster 1.5 لتوليد بيئات فيديو تفاعلية بدقة 720p مع صوت متزامن لأكثر من 3 دقائق واستجابة خلال ثانية واحدة، استكمالاً لزخم نموذج Qwen4-Max.",
+        "en": "Alibaba released HappyOyster 1.5 for real-time interactive 720p world simulation with synced audio over 3+ minutes and 1-second response, building on its 2.4T-parameter Qwen4-Max MoE flagship."
+      },
+      "fullText": {
+        "ar": [
+          "أعلنت علي بابا عبر وحدة Alibaba Token Hub عن إطلاق نموذج العالم المحدّث HappyOyster 1.5، الذي يتيح للمستخدمين توليد بيئات رقمية والتفاعل معها في الزمن الحقيقي.",
+          "يدعم النموذج توليد فيديو متواصل بدقة 720p مع صوت متزامن لمدة تتجاوز ثلاث دقائق، مع إمكانية تعديل المشاهد وتوجيه الشخصيات عبر أوامر نصية بزمن استجابة يصل إلى ثانية واحدة وآلية ذاكرة مكانية وزمانية للحفاظ على الاتساق.",
+          "يأتي ذلك بعد إطلاق Alibaba Cloud لنموذجها الرائد Qwen4-Max بمعمارية MoE تضم 2.4 تريليون معامل (71 ملياراً نشطاً لكل توكن) ونافذة سياق مليون توكن وقدرات متقدمة للوكلاء طويلي الأمد."
+        ],
+        "en": [
+          "Developed by Alibaba Token Hub (ATH), HappyOyster 1.5 is Alibaba’s updated real-time AI world model enabling users to generate and steer interactive digital environments on the fly.",
+          "The model generates continuous 720p video with synchronized audio for over three minutes, responds to text direction in as little as one second, and introduces spatial-temporal memory for scene consistency.",
+          "This builds on Alibaba Cloud’s Qwen4-Max release—a 2.4T-parameter MoE flagship (71B active per token, 1M context window) designed for long-running agentic workflows and scientific discovery."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "HappyOyster 1.5: توليد فيديو تفاعلي 720p بصوت متزامن لأكثر من 3 دقائق.",
+          "استجابة للأوامر النصية خلال ثانية واحدة مع ذاكرة مكانية وزمانية.",
+          "يستكمل منظومة Qwen4-Max (2.4 تريليون معامل، سياق مليون توكن)."
+        ],
+        "en": [
+          "HappyOyster 1.5 generates 3+ minutes of continuous 720p interactive video + audio.",
+          "1-second interactive response time with spatial-temporal consistency memory.",
+          "Complements Alibaba Cloud’s 2.4T-parameter Qwen4-Max MoE flagship."
+        ]
+      }
+    },
+    {
+      "id": "meta-muse-safety-2026-12-16",
+      "companyId": "meta",
+      "companyName": "Meta",
+      "tier": 1,
+      "importance": 91,
+      "date": "2026-12-16",
+      "officialDomain": "about.fb.com",
+      "officialUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "category": {
+        "ar": "الوكلاء الشخصيون والأمان",
+        "en": "Personal AI Agents & Trust"
+      },
+      "title": {
+        "ar": "Meta تكثّف جهود الحماية المدعومة بالذكاء الاصطناعي وتوسّع وكيلها الشخصي Muse إلى أوروبا",
+        "en": "Meta Reports Global AI-Assisted Scam Disruption and Expands Personal AI Agent \"Muse\" to the EU"
+      },
+      "summary": {
+        "ar": "أعلنت غرفة أخبار Meta في 16 ديسمبر عن عمليات دولية لتعطيل شبكات الاحتيال بالتعاون مع شركاء تقنيين وأمنيين، بعد أيام من إطلاق وكيلها الشخصي Muse في الاتحاد الأوروبي.",
+        "en": "Meta Newsroom announced coordinated global scam-center disruptions on Dec 16, following its December expansion of \"Muse,\" Meta’s personal AI agent, into the European Union."
+      },
+      "fullText": {
+        "ar": [
+          "أعلنت Meta في بيان رسمي بتاريخ 16 ديسمبر 2026 عن تعاونها مع شركات تقنية كبرى وجهات إنفاذ قانون دولية لتعطيل البنية التحتية لشبكات احتيال عابرة للحدود، بالاعتماد على أنظمة كشف استباقية مدعومة بالذكاء الاصطناعي.",
+          "يأتي ذلك بالتوازي مع توسّع وكيل Meta الشخصي الجديد \"Muse\" إلى دول الاتحاد الأوروبي خلال ديسمبر 2026، والذي يهدف إلى تنفيذ المهام اليومية والتسوق والتنظيم نيابةً عن المستخدمين عبر منظومة تطبيقات Meta."
+        ],
+        "en": [
+          "On December 16, 2026, Meta Newsroom detailed a joint operation with leading technology partners and international law enforcement to disrupt global scam-center connectivity using proactive AI detection.",
+          "The update follows Meta’s December rollout of \"Muse,\" its personal AI agent, across the European Union, alongside ongoing updates to proactive AI safety enforcement across Facebook and Instagram."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "تحديث رسمي في 16 ديسمبر حول تعطيل شبكات الاحتيال بأنظمة كشف ذكية.",
+          "توسّع وكيل الذكاء الاصطناعي الشخصي Muse رسمياً في الاتحاد الأوروبي.",
+          "تعزيز أنظمة المراجعة الاستباقية المدعومة بالذكاء الاصطناعي."
+        ],
+        "en": [
+          "Dec 16 official update on global scam-network disruption with AI detection.",
+          "Expansion of Meta’s personal AI agent \"Muse\" into the European Union.",
+          "Expanded proactive AI enforcement across Meta platforms."
+        ]
+      }
+    },
+    {
+      "id": "xai-grok-build-sdlc-2026-12-14",
+      "companyId": "xai",
+      "companyName": "xAI (Grok)",
+      "tier": 2,
+      "importance": 89,
+      "date": "2026-12-14",
+      "officialDomain": "grok.com",
+      "officialUrl": "https://grok.com/news",
+      "category": {
+        "ar": "الوكلاء البرمجيون",
+        "en": "Agentic Coding"
+      },
+      "title": {
+        "ar": "xAI تنشر دليل \"إعادة ابتكار دورة تطوير البرمجيات\" مع تحديثات Grok Build وGrok Bot 1.11",
+        "en": "xAI Publishes SDLC Superintelligence Guide Alongside Grok Build & Grok Bot 1.11 Updates"
+      },
+      "summary": {
+        "ar": "نشرت منصة Grok دليلاً تقنياً حول تكييف دورة تطوير البرمجيات للعمل مع الوكلاء الدائمين، مع تحديث Grok Bot 1.11 الذي أضاف ميزة Point and Chat على macOS وتحسينات للفرق.",
+        "en": "xAI’s Grok newsroom published \"Reinventing the SDLC around superintelligence\" for Grok Build and rolled out Grok Bot 1.11 featuring macOS Point and Chat and enhanced team workflows."
+      },
+      "fullText": {
+        "ar": [
+          "نشرت منصة Grok في 14 ديسمبر 2026 دليلاً تقنياً موسعاً بعنوان \"إعادة ابتكار دورة تطوير البرمجيات (SDLC) حول الذكاء الفائق\"، يوضح كيفية تحويل الشيفرة البرمجية إلى ذاكرة مستمرة للوكلاء وتشغيل وكلاء التحقق تلقائياً مع حصر التدخل البشري في القرارات الاستراتيجية.",
+          "كما أطلقت الشركة تحديث Grok Bot 1.11 الذي جلب ميزة Point and Chat على نظام macOS، وتحرير أعمق لعروض Google Slides، وتحسينات في موثوقية الروتين والبحث والأمان."
+        ],
+        "en": [
+          "On December 14, 2026, Grok Build published \"Reinventing the SDLC around superintelligence,\" outlining how engineering teams treat the codebase as persistent agent memory and run autonomous verification agents.",
+          "The release accompanies Grok Bot 1.11, which introduced macOS Point and Chat, richer Google Slides editing, smoother dictation, and improved multi-agent team routines."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "إطار عملي لتحويل دورة تطوير البرمجيات إلى بيئة يقودها وكلاء التحقق.",
+          "تحديث Grok Bot 1.11 بميزة Point and Chat على macOS وتحسينات للفرق."
+        ],
+        "en": [
+          "Comprehensive guide on adapting the SDLC around autonomous coding agents.",
+          "Grok Bot 1.11 adds macOS Point and Chat and improved team connectors."
+        ]
+      }
+    },
+    {
+      "id": "mistral-crash-dynamics-voxtral-2026-12-03",
+      "companyId": "mistral",
+      "companyName": "Mistral AI",
+      "tier": 2,
+      "importance": 87,
+      "date": "2026-12-03",
+      "officialDomain": "mistral.ai",
+      "officialUrl": "https://mistral.ai/news/",
+      "category": {
+        "ar": "الذكاء الفيزيائي والصوتي",
+        "en": "Physics & Audio AI"
+      },
+      "title": {
+        "ar": "Mistral AI تطلق نموذج الفيزياء Crash Dynamics وأدوات التوثيق TextOrca وVoxtral 3",
+        "en": "Mistral AI Introduces Crash Dynamics Physics Model, TextOrca Watermarking, and Voxtral Transcribe 3"
+      },
+      "summary": {
+        "ar": "أعلنت Mistral AI عن نموذج الأساس الفيزيائي Mistral Crash Dynamics للهندسة الصناعية، إلى جانب أدوات العلامة المائية Keyrings وTextOrca ونموذج التفريغ الصوتي Voxtral Transcribe 3 بأكثر من 50 لغة.",
+        "en": "Mistral AI launched Mistral Crash Dynamics from its Forged physics family, Keyrings & TextOrca authenticity tools, and Voxtral Transcribe 3 supporting real-time transcription in 50+ languages."
+      },
+      "fullText": {
+        "ar": [
+          "كشفت Mistral AI مطلع ديسمبر 2026 عن نموذج Mistral Crash Dynamics، وهو نموذج أساس فيزيائي ضمن عائلة Forged مصمم لتسريع محاكاة التصادمات والهندسة الصناعية المعقدة.",
+          "وبالتوازي، أطلقت الشركة أدوات Keyrings وTextOrca لوضع علامات مائية غير مشوّهة وكشف محتوى الذكاء الاصطناعي التوليدي، إضافةً إلى نموذج Voxtral Transcribe 3 الذي يوفر تفريغاً صوتياً فورياً وتمييزاً للمتحدثين بأكثر من 50 لغة."
+        ],
+        "en": [
+          "Mistral AI introduced Mistral Crash Dynamics, a physics foundation model in its Forged family built to accelerate complex engineering and crash-simulation workflows.",
+          "Alongside it, Mistral unveiled Keyrings and TextOrca for distortion-free generative watermarking and detection, plus Voxtral Transcribe 3 delivering real-time transcription and diarization across 50+ languages."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Mistral Crash Dynamics: نموذج أساس فيزيائي للهندسة الصناعية.",
+          "أدوات Keyrings وTextOrca لشفافية وتوثيق المحتوى المولّد.",
+          "Voxtral Transcribe 3 للتفريغ الصوتي الفوري بأكثر من 50 لغة."
+        ],
+        "en": [
+          "Mistral Crash Dynamics physics foundation model for engineering.",
+          "Keyrings & TextOrca distortion-free watermarking and detection.",
+          "Voxtral Transcribe 3 real-time multilingual transcription (50+ languages)."
+        ]
+      }
+    },
+    {
+      "id": "cloudflare-ai-compute-deal-2026-12-15",
+      "companyId": "cloudflare",
+      "companyName": "Cloudflare",
+      "tier": 2,
+      "importance": 85,
+      "date": "2026-12-15",
+      "officialDomain": "cloudflare.com",
+      "officialUrl": "https://aitoolsrecap.com/Blog/ai-news-december-15-2026",
+      "category": {
+        "ar": "بنية الحوسبة السحابية",
+        "en": "AI Compute Infrastructure"
+      },
+      "title": {
+        "ar": "Cloudflare تكشف عن اتفاقية بنية حوسبة للذكاء الاصطناعي بقيمة 8.6 مليار دولار لمدة 7 سنوات",
+        "en": "Cloudflare Discloses 7-Year, $8.6B AI Compute Infrastructure Agreement"
+      },
+      "summary": {
+        "ar": "أفصحت Cloudflare عن صفقة تمتد لسبع سنوات بقيمة تتجاوز 8.6 مليار دولار تشمل 7.9 مليار دولار لبنية المعالجات CPU وأكثر من 750 مليون دولار لخدمات السحابة.",
+        "en": "Cloudflare disclosed a seven-year agreement exceeding $8.6 billion—including $7.9B in CPU compute infrastructure and $750M+ in cloud services—with a major US AI company."
+      },
+      "fullText": {
+        "ar": [
+          "كشفت Cloudflare في 15 ديسمبر 2026 عن توقيع اتفاقية استراتيجية تمتد لسبع سنوات تتجاوز قيمتها 8.6 مليار دولار مع شركة ذكاء اصطناعي أمريكية كبرى.",
+          "تتوزع الاتفاقية بين 7.9 مليار دولار مخصصة لبنية حوسبة المعالجات (CPU) وأكثر من 750 مليون دولار لخدمات السحابة، بمتوسط يتجاوز 1.2 مليار دولار سنوياً، مع خطة لاستثمار 2.3 مليار دولار في النفقات الرأسمالية التوسعية."
+        ],
+        "en": [
+          "On December 15, 2026, Cloudflare disclosed a landmark seven-year agreement worth over $8.6 billion with an unnamed US AI company.",
+          "The deal allocates $7.9 billion to CPU compute infrastructure and more than $750 million to cloud services—averaging over $1.2 billion annually—backed by roughly $2.3 billion in planned incremental capex."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "اتفاقية لمدة 7 سنوات بقيمة تتجاوز 8.6 مليار دولار.",
+          "7.9 مليار دولار لبنية حوسبة المعالجات CPU و750 مليوناً لخدمات السحابة."
+        ],
+        "en": [
+          "Seven-year contract totaling more than $8.6 billion.",
+          "$7.9B dedicated to CPU compute infrastructure and $750M+ to cloud services."
+        ]
+      }
+    }
+  ]
+}

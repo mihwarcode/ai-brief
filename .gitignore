@@ -1,0 +1,17 @@
+.env
+.env.local
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.firebase/
+.DS_Store
+Thumbs.db
+node_modules/
+*.pem
+*.key
+service-account*.json
+credentials.json

@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AI Brief يختصر لك أهم أخبار الذكاء الاصطناعي في دقائق: ماذا حدث، لماذا يهم، وما المصدر الأصلي." />
+  <meta name="theme-color" content="#070d18" id="themeColorMeta" />
+  <title>AI Brief — موجز الذكاء الاصطناعي</title>
+
+  <!-- Instant theme & direction bootstrap (prevents FOUC on slow connections) -->
+  <script>
+    (function () {
+      var h = document.documentElement;
+      try {
+        var t = localStorage.getItem('aibrief_theme');
+        if (t === 'light') {
+          h.classList.remove('dark');
+          var m = document.getElementById('themeColorMeta');
+          if (m) m.setAttribute('content', '#f8fafc');
+        } else {
+          h.classList.add('dark');
+        }
+        var l = localStorage.getItem('aibrief_lang');
+        if (l === 'en') {
+          h.lang = 'en';
+          h.dir = 'ltr';
+          document.title = 'AI Brief — AI Intelligence Digest';
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Preload critical data in parallel with CSS/JS -->
+  <link rel="preload" href="./data/news.json" as="fetch" crossorigin="anonymous" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="stylesheet" href="./css/styles.css" />
+
+  <!-- Non-blocking Google Fonts (instant system fallback on weak internet) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700;800&display=swap"
+    media="print"
+    onload="this.media='all'"
+  />
+  <noscript>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700;800&display=swap"
+    />
+  </noscript>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-[#070d18] dark:text-slate-100 transition-colors duration-200 min-h-screen flex flex-col">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-[#070d18]/95 border-b border-slate-200/80 dark:border-slate-800/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <a href="#top" id="brandHomeLink" class="flex items-center gap-3 min-w-0 group">
+        <img
+          src="./assets/logo.png"
+          alt="AI Brief Logo"
+          width="40"
+          height="40"
+          fetchpriority="high"
+          decoding="async"
+          class="w-10 h-10 rounded-xl object-cover shadow-sm ring-1 ring-cyan-500/30 group-hover:scale-105 transition-transform shrink-0"
+        />
+        <div class="min-w-0">
+          <div class="flex items-center gap-2">
+            <span class="font-extrabold text-base sm:text-lg tracking-tight text-slate-900 dark:text-white truncate">AI Brief</span>
+            <span class="hidden sm:inline-block text-xs font-semibold px-2 py-0.5 rounded-full bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20" data-i18n="brandSubtitle">موجز الذكاء الاصطناعي</span>
+          </div>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400 truncate sm:hidden" data-i18n="brandSubtitle">موجز الذكاء الاصطناعي</p>
+        </div>
+      </a>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-2 shrink-0">
+        <!-- Language Switcher -->
+        <button id="langToggleBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/90 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors cursor-pointer" aria-label="Switch Language">
+          <svg class="w-4 h-4 text-cyan-600 dark:text-cyan-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>
+          </svg>
+          <span id="langToggleText">EN</span>
+        </button>
+
+        <!-- Dark Mode Toggle -->
+        <button id="themeToggleBtn" type="button" class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/90 dark:hover:bg-slate-700 text-slate-700 dark:text-amber-300 border border-slate-200 dark:border-slate-700 transition-colors cursor-pointer" aria-label="Toggle Dark Mode">
+          <svg id="themeIconSun" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+          <svg id="themeIconMoon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="top" class="flex-1 w-full">
+
+    <!-- New Hero Interface (matching reference design) -->
+    <section class="hero-section relative overflow-hidden border-b border-slate-200/80 dark:border-slate-800/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+          <!-- Right Column (in RTL) / Left Column (in LTR): Editorial Headline + CTAs + Stats -->
+          <div class="lg:col-span-6 space-y-6">
+            <h1 class="text-4xl sm:text-5xl lg:text-[3.6rem] font-extrabold leading-[1.18] tracking-tight text-slate-900 dark:text-white">
+              <span class="block" data-i18n="heroLine1">الضجيج كثير.</span>
+              <span class="block text-cyan-600 dark:text-[#22d3ee]" data-i18n="heroLine2">الصورة الواضحة</span>
+              <span class="block" data-i18n="heroLine3">نادرة.</span>
+            </h1>
+
+            <p class="text-sm sm:text-base lg:text-[1.05rem] text-slate-600 dark:text-slate-400 leading-relaxed max-w-lg" data-i18n="heroSubtitle">
+              AI Brief يختصر لك أهم أخبار الذكاء الاصطناعي في دقائق: ماذا حدث، لماذا يهم، وما المصدر الأصلي.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a
+                href="#newsControls"
+                id="exploreNewsBtn"
+                class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 dark:bg-[#22d3ee] dark:hover:bg-[#38e1f8] text-slate-950 font-extrabold text-sm transition-colors shadow-sm shadow-cyan-500/20"
+              >
+                <span data-i18n="exploreBtn">استكشف أهم الأخبار</span>
+                <svg class="w-4 h-4 hero-dir-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                </svg>
+              </a>
+
+              <button
+                id="refreshNewsBtn"
+                type="button"
+                class="inline-flex items-center gap-2 px-3.5 py-3 rounded-xl text-sm font-bold text-slate-700 hover:text-cyan-700 dark:text-slate-200 dark:hover:text-[#22d3ee] hover:bg-slate-200/60 dark:hover:bg-white/5 transition-colors cursor-pointer"
+              >
+                <svg id="refreshIcon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>
+                </svg>
+                <span id="refreshBtnText" data-i18n="refreshNowBtn">حدّث الآن</span>
+              </button>
+            </div>
+
+            <!-- Live Summary Stats -->
+            <div class="grid grid-cols-3 gap-4 sm:gap-8 max-w-md pt-6 border-t border-slate-200/80 dark:border-white/[0.07]">
+              <div>
+                <div id="statArticlesCount" class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tabular-nums">--</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 mt-1" data-i18n="statArticlesLabel">خبراً منتقى</div>
+              </div>
+              <div>
+                <div id="statCategoriesCount" class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tabular-nums">--</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 mt-1" data-i18n="statCategoriesLabel">تصنيفات</div>
+              </div>
+              <div>
+                <div id="statSourcesCount" class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tabular-nums">--</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 mt-1" data-i18n="statSourcesLabel">مصادر أصلية</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Left Column (in RTL) / Right Column (in LTR): Featured Top Story Card -->
+          <div class="lg:col-span-6">
+            <article id="heroFeaturedCard" class="hero-featured-card relative overflow-hidden rounded-3xl p-6 sm:p-8 flex flex-col justify-between min-h-[320px] sm:min-h-[370px] border border-cyan-600/20 dark:border-cyan-400/20 shadow-xl shadow-slate-900/5 dark:shadow-black/30">
+              <!-- Lightweight pure CSS concentric rings -->
+              <div class="hero-ring hero-ring-1" aria-hidden="true"></div>
+              <div class="hero-ring hero-ring-2" aria-hidden="true"></div>
+
+              <!-- Card Header -->
+              <div class="relative z-10 flex items-center justify-between gap-3 text-xs">
+                <span class="font-semibold text-slate-500 dark:text-slate-300/80 tabular-nums" data-i18n="topStoryLabel">01 / الخبر الأهم</span>
+                <span class="inline-flex items-center gap-1.5 font-semibold text-cyan-700 dark:text-[#22d3ee]">
+                  <span class="relative inline-block w-2 h-2 rounded-full bg-cyan-500 dark:bg-[#22d3ee] text-cyan-500 dark:text-[#22d3ee] pulse-dot"></span>
+                  <span data-i18n="updatedBadge">مُحدث</span>
+                </span>
+              </div>
+
+              <!-- Card Main Body -->
+              <div class="relative z-10 my-6 space-y-4">
+                <div>
+                  <span id="heroFeaturedCategory" class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/30">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-500 dark:bg-amber-400"></span>
+                    <span id="heroFeaturedCategoryText">...</span>
+                  </span>
+                </div>
+
+                <h2 id="heroFeaturedTitle" class="text-xl sm:text-2xl lg:text-[1.75rem] font-extrabold leading-[1.4] text-slate-900 dark:text-white cursor-pointer hover:text-cyan-700 dark:hover:text-[#22d3ee] transition-colors">
+                  <span class="block h-7 w-11/12 rounded-lg skeleton-shimmer"></span>
+                </h2>
+
+                <p id="heroFeaturedSummary" class="text-sm text-slate-600 dark:text-slate-300/85 leading-relaxed line-clamp-3">
+                  <span class="block h-4 w-full rounded skeleton-shimmer mb-2"></span>
+                  <span class="block h-4 w-4/5 rounded skeleton-shimmer"></span>
+                </p>
+              </div>
+
+              <!-- Card Footer (no overlap guaranteed via flex-col + mt-auto + gap) -->
+              <div class="relative z-10 pt-5 mt-auto border-t border-slate-200/70 dark:border-white/[0.08] flex items-center justify-between gap-4 flex-wrap">
+                <button
+                  id="heroReadArticleBtn"
+                  type="button"
+                  disabled
+                  class="inline-flex items-center gap-1.5 text-sm font-extrabold text-cyan-700 hover:text-cyan-800 dark:text-[#22d3ee] dark:hover:text-[#67e8f9] transition-colors disabled:opacity-50 cursor-pointer disabled:cursor-default"
+                >
+                  <span data-i18n="readArticleBtn">اقرأ المقال</span>
+                  <svg class="w-4 h-4 hero-dir-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                  </svg>
+                </button>
+                <span id="heroFeaturedDate" class="text-xs font-semibold text-slate-500 dark:text-slate-400 tabular-nums"></span>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- News Directory Container -->
+    <div class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
+
+      <!-- Controls: Search + Daily Date Picker + Priority Company Chips -->
+      <section id="newsControls" class="scroll-mt-20 bg-white dark:bg-[#0f172a] rounded-2xl p-4 sm:p-5 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+        <div class="flex flex-col md:flex-row gap-3">
+          <!-- Search Input -->
+          <div class="relative flex-1">
+            <svg class="w-4 h-4 text-slate-400 absolute top-1/2 -translate-y-1/2 start-3.5 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input
+              id="searchInput"
+              type="text"
+              autocomplete="off"
+              class="w-full ps-10 pe-9 py-2.5 rounded-xl bg-slate-50 dark:bg-[#070d18] border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-cyan-500 transition"
+              placeholder="ابحث عن خبر، نموذج، أو شركة (مثلاً: OpenAI, Gemini, DeepSeek)..."
+            />
+            <button id="clearSearchBtn" type="button" class="hidden absolute top-1/2 -translate-y-1/2 end-3 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer" aria-label="Clear search">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Custom Date Picker -->
+          <div class="flex items-center gap-2 shrink-0">
+            <label for="datePicker" class="text-xs font-semibold text-slate-500 dark:text-slate-400 whitespace-nowrap" data-i18n="filterByDate">اختر يوماً:</label>
+            <input
+              id="datePicker"
+              type="date"
+              class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-[#070d18] border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-medium text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-cyan-500/50"
+            />
+          </div>
+        </div>
+
+        <!-- Quick Date Pills -->
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5" id="datePillsContainer"></div>
+
+        <!-- Priority Companies Filter Chips -->
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pt-1 border-t border-slate-100 dark:border-slate-800/80" id="companyChipsContainer"></div>
+      </section>
+
+      <!-- Loading Skeleton (shown only when cold loading with no cache) -->
+      <section id="skeletonLoader" class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="rounded-2xl p-5 bg-white dark:bg-[#111c30] border border-slate-200 dark:border-slate-800 space-y-4">
+          <div class="h-5 w-28 rounded-full skeleton-shimmer"></div>
+          <div class="h-6 w-full rounded-lg skeleton-shimmer"></div>
+          <div class="h-4 w-5/6 rounded-lg skeleton-shimmer"></div>
+          <div class="h-10 w-full rounded-xl skeleton-shimmer"></div>
+        </div>
+        <div class="rounded-2xl p-5 bg-white dark:bg-[#111c30] border border-slate-200 dark:border-slate-800 space-y-4">
+          <div class="h-5 w-28 rounded-full skeleton-shimmer"></div>
+          <div class="h-6 w-full rounded-lg skeleton-shimmer"></div>
+          <div class="h-4 w-5/6 rounded-lg skeleton-shimmer"></div>
+          <div class="h-10 w-full rounded-xl skeleton-shimmer"></div>
+        </div>
+        <div class="rounded-2xl p-5 bg-white dark:bg-[#111c30] border border-slate-200 dark:border-slate-800 space-y-4 hidden lg:block">
+          <div class="h-5 w-28 rounded-full skeleton-shimmer"></div>
+          <div class="h-6 w-full rounded-lg skeleton-shimmer"></div>
+          <div class="h-4 w-5/6 rounded-lg skeleton-shimmer"></div>
+          <div class="h-10 w-full rounded-xl skeleton-shimmer"></div>
+        </div>
+      </section>
+
+      <!-- Error State (offline / fetch failure fallback) -->
+      <section id="errorStateSection" class="hidden bg-white dark:bg-[#111c30] rounded-3xl border border-slate-200 dark:border-slate-800 p-10 text-center space-y-4 shadow-sm">
+        <div class="w-14 h-14 mx-auto rounded-2xl bg-amber-500/10 flex items-center justify-center text-amber-600 dark:text-amber-400">
+          <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/>
+          </svg>
+        </div>
+        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white" data-i18n="errorTitle">تعذّر تحميل الأخبار حالياً</h2>
+        <p class="text-sm text-slate-500 dark:text-slate-400 max-w-md mx-auto" data-i18n="errorDesc">تحقق من اتصال الإنترنت ثم أعد المحاولة.</p>
+        <button id="retryFetchBtn" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white text-sm font-bold transition-colors cursor-pointer">
+          <span data-i18n="retryBtn">إعادة المحاولة</span>
+        </button>
+      </section>
+
+      <!-- Empty State (Exact message when no news for a selected day) -->
+      <section id="emptyStateSection" class="hidden bg-white dark:bg-[#111c30] rounded-3xl border border-slate-200 dark:border-slate-800 p-10 sm:p-14 text-center space-y-4 shadow-sm">
+        <div class="w-16 h-16 mx-auto rounded-2xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-cyan-600 dark:text-cyan-400">
+          <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m14 14-4 4"/><path d="m10 14 4 4"/>
+          </svg>
+        </div>
+        <h2 id="emptyStateTitle" class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
+          لا توجد أخبار لهذا اليوم
+        </h2>
+        <p id="emptyStateDesc" class="text-sm text-slate-500 dark:text-slate-400 max-w-md mx-auto">
+          لم يتم رصد أخبار رسمية جديدة من شركات الذكاء الاصطناعي في هذا التاريخ المحدد.
+        </p>
+        <div class="pt-2">
+          <button id="resetFiltersBtn" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white text-sm font-bold transition-colors shadow-sm cursor-pointer">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/>
+            </svg>
+            <span data-i18n="showAllNewsBtn">عرض جميع الأخبار الحديثة</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 1: Priority Companies -->
+      <section id="prioritySection" class="space-y-4 hidden">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-600 dark:text-cyan-400">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/>
+                <path d="M20 3v4"/><path d="M22 5h-4"/>
+              </svg>
+            </div>
+            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white" data-i18n="priorityHeading">أهم أخبار الشركات الرائدة</h2>
+          </div>
+          <span id="priorityCountBadge" class="text-xs font-bold px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20"></span>
+        </div>
+        <div id="priorityGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </section>
+
+      <!-- Section 2: Other AI Companies Ranked by Importance -->
+      <section id="otherSection" class="space-y-4 pt-2 hidden">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-600 dark:text-indigo-400">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/>
+                <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/>
+                <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/>
+              </svg>
+            </div>
+            <div>
+              <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white" data-i18n="otherHeading">باقي أخبار شركات الذكاء الاصطناعي</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="otherSubheading">مرتبة تلقائياً حسب الأهمية والتأثير في القطاع</p>
+            </div>
+          </div>
+          <span id="otherCountBadge" class="text-xs font-bold px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20"></span>
+        </div>
+        <div id="otherGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Full Post Modal -->
+  <div id="postModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-slate-950/75" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div id="postModalCard" class="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto bg-white dark:bg-[#111c30] rounded-3xl border border-slate-200 dark:border-slate-700/80 shadow-2xl p-6 sm:p-8 space-y-5">
+      <!-- Top Bar -->
+      <div class="flex items-start justify-between gap-4">
+        <div id="modalBadges" class="flex flex-wrap items-center gap-2"></div>
+        <button id="closeModalBtn" type="button" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 transition-colors shrink-0 cursor-pointer" aria-label="Close">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Title & Meta -->
+      <div class="space-y-2">
+        <h3 id="modalTitle" class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white leading-snug"></h3>
+        <div id="modalMeta" class="flex flex-wrap items-center gap-3 text-xs text-slate-500 dark:text-slate-400"></div>
+      </div>
+
+      <!-- Full Article Body -->
+      <div id="modalBody" class="space-y-3 text-sm sm:text-base text-slate-700 dark:text-slate-200 leading-relaxed"></div>
+
+      <!-- Verified Key Points -->
+      <div class="rounded-2xl bg-slate-50 dark:bg-[#070d18]/70 border border-slate-200 dark:border-slate-800 p-4 space-y-2">
+        <div class="text-xs font-bold text-cyan-700 dark:text-cyan-400 flex items-center gap-1.5">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>
+          </svg>
+          <span data-i18n="keyHighlightsLabel">أبرز النقاط الموثقة</span>
+        </div>
+        <ul id="modalHighlights" class="space-y-1.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300 list-disc list-inside"></ul>
+      </div>
+
+      <!-- Footer Actions -->
+      <div class="pt-3 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+        <button id="copySourceUrlBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-semibold transition-colors cursor-pointer">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+          </svg>
+          <span data-i18n="copyLinkBtn">نسخ رابط المصدر</span>
+        </button>
+
+        <a id="modalOfficialLink" href="https://openai.com/news/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 dark:bg-[#22d3ee] dark:hover:bg-[#38e1f8] text-slate-950 text-xs sm:text-sm font-extrabold shadow-sm transition-colors">
+          <span data-i18n="visitOfficialBtn">زيارة الموقع الرسمي</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll To Top Button (bottom-left on scroll) -->
+  <button
+    id="scrollToTopBtn"
+    type="button"
+    aria-label="العودة إلى الأعلى"
+    title="العودة إلى الأعلى"
+    class="scroll-top-btn fixed bottom-5 left-5 z-40 inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-cyan-500 hover:bg-cyan-400 dark:bg-[#22d3ee] dark:hover:bg-[#38e1f8] text-slate-950 shadow-lg shadow-cyan-500/25 border border-cyan-400/50 cursor-pointer"
+  >
+    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs sm:text-sm font-bold shadow-xl flex items-center gap-2 whitespace-nowrap">
+    <svg class="w-4 h-4 text-emerald-400 dark:text-emerald-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M20 6 9 17l-5-5"/>
+    </svg>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- Footer -->
+  <footer class="mt-12 border-t border-slate-200 dark:border-slate-800/80 bg-white dark:bg-[#0b1222]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div class="flex items-center gap-2.5 text-slate-600 dark:text-slate-400">
+        <img
+          src="./assets/logo.png"
+          alt="AI Brief"
+          width="24"
+          height="24"
+          loading="lazy"
+          decoding="async"
+          class="w-6 h-6 rounded-md object-cover"
+        />
+        <span class="font-bold text-slate-800 dark:text-slate-200">AI Brief</span>
+      </div>
+
+      <!-- Locked Mihwarcode Credit -->
+      <a
+        href="https://mihwarcode.web.app"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 hover:bg-orange-500/10 dark:bg-slate-800/80 dark:hover:bg-orange-500/15 text-slate-800 dark:text-slate-200 hover:text-orange-600 dark:hover:text-orange-400 border border-slate-200 dark:border-slate-700 hover:border-orange-500/40 font-bold transition-colors"
+      >
+        <svg class="w-4 h-4 text-orange-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/>
+        </svg>
+        <span data-i18n="developedBy">طور بواسطة محور كود</span>
+        <svg class="w-3.5 h-3.5 opacity-70 hero-dir-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="./js/app.js" defer></script>
+</body>
+</html>

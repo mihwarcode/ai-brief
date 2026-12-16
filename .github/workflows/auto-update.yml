@@ -1,0 +1,42 @@
+name: AI Brief — Autonomous News Agent
+
+on:
+  schedule:
+    # Runs automatically every 4 hours with zero manual intervention
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-ai-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install agent dependencies
+        run: pip install -r agent/requirements.txt
+
+      - name: Run Autonomous AI Brief Research Agent
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python agent/ai_brief_agent.py
+
+      - name: Commit and push updated verified news
+        run: |
+          git config user.name "AI Brief Autonomous Agent"
+          git config user.email "agent@mihwarcode.web.app"
+          git add data/news.json
+          if git diff --staged --quiet; then
+            echo "No new updates to commit."
+          else
+            git commit -m "chore(agent): auto-update verified AI news [skip ci]"
+            git push
+          fi
