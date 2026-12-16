@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T16:35:04Z",
+  "last_updated": "2026-12-16T17:55:48Z",
   "agent_version": "1.2.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -13,6 +13,44 @@
     "Meta"
   ],
   "articles": [
+    {
+      "id": "openai-how-brex-is-testing-daybreak-to-speed-up-security-reviews-2026-12-16",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-16",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "How Brex is testing Daybreak to speed up security reviews",
+        "en": "How Brex is testing Daybreak to speed up security reviews"
+      },
+      "summary": {
+        "ar": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+        "en": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+      },
+      "fullText": {
+        "ar": [
+          "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+        ],
+        "en": [
+          "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "How Brex is testing Daybreak to speed up security reviews"
+        ],
+        "en": [
+          "How Brex is testing Daybreak to speed up security reviews"
+        ]
+      }
+    },
     {
       "id": "google-gemini-titanium-cyber-defense-2026-12-16",
       "companyId": "google",
@@ -94,6 +132,82 @@
         "en": [
           "Collaboration between Anthropic, Arm, and HHMI Janelia.",
           "Expands physical devices AI agents can operate under MHS."
+        ]
+      }
+    },
+    {
+      "id": "meta-disrupting-the-connectivity-behind-myanmar-based-scam-center-2026-12-16",
+      "companyId": "meta",
+      "companyName": "Meta",
+      "tier": 1,
+      "importance": 91,
+      "date": "2026-12-16",
+      "officialDomain": "about.fb.com",
+      "officialUrl": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
+        "en": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers"
+      },
+      "summary": {
+        "ar": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world.",
+        "en": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world."
+      },
+      "fullText": {
+        "ar": [
+          "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world."
+        ],
+        "en": [
+          "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Disrupting the Connectivity Behind Myanmar-Based Scam Centers"
+        ],
+        "en": [
+          "Disrupting the Connectivity Behind Myanmar-Based Scam Centers"
+        ]
+      }
+    },
+    {
+      "id": "meta-muse-is-now-in-india-and-connects-people-with-the-brands-the-2026-12-16",
+      "companyId": "meta",
+      "companyName": "Meta",
+      "tier": 1,
+      "importance": 91,
+      "date": "2026-12-16",
+      "officialDomain": "about.fb.com",
+      "officialUrl": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+        "en": "Muse is Now in India and Connects People with the Brands they Love and Use Daily"
+      },
+      "summary": {
+        "ar": "Connectors and Website Experiences Available At Launch.",
+        "en": "Connectors and Website Experiences Available At Launch."
+      },
+      "fullText": {
+        "ar": [
+          "Connectors and Website Experiences Available At Launch."
+        ],
+        "en": [
+          "Connectors and Website Experiences Available At Launch."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Muse is Now in India and Connects People with the Brands they Love and Use Daily"
+        ],
+        "en": [
+          "Muse is Now in India and Connects People with the Brands they Love and Use Daily"
         ]
       }
     },
@@ -226,6 +340,44 @@
       }
     },
     {
+      "id": "openai-dynamic-weird-machine-programming-2026-12-15",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-15",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Dynamic Weird Machine Programming",
+        "en": "Dynamic Weird Machine Programming"
+      },
+      "summary": {
+        "ar": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+        "en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+      },
+      "fullText": {
+        "ar": [
+          "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+        ],
+        "en": [
+          "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Dynamic Weird Machine Programming"
+        ],
+        "en": [
+          "Dynamic Weird Machine Programming"
+        ]
+      }
+    },
+    {
       "id": "google-scientists-ai-2026-12-15",
       "companyId": "google",
       "companyName": "Google",
@@ -272,6 +424,120 @@
       }
     },
     {
+      "id": "google-a-more-helpful-creative-agent-in-google-flow-2026-12-15",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 97,
+      "date": "2026-12-15",
+      "officialDomain": "blog.google",
+      "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "A more helpful creative agent in Google Flow",
+        "en": "A more helpful creative agent in Google Flow"
+      },
+      "summary": {
+        "ar": "a video showing the flow launch film",
+        "en": "a video showing the flow launch film"
+      },
+      "fullText": {
+        "ar": [
+          "a video showing the flow launch film"
+        ],
+        "en": [
+          "a video showing the flow launch film"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "A more helpful creative agent in Google Flow"
+        ],
+        "en": [
+          "A more helpful creative agent in Google Flow"
+        ]
+      }
+    },
+    {
+      "id": "google-how-gemini-4-is-helping-scientists-accelerate-their-research-2026-12-15",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 97,
+      "date": "2026-12-15",
+      "officialDomain": "blog.google",
+      "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "How Gemini 4 is helping scientists accelerate their research",
+        "en": "How Gemini 4 is helping scientists accelerate their research"
+      },
+      "summary": {
+        "ar": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+        "en": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+      },
+      "fullText": {
+        "ar": [
+          "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+        ],
+        "en": [
+          "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "How Gemini 4 is helping scientists accelerate their research"
+        ],
+        "en": [
+          "How Gemini 4 is helping scientists accelerate their research"
+        ]
+      }
+    },
+    {
+      "id": "google-lyria-4-evolving-music-generation-into-co-production-2026-12-15",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 97,
+      "date": "2026-12-15",
+      "officialDomain": "deepmind.google",
+      "officialUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Lyria 4: Evolving music generation into co-production",
+        "en": "Lyria 4: Evolving music generation into co-production"
+      },
+      "summary": {
+        "ar": "Lyria 4: Evolving music generation into co-production",
+        "en": "Lyria 4: Evolving music generation into co-production"
+      },
+      "fullText": {
+        "ar": [
+          "Lyria 4: Evolving music generation into co-production"
+        ],
+        "en": [
+          "Lyria 4: Evolving music generation into co-production"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Lyria 4: Evolving music generation into co-production"
+        ],
+        "en": [
+          "Lyria 4: Evolving music generation into co-production"
+        ]
+      }
+    },
+    {
       "id": "anthropic-economic-index-2026-12-15",
       "companyId": "anthropic",
       "companyName": "Anthropic",
@@ -314,6 +580,82 @@
           "Shifted the Anthropic Economic Index to monthly standardized open releases.",
           "Includes time-series metrics for Chat, Cowork, 1P API, and Claude Code.",
           "Published 7 policy principles for independent frontier AI evaluation."
+        ]
+      }
+    },
+    {
+      "id": "anthropic-policy-principles-for-embedding-independent-evaluators-in-fr-2026-12-15",
+      "companyId": "anthropic",
+      "companyName": "Anthropic",
+      "tier": 1,
+      "importance": 96,
+      "date": "2026-12-15",
+      "officialDomain": "anthropic.com",
+      "officialUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Policy principles for embedding independent evaluators in frontier AI companies",
+        "en": "Policy principles for embedding independent evaluators in frontier AI companies"
+      },
+      "summary": {
+        "ar": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+        "en": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
+      },
+      "fullText": {
+        "ar": [
+          "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
+        ],
+        "en": [
+          "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Policy principles for embedding independent evaluators in frontier AI companies"
+        ],
+        "en": [
+          "Policy principles for embedding independent evaluators in frontier AI companies"
+        ]
+      }
+    },
+    {
+      "id": "microsoft-this-is-hr-s-moment-why-chief-people-officers-need-to-lead-2026-12-15",
+      "companyId": "microsoft",
+      "companyName": "Microsoft",
+      "tier": 1,
+      "importance": 94,
+      "date": "2026-12-15",
+      "officialDomain": "techcommunity.microsoft.com",
+      "officialUrl": "https://techcommunity.microsoft.com/blog/skills-hub-blog/this-is-hrs-moment-why-chief-people-officers-need-to-lead/4576050",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "This is HR’s moment: Why Chief People Officers need to lead",
+        "en": "This is HR’s moment: Why Chief People Officers need to lead"
+      },
+      "summary": {
+        "ar": "AI is changing how people and organizations work, creating opportunities for HR leadership. Explore Microsoft's new guide to frontier transformation for Chief People Officers.",
+        "en": "AI is changing how people and organizations work, creating opportunities for HR leadership. Explore Microsoft's new guide to frontier transformation for Chief People Officers."
+      },
+      "fullText": {
+        "ar": [
+          "AI is changing how people and organizations work, creating opportunities for HR leadership. Explore Microsoft's new guide to frontier transformation for Chief People Officers."
+        ],
+        "en": [
+          "AI is changing how people and organizations work, creating opportunities for HR leadership. Explore Microsoft's new guide to frontier transformation for Chief People Officers."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "This is HR’s moment: Why Chief People Officers need to lead"
+        ],
+        "en": [
+          "This is HR’s moment: Why Chief People Officers need to lead"
         ]
       }
     },
@@ -540,6 +882,44 @@
       }
     },
     {
+      "id": "deepseek-deepseek-v4-1-flash-1214-update-2026-12-14",
+      "companyId": "deepseek",
+      "companyName": "DeepSeek",
+      "tier": 1,
+      "importance": 95,
+      "date": "2026-12-14",
+      "officialDomain": "api-docs.deepseek.com",
+      "officialUrl": "https://api-docs.deepseek.com/updates#deepseek-v4-1-flash-1214-update",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "DeepSeek-V4.1-Flash-1214 Update",
+        "en": "DeepSeek-V4.1-Flash-1214 Update"
+      },
+      "summary": {
+        "ar": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App & API. The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model.",
+        "en": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App & API. The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model."
+      },
+      "fullText": {
+        "ar": [
+          "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App & API. The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model."
+        ],
+        "en": [
+          "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App & API. The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "DeepSeek-V4.1-Flash-1214 Update"
+        ],
+        "en": [
+          "DeepSeek-V4.1-Flash-1214 Update"
+        ]
+      }
+    },
+    {
       "id": "google-deepmind-gemini-decision-lyria4-2026-12-14",
       "companyId": "google",
       "companyName": "Google",
@@ -580,6 +960,82 @@
           "Gemini Decision 2 frontier decision model.",
           "Lyria 4 evolving music generation into interactive co-production.",
           "AlphaFold Kinome and Gemini 4 Live & Live Translate rollouts."
+        ]
+      }
+    },
+    {
+      "id": "microsoft-accelerating-frontier-transformation-bend-the-curve-on-innov-2026-12-14",
+      "companyId": "microsoft",
+      "companyName": "Microsoft",
+      "tier": 1,
+      "importance": 94,
+      "date": "2026-12-14",
+      "officialDomain": "microsoft.com",
+      "officialUrl": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/14/accelerating-frontier-transformation-bend-the-curve-on-innovation/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Accelerating Frontier Transformation: Bend the curve on innovation",
+        "en": "Accelerating Frontier Transformation: Bend the curve on innovation"
+      },
+      "summary": {
+        "ar": "AI helps organizations accelerate innovation, expand opportunities, and turn ideas into meaningful outcomes through trust and human expertise.",
+        "en": "AI helps organizations accelerate innovation, expand opportunities, and turn ideas into meaningful outcomes through trust and human expertise."
+      },
+      "fullText": {
+        "ar": [
+          "AI helps organizations accelerate innovation, expand opportunities, and turn ideas into meaningful outcomes through trust and human expertise."
+        ],
+        "en": [
+          "AI helps organizations accelerate innovation, expand opportunities, and turn ideas into meaningful outcomes through trust and human expertise."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Accelerating Frontier Transformation: Bend the curve on innovation"
+        ],
+        "en": [
+          "Accelerating Frontier Transformation: Bend the curve on innovation"
+        ]
+      }
+    },
+    {
+      "id": "nvidia-what-should-companies-invest-in-when-ai-models-keep-getting--2026-12-14",
+      "companyId": "nvidia",
+      "companyName": "NVIDIA",
+      "tier": 1,
+      "importance": 93,
+      "date": "2026-12-14",
+      "officialDomain": "blogs.nvidia.com",
+      "officialUrl": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "What Should Companies Invest in When AI Models Keep Getting Better?",
+        "en": "What Should Companies Invest in When AI Models Keep Getting Better?"
+      },
+      "summary": {
+        "ar": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
+        "en": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]"
+      },
+      "fullText": {
+        "ar": [
+          "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]"
+        ],
+        "en": [
+          "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "What Should Companies Invest in When AI Models Keep Getting Better?"
+        ],
+        "en": [
+          "What Should Companies Invest in When AI Models Keep Getting Better?"
         ]
       }
     },
@@ -672,6 +1128,82 @@
       }
     },
     {
+      "id": "anthropic-updating-the-alignment-and-ai-r-d-risk-assessments-from-our--2026-12-10",
+      "companyId": "anthropic",
+      "companyName": "Anthropic",
+      "tier": 1,
+      "importance": 96,
+      "date": "2026-12-10",
+      "officialDomain": "anthropic.com",
+      "officialUrl": "https://www.anthropic.com/news/risk-report-updates",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "en": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+      },
+      "summary": {
+        "ar": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+        "en": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+      },
+      "fullText": {
+        "ar": [
+          "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+        ],
+        "en": [
+          "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+        ],
+        "en": [
+          "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+        ]
+      }
+    },
+    {
+      "id": "nvidia-into-the-omniverse-how-developers-turn-ideas-into-simulation-2026-12-10",
+      "companyId": "nvidia",
+      "companyName": "NVIDIA",
+      "tier": 1,
+      "importance": 93,
+      "date": "2026-12-10",
+      "officialDomain": "blogs.nvidia.com",
+      "officialUrl": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+        "en": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
+      },
+      "summary": {
+        "ar": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
+        "en": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
+      },
+      "fullText": {
+        "ar": [
+          "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
+        ],
+        "en": [
+          "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
+        ],
+        "en": [
+          "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
+        ]
+      }
+    },
+    {
       "id": "microsoft-ai-safety-2026-12-08",
       "companyId": "microsoft",
       "companyName": "Microsoft",
@@ -718,6 +1250,120 @@
       }
     },
     {
+      "id": "nvidia-perplexity-computer-runs-on-nvidia-accelerated-computing-spe-2026-12-08",
+      "companyId": "nvidia",
+      "companyName": "NVIDIA",
+      "tier": 1,
+      "importance": 93,
+      "date": "2026-12-08",
+      "officialDomain": "blogs.nvidia.com",
+      "officialUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+        "en": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+      },
+      "summary": {
+        "ar": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
+        "en": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
+      },
+      "fullText": {
+        "ar": [
+          "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
+        ],
+        "en": [
+          "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+        ],
+        "en": [
+          "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+        ]
+      }
+    },
+    {
+      "id": "anthropic-joint-statement-from-anthropic-and-openai-on-recent-advances-2026-12-05",
+      "companyId": "anthropic",
+      "companyName": "Anthropic",
+      "tier": 1,
+      "importance": 96,
+      "date": "2026-12-05",
+      "officialDomain": "anthropic.com",
+      "officialUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+      },
+      "summary": {
+        "ar": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      },
+      "fullText": {
+        "ar": [
+          "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+        ],
+        "en": [
+          "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+        ],
+        "en": [
+          "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+        ]
+      }
+    },
+    {
+      "id": "deepseek-releasing-the-full-suite-of-application-apis-2026-11-13",
+      "companyId": "deepseek",
+      "companyName": "DeepSeek",
+      "tier": 1,
+      "importance": 95,
+      "date": "2026-11-13",
+      "officialDomain": "api-docs.deepseek.com",
+      "officialUrl": "https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Releasing the full suite of application APIs",
+        "en": "Releasing the full suite of application APIs"
+      },
+      "summary": {
+        "ar": "In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know. Today we open these capabilities to developers: enable the corresponding parameters in the existing APIs to get conversation features such as web search, file input and URL reading, with the tool calls and context assembly handled by the service.",
+        "en": "In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know. Today we open these capabilities to developers: enable the corresponding parameters in the existing APIs to get conversation features such as web search, file input and URL reading, with the tool calls and context assembly handled by the service."
+      },
+      "fullText": {
+        "ar": [
+          "In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know. Today we open these capabilities to developers: enable the corresponding parameters in the existing APIs to get conversation features such as web search, file input and URL reading, with the tool calls and context assembly handled by the service."
+        ],
+        "en": [
+          "In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know. Today we open these capabilities to developers: enable the corresponding parameters in the existing APIs to get conversation features such as web search, file input and URL reading, with the tool calls and context assembly handled by the service."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Releasing the full suite of application APIs"
+        ],
+        "en": [
+          "Releasing the full suite of application APIs"
+        ]
+      }
+    },
+    {
       "id": "huggingface-tokenizers-v1-2026-12-16",
       "companyId": "huggingface",
       "companyName": "Hugging Face",
@@ -760,6 +1406,120 @@
       }
     },
     {
+      "id": "huggingface-hugging-face-memo-series-2026-12-16",
+      "companyId": "huggingface",
+      "companyName": "Hugging Face",
+      "tier": 2,
+      "importance": 86,
+      "date": "2026-12-16",
+      "officialDomain": "huggingface.co",
+      "officialUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Hugging Face Memo Series",
+        "en": "Hugging Face Memo Series"
+      },
+      "summary": {
+        "ar": "Hugging Face Memo Series",
+        "en": "Hugging Face Memo Series"
+      },
+      "fullText": {
+        "ar": [
+          "Hugging Face Memo Series"
+        ],
+        "en": [
+          "Hugging Face Memo Series"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Hugging Face Memo Series"
+        ],
+        "en": [
+          "Hugging Face Memo Series"
+        ]
+      }
+    },
+    {
+      "id": "cloudflare-a-year-in-milliseconds-2026-radar-year-in-review-2026-12-16",
+      "companyId": "cloudflare",
+      "companyName": "Cloudflare",
+      "tier": 2,
+      "importance": 84,
+      "date": "2026-12-16",
+      "officialDomain": "blog.cloudflare.com",
+      "officialUrl": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "A year in milliseconds: 2026 Radar Year in Review",
+        "en": "A year in milliseconds: 2026 Radar Year in Review"
+      },
+      "summary": {
+        "ar": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+        "en": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026."
+      },
+      "fullText": {
+        "ar": [
+          "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026."
+        ],
+        "en": [
+          "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "A year in milliseconds: 2026 Radar Year in Review"
+        ],
+        "en": [
+          "A year in milliseconds: 2026 Radar Year in Review"
+        ]
+      }
+    },
+    {
+      "id": "cloudflare-so-much-crawling-goes-to-waste-we-looked-at-how-to-make-it-s-2026-12-16",
+      "companyId": "cloudflare",
+      "companyName": "Cloudflare",
+      "tier": 2,
+      "importance": 84,
+      "date": "2026-12-16",
+      "officialDomain": "blog.cloudflare.com",
+      "officialUrl": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "So much crawling goes to waste. We looked at how to make it smarter.",
+        "en": "So much crawling goes to waste. We looked at how to make it smarter."
+      },
+      "summary": {
+        "ar": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+        "en": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed."
+      },
+      "fullText": {
+        "ar": [
+          "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed."
+        ],
+        "en": [
+          "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "So much crawling goes to waste. We looked at how to make it smarter."
+        ],
+        "en": [
+          "So much crawling goes to waste. We looked at how to make it smarter."
+        ]
+      }
+    },
+    {
       "id": "cloudflare-oidc-workers-bindings-2026-12-16",
       "companyId": "cloudflare",
       "companyName": "Cloudflare",
@@ -798,6 +1558,44 @@
         "en": [
           "Zero static keys for AWS, Google Cloud, Anthropic, and OpenAI.",
           "Keeps OIDC JWTs and short-lived tokens hidden from code, logs, and dependencies."
+        ]
+      }
+    },
+    {
+      "id": "huggingface-nvidia-kumo-labs-tabular-language-prediction-model-brings-ta-2026-12-15",
+      "companyId": "huggingface",
+      "companyName": "Hugging Face",
+      "tier": 2,
+      "importance": 86,
+      "date": "2026-12-15",
+      "officialDomain": "huggingface.co",
+      "officialUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+      },
+      "summary": {
+        "ar": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+      },
+      "fullText": {
+        "ar": [
+          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+        ],
+        "en": [
+          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+        ],
+        "en": [
+          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
         ]
       }
     },
@@ -886,6 +1684,44 @@
       }
     },
     {
+      "id": "mistral-introducing-mistral-crash-dynamics-2026-12-03",
+      "companyId": "mistral",
+      "companyName": "Mistral AI",
+      "tier": 2,
+      "importance": 87,
+      "date": "2026-12-03",
+      "officialDomain": "mistral.ai",
+      "officialUrl": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Introducing Mistral Crash Dynamics.",
+        "en": "Introducing Mistral Crash Dynamics."
+      },
+      "summary": {
+        "ar": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+        "en": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
+      },
+      "fullText": {
+        "ar": [
+          "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
+        ],
+        "en": [
+          "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Introducing Mistral Crash Dynamics."
+        ],
+        "en": [
+          "Introducing Mistral Crash Dynamics."
+        ]
+      }
+    },
+    {
       "id": "mistral-crash-dynamics-voxtral-2026-12-03",
       "companyId": "mistral",
       "companyName": "Mistral AI",
@@ -926,6 +1762,82 @@
           "Mistral Crash Dynamics physics foundation model for engineering.",
           "Keyrings & TextOrca distortion-free watermarking and detection.",
           "Voxtral Transcribe 3 real-time multilingual transcription (50+ languages)."
+        ]
+      }
+    },
+    {
+      "id": "mistral-keyrings-and-textorca-a-diversity-preserving-distortion-free-2026-12-02",
+      "companyId": "mistral",
+      "companyName": "Mistral AI",
+      "tier": 2,
+      "importance": 87,
+      "date": "2026-12-02",
+      "officialDomain": "mistral.ai",
+      "officialUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+        "en": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding"
+      },
+      "summary": {
+        "ar": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+        "en": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding"
+      },
+      "fullText": {
+        "ar": [
+          "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding"
+        ],
+        "en": [
+          "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding"
+        ],
+        "en": [
+          "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding"
+        ]
+      }
+    },
+    {
+      "id": "mistral-content-authenticity-and-detection-tools-for-generative-ai-t-2026-12-02",
+      "companyId": "mistral",
+      "companyName": "Mistral AI",
+      "tier": 2,
+      "importance": 87,
+      "date": "2026-12-02",
+      "officialDomain": "mistral.ai",
+      "officialUrl": "https://mistral.ai/news/content-authenticity/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Content authenticity and detection tools for generative AI transparency",
+        "en": "Content authenticity and detection tools for generative AI transparency"
+      },
+      "summary": {
+        "ar": "Content authenticity and detection tools for generative AI transparency",
+        "en": "Content authenticity and detection tools for generative AI transparency"
+      },
+      "fullText": {
+        "ar": [
+          "Content authenticity and detection tools for generative AI transparency"
+        ],
+        "en": [
+          "Content authenticity and detection tools for generative AI transparency"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Content authenticity and detection tools for generative AI transparency"
+        ],
+        "en": [
+          "Content authenticity and detection tools for generative AI transparency"
         ]
       }
     }
