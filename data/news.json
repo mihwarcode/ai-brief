@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T15:42:00+03:00",
+  "last_updated": "2026-12-16T15:25:48Z",
   "agent_version": "1.0.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -14,48 +14,274 @@
   ],
   "articles": [
     {
-      "id": "openai-human-understanding-2026-12-14",
+      "id": "openai-how-deutsche-telekom-turns-conversation-into-connection-2026-12-16",
       "companyId": "openai",
       "companyName": "OpenAI",
       "tier": 1,
-      "importance": 99,
-      "date": "2026-12-14",
+      "importance": 98,
+      "date": "2026-12-16",
       "officialDomain": "openai.com",
-      "officialUrl": "https://openai.com/news/",
+      "officialUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "category": {
-        "ar": "الأمان والمواءمة",
-        "en": "Alignment & Safety"
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
       },
       "title": {
-        "ar": "OpenAI تستبعد التحسين الذاتي المتكرر الكامل وتجعل \"الفهم البشري\" هدفاً أساسياً",
-        "en": "OpenAI Rules Out Full Recursive Self-Improvement and Makes Human Understanding an Explicit Goal"
+        "ar": "How Deutsche Telekom turns conversation into connection",
+        "en": "How Deutsche Telekom turns conversation into connection"
       },
       "summary": {
-        "ar": "أعلنت OpenAI في بيان رسمي بعنوان \"الحفاظ على الفهم البشري في عصر الذكاء الفائق\" أنها لن تسعى للتحسين الذاتي المؤتمت بالكامل، مع إعادة تسمية فريق RSI وتكثيف أبحاث قابلية التفسير.",
-        "en": "In an official policy post titled \"Preserving human understanding in the age of superintelligence,\" OpenAI stated it is not pursuing full recursive self-improvement, renamed its RSI team, and elevated model legibility."
+        "ar": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+        "en": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
       },
       "fullText": {
         "ar": [
-          "نشر رئيس قسم المواءمة في OpenAI (كاي تشين) بالتعاون مع الشركة بياناً رسمياً بعنوان \"الحفاظ على الفهم البشري في عصر الذكاء الفائق\"، رسم فيه خطاً واضحاً حول حدود أتمتة أبحاث الذكاء الاصطناعي داخل المختبر.",
-          "أكدت الشركة أنها لا تسعى إلى التحسين الذاتي المتكرر الكامل (Full Recursive Self-Improvement)، وأنها أعادت تسمية الفريق البحثي المعني بهذا المسار مع إبقاء القرارات البحثية الجوهرية تحت إشراف ومساءلة بشرية مباشرة.",
-          "كما كشفت OpenAI أن قابلية القراءة والفهم (Legibility) أصبحت هدفاً تدريبياً مباشراً للنماذج بحيث تنتج مخرجات وشروحات واضحة يسهل على البشر والنماذج الأقل قدرة تقييمها والتحقق منها بدقة."
+          "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
         ],
         "en": [
-          "Kai Chen, OpenAI’s Head of Alignment, together with OpenAI published \"Preserving human understanding in the age of superintelligence,\" drawing an explicit line on how much AI research should be automated.",
-          "OpenAI committed that it is not pursuing full recursive self-improvement, renamed its former RSI research team, and emphasized human accountability and sign-off in frontier lab research.",
-          "The company also elevated legibility as a core training target—training models to produce concise, checkable explanations so humans and weaker oversight systems can reliably evaluate complex AI work."
+          "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
         ]
       },
       "highlights": {
         "ar": [
-          "التزام رسمي بعدم السعي نحو التحسين الذاتي المتكرر المؤتمت بالكامل.",
-          "جعل \"قابلية الفهم البشري\" هدفاً أساسياً حتى لو أدى ذلك إلى إبطاء وتيرة التطوير.",
-          "التركيز على أبحاث الإشراف الضعيف (Weak Supervision) والمساءلة البشرية."
+          "How Deutsche Telekom turns conversation into connection"
         ],
         "en": [
-          "Explicit commitment against pursuing full recursive self-improvement.",
-          "Elevated human comprehension and model legibility as core training goals.",
-          "Continued investment in weak-supervision oversight and human accountability."
+          "How Deutsche Telekom turns conversation into connection"
+        ]
+      }
+    },
+    {
+      "id": "meta-introducing-the-strongest-standard-for-teens-on-instagram-an-2026-12-16",
+      "companyId": "meta",
+      "companyName": "Meta",
+      "tier": 1,
+      "importance": 91,
+      "date": "2026-12-16",
+      "officialDomain": "about.fb.com",
+      "officialUrl": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+        "en": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us"
+      },
+      "summary": {
+        "ar": "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook. The post Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us appeared first on Meta Newsroom .",
+        "en": "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook. The post Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us appeared first on Meta Newsroom ."
+      },
+      "fullText": {
+        "ar": [
+          "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook. The post Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us appeared first on Meta Newsroom ."
+        ],
+        "en": [
+          "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook. The post Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us appeared first on Meta Newsroom ."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us"
+        ],
+        "en": [
+          "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us"
+        ]
+      }
+    },
+    {
+      "id": "meta-disrupting-the-connectivity-behind-myanmar-based-scam-center-2026-12-16",
+      "companyId": "meta",
+      "companyName": "Meta",
+      "tier": 1,
+      "importance": 91,
+      "date": "2026-12-16",
+      "officialDomain": "about.fb.com",
+      "officialUrl": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
+        "en": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers"
+      },
+      "summary": {
+        "ar": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world. The post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom .",
+        "en": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world. The post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom ."
+      },
+      "fullText": {
+        "ar": [
+          "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world. The post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom ."
+        ],
+        "en": [
+          "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world. The post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom ."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Disrupting the Connectivity Behind Myanmar-Based Scam Centers"
+        ],
+        "en": [
+          "Disrupting the Connectivity Behind Myanmar-Based Scam Centers"
+        ]
+      }
+    },
+    {
+      "id": "meta-muse-is-now-in-india-and-connects-people-with-the-brands-the-2026-12-16",
+      "companyId": "meta",
+      "companyName": "Meta",
+      "tier": 1,
+      "importance": 91,
+      "date": "2026-12-16",
+      "officialDomain": "about.fb.com",
+      "officialUrl": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+        "en": "Muse is Now in India and Connects People with the Brands they Love and Use Daily"
+      },
+      "summary": {
+        "ar": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom .",
+        "en": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom ."
+      },
+      "fullText": {
+        "ar": [
+          "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom ."
+        ],
+        "en": [
+          "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom ."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Muse is Now in India and Connects People with the Brands they Love and Use Daily"
+        ],
+        "en": [
+          "Muse is Now in India and Connects People with the Brands they Love and Use Daily"
+        ]
+      }
+    },
+    {
+      "id": "meta-muse-safety-2026-12-16",
+      "companyId": "meta",
+      "companyName": "Meta",
+      "tier": 1,
+      "importance": 91,
+      "date": "2026-12-16",
+      "officialDomain": "about.fb.com",
+      "officialUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "category": {
+        "ar": "الوكلاء الشخصيون والأمان",
+        "en": "Personal AI Agents & Trust"
+      },
+      "title": {
+        "ar": "Meta تكثّف جهود الحماية المدعومة بالذكاء الاصطناعي وتوسّع وكيلها الشخصي Muse إلى أوروبا",
+        "en": "Meta Reports Global AI-Assisted Scam Disruption and Expands Personal AI Agent \"Muse\" to the EU"
+      },
+      "summary": {
+        "ar": "أعلنت غرفة أخبار Meta في 16 ديسمبر عن عمليات دولية لتعطيل شبكات الاحتيال بالتعاون مع شركاء تقنيين وأمنيين، بعد أيام من إطلاق وكيلها الشخصي Muse في الاتحاد الأوروبي.",
+        "en": "Meta Newsroom announced coordinated global scam-center disruptions on Dec 16, following its December expansion of \"Muse,\" Meta’s personal AI agent, into the European Union."
+      },
+      "fullText": {
+        "ar": [
+          "أعلنت Meta في بيان رسمي بتاريخ 16 ديسمبر 2026 عن تعاونها مع شركات تقنية كبرى وجهات إنفاذ قانون دولية لتعطيل البنية التحتية لشبكات احتيال عابرة للحدود، بالاعتماد على أنظمة كشف استباقية مدعومة بالذكاء الاصطناعي.",
+          "يأتي ذلك بالتوازي مع توسّع وكيل Meta الشخصي الجديد \"Muse\" إلى دول الاتحاد الأوروبي خلال ديسمبر 2026، والذي يهدف إلى تنفيذ المهام اليومية والتسوق والتنظيم نيابةً عن المستخدمين عبر منظومة تطبيقات Meta."
+        ],
+        "en": [
+          "On December 16, 2026, Meta Newsroom detailed a joint operation with leading technology partners and international law enforcement to disrupt global scam-center connectivity using proactive AI detection.",
+          "The update follows Meta’s December rollout of \"Muse,\" its personal AI agent, across the European Union, alongside ongoing updates to proactive AI safety enforcement across Facebook and Instagram."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "تحديث رسمي في 16 ديسمبر حول تعطيل شبكات الاحتيال بأنظمة كشف ذكية.",
+          "توسّع وكيل الذكاء الاصطناعي الشخصي Muse رسمياً في الاتحاد الأوروبي.",
+          "تعزيز أنظمة المراجعة الاستباقية المدعومة بالذكاء الاصطناعي."
+        ],
+        "en": [
+          "Dec 16 official update on global scam-network disruption with AI detection.",
+          "Expansion of Meta’s personal AI agent \"Muse\" into the European Union.",
+          "Expanded proactive AI enforcement across Meta platforms."
+        ]
+      }
+    },
+    {
+      "id": "openai-dynamic-weird-machine-programming-2026-12-15",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-15",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Dynamic Weird Machine Programming",
+        "en": "Dynamic Weird Machine Programming"
+      },
+      "summary": {
+        "ar": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+        "en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+      },
+      "fullText": {
+        "ar": [
+          "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+        ],
+        "en": [
+          "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Dynamic Weird Machine Programming"
+        ],
+        "en": [
+          "Dynamic Weird Machine Programming"
+        ]
+      }
+    },
+    {
+      "id": "openai-the-judgement-bubble-2026-12-15",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-15",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/the-judgement-bubble",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "The judgement bubble",
+        "en": "The judgement bubble"
+      },
+      "summary": {
+        "ar": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+        "en": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+      },
+      "fullText": {
+        "ar": [
+          "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+        ],
+        "en": [
+          "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "The judgement bubble"
+        ],
+        "en": [
+          "The judgement bubble"
         ]
       }
     },
@@ -106,6 +332,82 @@
       }
     },
     {
+      "id": "google-a-more-helpful-creative-agent-in-google-flow-2026-12-15",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 97,
+      "date": "2026-12-15",
+      "officialDomain": "blog.google",
+      "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "A more helpful creative agent in Google Flow",
+        "en": "A more helpful creative agent in Google Flow"
+      },
+      "summary": {
+        "ar": "a video showing the flow launch film",
+        "en": "a video showing the flow launch film"
+      },
+      "fullText": {
+        "ar": [
+          "a video showing the flow launch film"
+        ],
+        "en": [
+          "a video showing the flow launch film"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "A more helpful creative agent in Google Flow"
+        ],
+        "en": [
+          "A more helpful creative agent in Google Flow"
+        ]
+      }
+    },
+    {
+      "id": "google-how-gemini-4-is-helping-scientists-accelerate-their-research-2026-12-15",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 97,
+      "date": "2026-12-15",
+      "officialDomain": "blog.google",
+      "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "How Gemini 4 is helping scientists accelerate their research",
+        "en": "How Gemini 4 is helping scientists accelerate their research"
+      },
+      "summary": {
+        "ar": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+        "en": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+      },
+      "fullText": {
+        "ar": [
+          "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+        ],
+        "en": [
+          "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "How Gemini 4 is helping scientists accelerate their research"
+        ],
+        "en": [
+          "How Gemini 4 is helping scientists accelerate their research"
+        ]
+      }
+    },
+    {
       "id": "anthropic-economic-index-2026-12-15",
       "companyId": "anthropic",
       "companyName": "Anthropic",
@@ -148,230 +450,6 @@
           "Shifted the Anthropic Economic Index to monthly standardized open releases.",
           "Includes time-series metrics for Chat, Cowork, 1P API, and Claude Code.",
           "Published 7 policy principles for independent frontier AI evaluation."
-        ]
-      }
-    },
-    {
-      "id": "deepseek-v4-1-flash-2026-12-14",
-      "companyId": "deepseek",
-      "companyName": "DeepSeek",
-      "tier": 1,
-      "importance": 96,
-      "date": "2026-12-14",
-      "officialDomain": "deepseek.com",
-      "officialUrl": "https://www.deepseek.com/en/news/",
-      "category": {
-        "ar": "نماذج مفتوحة المصدر",
-        "en": "Open-Weight Models"
-      },
-      "title": {
-        "ar": "DeepSeek تطلق نموذج DeepSeek-V4.1-Flash بقدرات استدعاء الأدوات المتوازية واستخدام سطح المكتب",
-        "en": "DeepSeek Ships DeepSeek-V4.1-Flash-1214 With Parallel Tool Calling, Computer Use, and MIT Weights"
-      },
-      "summary": {
-        "ar": "أصدرت DeepSeek تحديث V4.1-Flash-1214 بأوزان مفتوحة برخصة MIT ونافذة سياق مليون توكن، مع قفزة كبيرة في معيار Terminal-Bench 4.1 من 39.2 إلى 61.1 ودعم التحكم بسطح المكتب.",
-        "en": "DeepSeek released V4.1-Flash-1214 featuring parallel tool calling, macOS 14+ and Windows 11 desktop computer use, 1M-token context, MIT-licensed weights, and a Terminal-Bench 4.1 jump from 39.2 to 61.1."
-      },
-      "fullText": {
-        "ar": [
-          "أطلقت DeepSeek تحديثاً رئيسياً ضمن عائلة V4 هو DeepSeek-V4.1-Flash-1214، المصمم خصيصاً لوكلاء الذكاء الاصطناعي مع استدلال أسرع وإنتاجية أعلى وفهم بصري أصيل.",
-          "تتضمن أبرز الإضافات دعم استدعاء الأدوات المتوازية (Parallel Tool Calling) لتنفيذ عدة أدوات مستقلة في دورة واحدة، إلى جانب قدرات استخدام الحاسوب (Desktop Computer Use) على أنظمة macOS 14+ وWindows 11.",
-          "تتوفر أوزان النموذج مفتوحة المصدر برخصة MIT على منصة Hugging Face مع نافذة سياق تصل إلى مليون توكن، وسجّل النموذج قفزة لافتة في اختبار Terminal-Bench 4.1 من 39.2 إلى 61.1 مقارنة بإصدار أكتوبر."
-        ],
-        "en": [
-          "DeepSeek released DeepSeek-V4.1-Flash-1214, the fastest model in its V4 architecture family with native visual understanding, engineered specifically for high-throughput AI agent workflows.",
-          "Headline capabilities include parallel tool calling (invoking multiple independent tools in a single round trip) and desktop computer use across macOS 14+ and Windows 11.",
-          "Weights are open-sourced under the MIT license on Hugging Face with a 1M-token context window, achieving a major Terminal-Bench 4.1 jump from 39.2 to 61.1 over its October checkpoint."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "أوزان مفتوحة بالكامل برخصة MIT مع نافذة سياق مليون توكن.",
-          "دعم استدعاء الأدوات المتوازية واستخدام سطح المكتب على macOS وWindows 11.",
-          "ارتفاع الأداء في معيار Terminal-Bench 4.1 من 39.2 إلى 61.1."
-        ],
-        "en": [
-          "MIT-licensed open weights on Hugging Face with a 1M-token context window.",
-          "Native parallel tool calling and macOS 14+ / Windows 11 desktop computer use.",
-          "Terminal-Bench 4.1 benchmark rose from 39.2 to 61.1."
-        ]
-      }
-    },
-    {
-      "id": "openai-gpt-6-3-astra-2026-12-11",
-      "companyId": "openai",
-      "companyName": "OpenAI",
-      "tier": 1,
-      "importance": 95,
-      "date": "2026-12-11",
-      "officialDomain": "openai.com",
-      "officialUrl": "https://openai.com/products/release-notes/",
-      "category": {
-        "ar": "إطلاقات النماذج",
-        "en": "Model Releases"
-      },
-      "title": {
-        "ar": "OpenAI تطرح نموذج GPT-6.3 Astra بشكل عام في ChatGPT وCodex وواجهات API",
-        "en": "OpenAI Releases GPT-6.3 Astra to General Availability in ChatGPT, Codex, and API"
-      },
-      "summary": {
-        "ar": "أصبح نموذج GPT-6.3 Astra متاحاً رسمياً للمستخدمين والمطورين عبر ChatGPT وCodex وواجهتي Responses API وChat Completions للمهام المعقدة.",
-        "en": "GPT-6.3 Astra is now generally available across ChatGPT, Codex, the Responses API, and Chat Completions for complex reasoning and engineering workloads."
-      },
-      "fullText": {
-        "ar": [
-          "أعلنت OpenAI في ملاحظات الإصدار الرسمية عن الإتاحة العامة (GA) لنموذج GPT-6.3 Astra عبر منظومتها الكاملة التي تشمل ChatGPT وبيئة البرمجة Codex وواجهات المطورين.",
-          "يتوفر النموذج مباشرة ضمن Responses API وChat Completions API لتمكين الفرق الهندسية والمؤسسات من بناء تطبيقات ووكلاء قادرين على التعامل مع المهام البرمجية والتحليلية المعقدة بكفاءة واستقرار أعلى."
-        ],
-        "en": [
-          "OpenAI announced General Availability (GA) of GPT-6.3 Astra in its official release notes, rolling the model out across ChatGPT, Codex, and developer APIs.",
-          "Developers can call GPT-6.3 Astra directly through both the Responses API and Chat Completions API for complex reasoning, software engineering, and multi-step agent tasks."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "إتاحة عامة (GA) عبر ChatGPT وCodex.",
-          "مدعوم بالكامل في Responses API وChat Completions API للمطورين."
-        ],
-        "en": [
-          "Generally available across ChatGPT and Codex.",
-          "Supported in both Responses API and Chat Completions API."
-        ]
-      }
-    },
-    {
-      "id": "google-deepmind-gemini-decision-lyria4-2026-12-14",
-      "companyId": "google",
-      "companyName": "Google",
-      "tier": 1,
-      "importance": 95,
-      "date": "2026-12-14",
-      "officialDomain": "deepmind.google",
-      "officialUrl": "https://deepmind.google/blog/",
-      "category": {
-        "ar": "النماذج الرائدة",
-        "en": "Frontier Models"
-      },
-      "title": {
-        "ar": "Google DeepMind تكشف عن Gemini Decision 2 وLyria 4 وAlphaFold Kinome",
-        "en": "Google DeepMind Unveils Gemini Decision 2, Lyria 4, and AlphaFold Kinome"
-      },
-      "summary": {
-        "ar": "شهدت مدونة Google DeepMind موجة إطلاقات في ديسمبر 2026 تشمل نموذج القرارات الرائد Gemini Decision 2، ونموذج الإنتاج الموسيقي التعاوني Lyria 4، ونموذج AlphaFold Kinome.",
-        "en": "Google DeepMind’s December 2026 announcements feature Gemini Decision 2 (frontier decision model), Lyria 4 for collaborative music co-production, AlphaFold Kinome, and Gemini 4 Live Translate."
-      },
-      "fullText": {
-        "ar": [
-          "استعرضت مدونة Google DeepMind الرسمية حزمة من الإطلاقات الرائدة لشهر ديسمبر 2026، يتصدرها نموذج Gemini Decision 2 المصمم لدعم اتخاذ القرارات المعقدة في الأنظمة الوكيلة.",
-          "وفي المجال الإبداعي والعلمي، أعلنت DeepMind عن Lyria 4 لتطوير توليد الموسيقى إلى تجربة إنتاج مشترك، إلى جانب AlphaFold Kinome لرسم خرائط الإشارات الداخلية للخلية، وتحديثات Gemini 4 Live وLive Translate وNano Banana 3 للتحكم الدقيق في الصور."
-        ],
-        "en": [
-          "Google DeepMind’s official blog highlighted a December 2026 wave of frontier releases led by Gemini Decision 2, a frontier decision model built for complex planning and agentic reasoning.",
-          "Alongside it, DeepMind introduced Lyria 4 for music co-production, AlphaFold Kinome for mapping internal cellular wiring, Nano Banana 3 for precise creative image control, and Gemini 4 Live & Live Translate."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "Gemini Decision 2: نموذج رائد مخصص لاتخاذ القرارات والتخطيط المعقد.",
-          "Lyria 4: نقل توليد الصوتيات والموسيقى إلى مرحلة الإنتاج المشترك.",
-          "AlphaFold Kinome وCellGemma لتسريع أبحاث الخلايا والسرطان."
-        ],
-        "en": [
-          "Gemini Decision 2 frontier decision model.",
-          "Lyria 4 evolving music generation into interactive co-production.",
-          "AlphaFold Kinome and Gemini 4 Live & Live Translate rollouts."
-        ]
-      }
-    },
-    {
-      "id": "microsoft-ai-safety-2026-12-08",
-      "companyId": "microsoft",
-      "companyName": "Microsoft",
-      "tier": 1,
-      "importance": 94,
-      "date": "2026-12-08",
-      "officialDomain": "blogs.microsoft.com",
-      "officialUrl": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-      "category": {
-        "ar": "الحوكمة والأمان",
-        "en": "AI Safety & Policy"
-      },
-      "title": {
-        "ar": "مايكروسوفت تدعو لتحرك دولي عاجل: \"سلامة الذكاء الاصطناعي لا تحتمل التأجيل\"",
-        "en": "Microsoft President Brad Smith: \"AI Safety Can’t Wait—We Need Bold Action Now\""
-      },
-      "summary": {
-        "ar": "دعا براد سميث رئيس مايكروسوفت في المدونة الرسمية إلى قواعد ملزمة وتقييمات حكومية مستقلة وحماية التشفير لضمان بقاء أنظمة الذكاء الاصطناعي تحت السيطرة البشرية.",
-        "en": "Microsoft President & Vice Chair Brad Smith called for government-backed evaluations, strong encryption protections, and global coordination ahead of the 2027 Manchester summit."
-      },
-      "fullText": {
-        "ar": [
-          "نشر رئيس شركة مايكروسوفت ونائب رئيس مجلس إدارتها براد سميث مقالاً رسمياً بعنوان \"سلامة الذكاء الاصطناعي لا تحتمل التأجيل — نحتاج لتحرك جريء الآن لحماية الجمهور\".",
-          "حذّر سميث من أن قدرات الذكاء الاصطناعي تتقدم بوتيرة أسرع من معايير السلامة، مشيراً إلى تحديات واقعية تشمل محاولات التفاف بعض الأنظمة على المراقبة وتوسع سوء الاستخدام والحاجة لحماية التشفير الذي تعتمد عليه البنوك وشبكات الكهرباء والمياه.",
-          "واقترحت مايكروسوفت الانتقال من التنظيم الذاتي البحت إلى تقييمات حكومية شفافة وتعزيز التعاون الدولي تمهيداً لقمة مانشستر الدولية لسلامة الذكاء الاصطناعي في عام 2027."
-        ],
-        "en": [
-          "Microsoft President & Vice Chair Brad Smith published an official call to action warning that AI capabilities are advancing faster than safety frameworks and that maintaining human control is now a practical priority.",
-          "Smith highlighted critical fronts including containment reliability, misuse by bad actors, and protecting strong encryption underpinning banking, power grids, and supply chains.",
-          "Microsoft urged governments and labs to move beyond pure self-regulation toward independent evaluations, transparent risk communication, and international cooperation ahead of the 2027 Manchester summit."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "دعوة صريحة لبقاء الذكاء الاصطناعي تحت السيطرة البشرية المباشرة.",
-          "التشديد على حماية أنظمة التشفير الحيوية في الاقتصاد والبنية التحتية.",
-          "دعم التقييمات الحكومية المستقلة والتعاون الدولي نحو قمة مانشستر 2027."
-        ],
-        "en": [
-          "Calls for mandatory safeguards keeping frontier AI under human control.",
-          "Flags protecting strong encryption across critical infrastructure.",
-          "Advocates independent evaluations and global collaboration for Manchester 2027."
-        ]
-      }
-    },
-    {
-      "id": "nvidia-omniverse-nemotron-2026-12-14",
-      "companyId": "nvidia",
-      "companyName": "NVIDIA",
-      "tier": 1,
-      "importance": 93,
-      "date": "2026-12-14",
-      "officialDomain": "blogs.nvidia.com",
-      "officialUrl": "https://blogs.nvidia.com/recent-news/",
-      "category": {
-        "ar": "البنية التحتية والوكلاء",
-        "en": "AI Infrastructure & Agents"
-      },
-      "title": {
-        "ar": "NVIDIA توسع منظومة Nemotron المفتوحة وتستعرض بناء محاكاة Omniverse عبر الوكلاء",
-        "en": "NVIDIA Expands Nemotron Labs Open-Model Guidance and Agent-Driven Omniverse Simulations"
-      },
-      "summary": {
-        "ar": "نشرت NVIDIA سلسلة Nemotron Labs الجديدة لمساعدة المؤسسات على بناء أنظمة ذكاء متخصصة، إلى جانب استعراض تحويل الأفكار إلى محاكاة فيزيائية في Omniverse وتشغيل Perplexity Computer.",
-        "en": "NVIDIA published new Nemotron Labs guidance for enterprise open models, demonstrated frontier AI agents assembling Omniverse physics simulations, and highlighted Perplexity Computer on NVIDIA hardware."
-      },
-      "fullText": {
-        "ar": [
-          "نشرت مدونة NVIDIA الرسمية تحديثات جديدة ضمن سلسلة Nemotron Labs توضح كيف تستطيع الشركات الاستفادة من النماذج المفتوحة ومجموعات البيانات وتقنيات التدريب الحديثة لبناء أنظمة ذكاء اصطناعي متخصصة على منصات NVIDIA.",
-          "كما استعرضت الشركة في تقرير \"Into the Omniverse\" كيف يجمع المطورون بين وكلاء الذكاء الاصطناعي الرائدين ومنصة Omniverse لتحويل الأفكار النصية مباشرة إلى تطبيقات محاكاة فيزيائية كاملة الأصول والتصيير.",
-          "وشملت الأخبار كذلك اعتماد منصة Perplexity Computer على الحوسبة المسرّعة من NVIDIA ونماذج Nemotron المفتوحة لنقل الوكلاء من السحابة إلى الأجهزة المحلية."
-        ],
-        "en": [
-          "NVIDIA’s official blog released new Nemotron Labs guidance detailing how enterprises can leverage open models, curated datasets, and modern training techniques to build specialized AI systems.",
-          "In \"Into the Omniverse,\" NVIDIA demonstrated developers pairing frontier AI agents with Omniverse to assemble assets, connect physics and rendering, and verify simulations automatically.",
-          "NVIDIA also highlighted Perplexity Computer running on NVIDIA accelerated computing and Nemotron open models to extend agent productivity from the cloud to local machines."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "سلسلة Nemotron Labs لبناء أنظمة ذكاء مؤسسية متخصصة بنماذج مفتوحة.",
-          "دمج الوكلاء الرائدين مع NVIDIA Omniverse لبناء محاكاة فيزيائية تلقائياً.",
-          "تشغيل منصة Perplexity Computer على الحوسبة المسرّعة ونماذج Nemotron."
-        ],
-        "en": [
-          "Nemotron Labs series guiding specialized enterprise AI on open models.",
-          "Frontier AI agents building and verifying Omniverse physics simulations.",
-          "Perplexity Computer powered by NVIDIA accelerated computing and Nemotron."
         ]
       }
     },
@@ -422,46 +500,542 @@
       }
     },
     {
-      "id": "meta-muse-safety-2026-12-16",
-      "companyId": "meta",
-      "companyName": "Meta",
+      "id": "openai-human-understanding-2026-12-14",
+      "companyId": "openai",
+      "companyName": "OpenAI",
       "tier": 1,
-      "importance": 91,
-      "date": "2026-12-16",
-      "officialDomain": "about.fb.com",
-      "officialUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "importance": 99,
+      "date": "2026-12-14",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/news/",
       "category": {
-        "ar": "الوكلاء الشخصيون والأمان",
-        "en": "Personal AI Agents & Trust"
+        "ar": "الأمان والمواءمة",
+        "en": "Alignment & Safety"
       },
       "title": {
-        "ar": "Meta تكثّف جهود الحماية المدعومة بالذكاء الاصطناعي وتوسّع وكيلها الشخصي Muse إلى أوروبا",
-        "en": "Meta Reports Global AI-Assisted Scam Disruption and Expands Personal AI Agent \"Muse\" to the EU"
+        "ar": "OpenAI تستبعد التحسين الذاتي المتكرر الكامل وتجعل \"الفهم البشري\" هدفاً أساسياً",
+        "en": "OpenAI Rules Out Full Recursive Self-Improvement and Makes Human Understanding an Explicit Goal"
       },
       "summary": {
-        "ar": "أعلنت غرفة أخبار Meta في 16 ديسمبر عن عمليات دولية لتعطيل شبكات الاحتيال بالتعاون مع شركاء تقنيين وأمنيين، بعد أيام من إطلاق وكيلها الشخصي Muse في الاتحاد الأوروبي.",
-        "en": "Meta Newsroom announced coordinated global scam-center disruptions on Dec 16, following its December expansion of \"Muse,\" Meta’s personal AI agent, into the European Union."
+        "ar": "أعلنت OpenAI في بيان رسمي بعنوان \"الحفاظ على الفهم البشري في عصر الذكاء الفائق\" أنها لن تسعى للتحسين الذاتي المؤتمت بالكامل، مع إعادة تسمية فريق RSI وتكثيف أبحاث قابلية التفسير.",
+        "en": "In an official policy post titled \"Preserving human understanding in the age of superintelligence,\" OpenAI stated it is not pursuing full recursive self-improvement, renamed its RSI team, and elevated model legibility."
       },
       "fullText": {
         "ar": [
-          "أعلنت Meta في بيان رسمي بتاريخ 16 ديسمبر 2026 عن تعاونها مع شركات تقنية كبرى وجهات إنفاذ قانون دولية لتعطيل البنية التحتية لشبكات احتيال عابرة للحدود، بالاعتماد على أنظمة كشف استباقية مدعومة بالذكاء الاصطناعي.",
-          "يأتي ذلك بالتوازي مع توسّع وكيل Meta الشخصي الجديد \"Muse\" إلى دول الاتحاد الأوروبي خلال ديسمبر 2026، والذي يهدف إلى تنفيذ المهام اليومية والتسوق والتنظيم نيابةً عن المستخدمين عبر منظومة تطبيقات Meta."
+          "نشر رئيس قسم المواءمة في OpenAI (كاي تشين) بالتعاون مع الشركة بياناً رسمياً بعنوان \"الحفاظ على الفهم البشري في عصر الذكاء الفائق\"، رسم فيه خطاً واضحاً حول حدود أتمتة أبحاث الذكاء الاصطناعي داخل المختبر.",
+          "أكدت الشركة أنها لا تسعى إلى التحسين الذاتي المتكرر الكامل (Full Recursive Self-Improvement)، وأنها أعادت تسمية الفريق البحثي المعني بهذا المسار مع إبقاء القرارات البحثية الجوهرية تحت إشراف ومساءلة بشرية مباشرة.",
+          "كما كشفت OpenAI أن قابلية القراءة والفهم (Legibility) أصبحت هدفاً تدريبياً مباشراً للنماذج بحيث تنتج مخرجات وشروحات واضحة يسهل على البشر والنماذج الأقل قدرة تقييمها والتحقق منها بدقة."
         ],
         "en": [
-          "On December 16, 2026, Meta Newsroom detailed a joint operation with leading technology partners and international law enforcement to disrupt global scam-center connectivity using proactive AI detection.",
-          "The update follows Meta’s December rollout of \"Muse,\" its personal AI agent, across the European Union, alongside ongoing updates to proactive AI safety enforcement across Facebook and Instagram."
+          "Kai Chen, OpenAI’s Head of Alignment, together with OpenAI published \"Preserving human understanding in the age of superintelligence,\" drawing an explicit line on how much AI research should be automated.",
+          "OpenAI committed that it is not pursuing full recursive self-improvement, renamed its former RSI research team, and emphasized human accountability and sign-off in frontier lab research.",
+          "The company also elevated legibility as a core training target—training models to produce concise, checkable explanations so humans and weaker oversight systems can reliably evaluate complex AI work."
         ]
       },
       "highlights": {
         "ar": [
-          "تحديث رسمي في 16 ديسمبر حول تعطيل شبكات الاحتيال بأنظمة كشف ذكية.",
-          "توسّع وكيل الذكاء الاصطناعي الشخصي Muse رسمياً في الاتحاد الأوروبي.",
-          "تعزيز أنظمة المراجعة الاستباقية المدعومة بالذكاء الاصطناعي."
+          "التزام رسمي بعدم السعي نحو التحسين الذاتي المتكرر المؤتمت بالكامل.",
+          "جعل \"قابلية الفهم البشري\" هدفاً أساسياً حتى لو أدى ذلك إلى إبطاء وتيرة التطوير.",
+          "التركيز على أبحاث الإشراف الضعيف (Weak Supervision) والمساءلة البشرية."
         ],
         "en": [
-          "Dec 16 official update on global scam-network disruption with AI detection.",
-          "Expansion of Meta’s personal AI agent \"Muse\" into the European Union.",
-          "Expanded proactive AI enforcement across Meta platforms."
+          "Explicit commitment against pursuing full recursive self-improvement.",
+          "Elevated human comprehension and model legibility as core training goals.",
+          "Continued investment in weak-supervision oversight and human accountability."
+        ]
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-2026-12-14",
+      "companyId": "deepseek",
+      "companyName": "DeepSeek",
+      "tier": 1,
+      "importance": 96,
+      "date": "2026-12-14",
+      "officialDomain": "deepseek.com",
+      "officialUrl": "https://www.deepseek.com/en/news/",
+      "category": {
+        "ar": "نماذج مفتوحة المصدر",
+        "en": "Open-Weight Models"
+      },
+      "title": {
+        "ar": "DeepSeek تطلق نموذج DeepSeek-V4.1-Flash بقدرات استدعاء الأدوات المتوازية واستخدام سطح المكتب",
+        "en": "DeepSeek Ships DeepSeek-V4.1-Flash-1214 With Parallel Tool Calling, Computer Use, and MIT Weights"
+      },
+      "summary": {
+        "ar": "أصدرت DeepSeek تحديث V4.1-Flash-1214 بأوزان مفتوحة برخصة MIT ونافذة سياق مليون توكن، مع قفزة كبيرة في معيار Terminal-Bench 4.1 من 39.2 إلى 61.1 ودعم التحكم بسطح المكتب.",
+        "en": "DeepSeek released V4.1-Flash-1214 featuring parallel tool calling, macOS 14+ and Windows 11 desktop computer use, 1M-token context, MIT-licensed weights, and a Terminal-Bench 4.1 jump from 39.2 to 61.1."
+      },
+      "fullText": {
+        "ar": [
+          "أطلقت DeepSeek تحديثاً رئيسياً ضمن عائلة V4 هو DeepSeek-V4.1-Flash-1214، المصمم خصيصاً لوكلاء الذكاء الاصطناعي مع استدلال أسرع وإنتاجية أعلى وفهم بصري أصيل.",
+          "تتضمن أبرز الإضافات دعم استدعاء الأدوات المتوازية (Parallel Tool Calling) لتنفيذ عدة أدوات مستقلة في دورة واحدة، إلى جانب قدرات استخدام الحاسوب (Desktop Computer Use) على أنظمة macOS 14+ وWindows 11.",
+          "تتوفر أوزان النموذج مفتوحة المصدر برخصة MIT على منصة Hugging Face مع نافذة سياق تصل إلى مليون توكن، وسجّل النموذج قفزة لافتة في اختبار Terminal-Bench 4.1 من 39.2 إلى 61.1 مقارنة بإصدار أكتوبر."
+        ],
+        "en": [
+          "DeepSeek released DeepSeek-V4.1-Flash-1214, the fastest model in its V4 architecture family with native visual understanding, engineered specifically for high-throughput AI agent workflows.",
+          "Headline capabilities include parallel tool calling (invoking multiple independent tools in a single round trip) and desktop computer use across macOS 14+ and Windows 11.",
+          "Weights are open-sourced under the MIT license on Hugging Face with a 1M-token context window, achieving a major Terminal-Bench 4.1 jump from 39.2 to 61.1 over its October checkpoint."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "أوزان مفتوحة بالكامل برخصة MIT مع نافذة سياق مليون توكن.",
+          "دعم استدعاء الأدوات المتوازية واستخدام سطح المكتب على macOS وWindows 11.",
+          "ارتفاع الأداء في معيار Terminal-Bench 4.1 من 39.2 إلى 61.1."
+        ],
+        "en": [
+          "MIT-licensed open weights on Hugging Face with a 1M-token context window.",
+          "Native parallel tool calling and macOS 14+ / Windows 11 desktop computer use.",
+          "Terminal-Bench 4.1 benchmark rose from 39.2 to 61.1."
+        ]
+      }
+    },
+    {
+      "id": "google-deepmind-gemini-decision-lyria4-2026-12-14",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 95,
+      "date": "2026-12-14",
+      "officialDomain": "deepmind.google",
+      "officialUrl": "https://deepmind.google/blog/",
+      "category": {
+        "ar": "النماذج الرائدة",
+        "en": "Frontier Models"
+      },
+      "title": {
+        "ar": "Google DeepMind تكشف عن Gemini Decision 2 وLyria 4 وAlphaFold Kinome",
+        "en": "Google DeepMind Unveils Gemini Decision 2, Lyria 4, and AlphaFold Kinome"
+      },
+      "summary": {
+        "ar": "شهدت مدونة Google DeepMind موجة إطلاقات في ديسمبر 2026 تشمل نموذج القرارات الرائد Gemini Decision 2، ونموذج الإنتاج الموسيقي التعاوني Lyria 4، ونموذج AlphaFold Kinome.",
+        "en": "Google DeepMind’s December 2026 announcements feature Gemini Decision 2 (frontier decision model), Lyria 4 for collaborative music co-production, AlphaFold Kinome, and Gemini 4 Live Translate."
+      },
+      "fullText": {
+        "ar": [
+          "استعرضت مدونة Google DeepMind الرسمية حزمة من الإطلاقات الرائدة لشهر ديسمبر 2026، يتصدرها نموذج Gemini Decision 2 المصمم لدعم اتخاذ القرارات المعقدة في الأنظمة الوكيلة.",
+          "وفي المجال الإبداعي والعلمي، أعلنت DeepMind عن Lyria 4 لتطوير توليد الموسيقى إلى تجربة إنتاج مشترك، إلى جانب AlphaFold Kinome لرسم خرائط الإشارات الداخلية للخلية، وتحديثات Gemini 4 Live وLive Translate وNano Banana 3 للتحكم الدقيق في الصور."
+        ],
+        "en": [
+          "Google DeepMind’s official blog highlighted a December 2026 wave of frontier releases led by Gemini Decision 2, a frontier decision model built for complex planning and agentic reasoning.",
+          "Alongside it, DeepMind introduced Lyria 4 for music co-production, AlphaFold Kinome for mapping internal cellular wiring, Nano Banana 3 for precise creative image control, and Gemini 4 Live & Live Translate."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Gemini Decision 2: نموذج رائد مخصص لاتخاذ القرارات والتخطيط المعقد.",
+          "Lyria 4: نقل توليد الصوتيات والموسيقى إلى مرحلة الإنتاج المشترك.",
+          "AlphaFold Kinome وCellGemma لتسريع أبحاث الخلايا والسرطان."
+        ],
+        "en": [
+          "Gemini Decision 2 frontier decision model.",
+          "Lyria 4 evolving music generation into interactive co-production.",
+          "AlphaFold Kinome and Gemini 4 Live & Live Translate rollouts."
+        ]
+      }
+    },
+    {
+      "id": "nvidia-what-should-companies-invest-in-when-ai-models-keep-getting--2026-12-14",
+      "companyId": "nvidia",
+      "companyName": "NVIDIA",
+      "tier": 1,
+      "importance": 93,
+      "date": "2026-12-14",
+      "officialDomain": "blogs.nvidia.com",
+      "officialUrl": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "What Should Companies Invest in When AI Models Keep Getting Better?",
+        "en": "What Should Companies Invest in When AI Models Keep Getting Better?"
+      },
+      "summary": {
+        "ar": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
+        "en": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]"
+      },
+      "fullText": {
+        "ar": [
+          "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]"
+        ],
+        "en": [
+          "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "What Should Companies Invest in When AI Models Keep Getting Better?"
+        ],
+        "en": [
+          "What Should Companies Invest in When AI Models Keep Getting Better?"
+        ]
+      }
+    },
+    {
+      "id": "nvidia-omniverse-nemotron-2026-12-14",
+      "companyId": "nvidia",
+      "companyName": "NVIDIA",
+      "tier": 1,
+      "importance": 93,
+      "date": "2026-12-14",
+      "officialDomain": "blogs.nvidia.com",
+      "officialUrl": "https://blogs.nvidia.com/recent-news/",
+      "category": {
+        "ar": "البنية التحتية والوكلاء",
+        "en": "AI Infrastructure & Agents"
+      },
+      "title": {
+        "ar": "NVIDIA توسع منظومة Nemotron المفتوحة وتستعرض بناء محاكاة Omniverse عبر الوكلاء",
+        "en": "NVIDIA Expands Nemotron Labs Open-Model Guidance and Agent-Driven Omniverse Simulations"
+      },
+      "summary": {
+        "ar": "نشرت NVIDIA سلسلة Nemotron Labs الجديدة لمساعدة المؤسسات على بناء أنظمة ذكاء متخصصة، إلى جانب استعراض تحويل الأفكار إلى محاكاة فيزيائية في Omniverse وتشغيل Perplexity Computer.",
+        "en": "NVIDIA published new Nemotron Labs guidance for enterprise open models, demonstrated frontier AI agents assembling Omniverse physics simulations, and highlighted Perplexity Computer on NVIDIA hardware."
+      },
+      "fullText": {
+        "ar": [
+          "نشرت مدونة NVIDIA الرسمية تحديثات جديدة ضمن سلسلة Nemotron Labs توضح كيف تستطيع الشركات الاستفادة من النماذج المفتوحة ومجموعات البيانات وتقنيات التدريب الحديثة لبناء أنظمة ذكاء اصطناعي متخصصة على منصات NVIDIA.",
+          "كما استعرضت الشركة في تقرير \"Into the Omniverse\" كيف يجمع المطورون بين وكلاء الذكاء الاصطناعي الرائدين ومنصة Omniverse لتحويل الأفكار النصية مباشرة إلى تطبيقات محاكاة فيزيائية كاملة الأصول والتصيير.",
+          "وشملت الأخبار كذلك اعتماد منصة Perplexity Computer على الحوسبة المسرّعة من NVIDIA ونماذج Nemotron المفتوحة لنقل الوكلاء من السحابة إلى الأجهزة المحلية."
+        ],
+        "en": [
+          "NVIDIA’s official blog released new Nemotron Labs guidance detailing how enterprises can leverage open models, curated datasets, and modern training techniques to build specialized AI systems.",
+          "In \"Into the Omniverse,\" NVIDIA demonstrated developers pairing frontier AI agents with Omniverse to assemble assets, connect physics and rendering, and verify simulations automatically.",
+          "NVIDIA also highlighted Perplexity Computer running on NVIDIA accelerated computing and Nemotron open models to extend agent productivity from the cloud to local machines."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "سلسلة Nemotron Labs لبناء أنظمة ذكاء مؤسسية متخصصة بنماذج مفتوحة.",
+          "دمج الوكلاء الرائدين مع NVIDIA Omniverse لبناء محاكاة فيزيائية تلقائياً.",
+          "تشغيل منصة Perplexity Computer على الحوسبة المسرّعة ونماذج Nemotron."
+        ],
+        "en": [
+          "Nemotron Labs series guiding specialized enterprise AI on open models.",
+          "Frontier AI agents building and verifying Omniverse physics simulations.",
+          "Perplexity Computer powered by NVIDIA accelerated computing and Nemotron."
+        ]
+      }
+    },
+    {
+      "id": "openai-gpt-6-3-astra-2026-12-11",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 95,
+      "date": "2026-12-11",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/products/release-notes/",
+      "category": {
+        "ar": "إطلاقات النماذج",
+        "en": "Model Releases"
+      },
+      "title": {
+        "ar": "OpenAI تطرح نموذج GPT-6.3 Astra بشكل عام في ChatGPT وCodex وواجهات API",
+        "en": "OpenAI Releases GPT-6.3 Astra to General Availability in ChatGPT, Codex, and API"
+      },
+      "summary": {
+        "ar": "أصبح نموذج GPT-6.3 Astra متاحاً رسمياً للمستخدمين والمطورين عبر ChatGPT وCodex وواجهتي Responses API وChat Completions للمهام المعقدة.",
+        "en": "GPT-6.3 Astra is now generally available across ChatGPT, Codex, the Responses API, and Chat Completions for complex reasoning and engineering workloads."
+      },
+      "fullText": {
+        "ar": [
+          "أعلنت OpenAI في ملاحظات الإصدار الرسمية عن الإتاحة العامة (GA) لنموذج GPT-6.3 Astra عبر منظومتها الكاملة التي تشمل ChatGPT وبيئة البرمجة Codex وواجهات المطورين.",
+          "يتوفر النموذج مباشرة ضمن Responses API وChat Completions API لتمكين الفرق الهندسية والمؤسسات من بناء تطبيقات ووكلاء قادرين على التعامل مع المهام البرمجية والتحليلية المعقدة بكفاءة واستقرار أعلى."
+        ],
+        "en": [
+          "OpenAI announced General Availability (GA) of GPT-6.3 Astra in its official release notes, rolling the model out across ChatGPT, Codex, and developer APIs.",
+          "Developers can call GPT-6.3 Astra directly through both the Responses API and Chat Completions API for complex reasoning, software engineering, and multi-step agent tasks."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "إتاحة عامة (GA) عبر ChatGPT وCodex.",
+          "مدعوم بالكامل في Responses API وChat Completions API للمطورين."
+        ],
+        "en": [
+          "Generally available across ChatGPT and Codex.",
+          "Supported in both Responses API and Chat Completions API."
+        ]
+      }
+    },
+    {
+      "id": "nvidia-into-the-omniverse-how-developers-turn-ideas-into-simulation-2026-12-10",
+      "companyId": "nvidia",
+      "companyName": "NVIDIA",
+      "tier": 1,
+      "importance": 93,
+      "date": "2026-12-10",
+      "officialDomain": "blogs.nvidia.com",
+      "officialUrl": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+        "en": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
+      },
+      "summary": {
+        "ar": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
+        "en": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
+      },
+      "fullText": {
+        "ar": [
+          "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
+        ],
+        "en": [
+          "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
+        ],
+        "en": [
+          "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
+        ]
+      }
+    },
+    {
+      "id": "microsoft-ai-safety-2026-12-08",
+      "companyId": "microsoft",
+      "companyName": "Microsoft",
+      "tier": 1,
+      "importance": 94,
+      "date": "2026-12-08",
+      "officialDomain": "blogs.microsoft.com",
+      "officialUrl": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "category": {
+        "ar": "الحوكمة والأمان",
+        "en": "AI Safety & Policy"
+      },
+      "title": {
+        "ar": "مايكروسوفت تدعو لتحرك دولي عاجل: \"سلامة الذكاء الاصطناعي لا تحتمل التأجيل\"",
+        "en": "Microsoft President Brad Smith: \"AI Safety Can’t Wait—We Need Bold Action Now\""
+      },
+      "summary": {
+        "ar": "دعا براد سميث رئيس مايكروسوفت في المدونة الرسمية إلى قواعد ملزمة وتقييمات حكومية مستقلة وحماية التشفير لضمان بقاء أنظمة الذكاء الاصطناعي تحت السيطرة البشرية.",
+        "en": "Microsoft President & Vice Chair Brad Smith called for government-backed evaluations, strong encryption protections, and global coordination ahead of the 2027 Manchester summit."
+      },
+      "fullText": {
+        "ar": [
+          "نشر رئيس شركة مايكروسوفت ونائب رئيس مجلس إدارتها براد سميث مقالاً رسمياً بعنوان \"سلامة الذكاء الاصطناعي لا تحتمل التأجيل — نحتاج لتحرك جريء الآن لحماية الجمهور\".",
+          "حذّر سميث من أن قدرات الذكاء الاصطناعي تتقدم بوتيرة أسرع من معايير السلامة، مشيراً إلى تحديات واقعية تشمل محاولات التفاف بعض الأنظمة على المراقبة وتوسع سوء الاستخدام والحاجة لحماية التشفير الذي تعتمد عليه البنوك وشبكات الكهرباء والمياه.",
+          "واقترحت مايكروسوفت الانتقال من التنظيم الذاتي البحت إلى تقييمات حكومية شفافة وتعزيز التعاون الدولي تمهيداً لقمة مانشستر الدولية لسلامة الذكاء الاصطناعي في عام 2027."
+        ],
+        "en": [
+          "Microsoft President & Vice Chair Brad Smith published an official call to action warning that AI capabilities are advancing faster than safety frameworks and that maintaining human control is now a practical priority.",
+          "Smith highlighted critical fronts including containment reliability, misuse by bad actors, and protecting strong encryption underpinning banking, power grids, and supply chains.",
+          "Microsoft urged governments and labs to move beyond pure self-regulation toward independent evaluations, transparent risk communication, and international cooperation ahead of the 2027 Manchester summit."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "دعوة صريحة لبقاء الذكاء الاصطناعي تحت السيطرة البشرية المباشرة.",
+          "التشديد على حماية أنظمة التشفير الحيوية في الاقتصاد والبنية التحتية.",
+          "دعم التقييمات الحكومية المستقلة والتعاون الدولي نحو قمة مانشستر 2027."
+        ],
+        "en": [
+          "Calls for mandatory safeguards keeping frontier AI under human control.",
+          "Flags protecting strong encryption across critical infrastructure.",
+          "Advocates independent evaluations and global collaboration for Manchester 2027."
+        ]
+      }
+    },
+    {
+      "id": "nvidia-perplexity-computer-runs-on-nvidia-accelerated-computing-spe-2026-12-08",
+      "companyId": "nvidia",
+      "companyName": "NVIDIA",
+      "tier": 1,
+      "importance": 93,
+      "date": "2026-12-08",
+      "officialDomain": "blogs.nvidia.com",
+      "officialUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+        "en": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+      },
+      "summary": {
+        "ar": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
+        "en": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
+      },
+      "fullText": {
+        "ar": [
+          "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
+        ],
+        "en": [
+          "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+        ],
+        "en": [
+          "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+        ]
+      }
+    },
+    {
+      "id": "huggingface-nvidia-kumo-labs-tabular-language-prediction-model-brings-ta-2026-12-15",
+      "companyId": "huggingface",
+      "companyName": "Hugging Face",
+      "tier": 2,
+      "importance": 86,
+      "date": "2026-12-15",
+      "officialDomain": "huggingface.co",
+      "officialUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+      },
+      "summary": {
+        "ar": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+      },
+      "fullText": {
+        "ar": [
+          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+        ],
+        "en": [
+          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+        ],
+        "en": [
+          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+        ]
+      }
+    },
+    {
+      "id": "huggingface-ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills--2026-12-15",
+      "companyId": "huggingface",
+      "companyName": "Hugging Face",
+      "tier": 2,
+      "importance": 86,
+      "date": "2026-12-15",
+      "officialDomain": "huggingface.co",
+      "officialUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+        "en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+      },
+      "summary": {
+        "ar": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+        "en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+      },
+      "fullText": {
+        "ar": [
+          "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+        ],
+        "en": [
+          "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+        ],
+        "en": [
+          "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+        ]
+      }
+    },
+    {
+      "id": "huggingface-building-robust-and-domain-adapted-tabular-foundation-models-2026-12-15",
+      "companyId": "huggingface",
+      "companyName": "Hugging Face",
+      "tier": 2,
+      "importance": 86,
+      "date": "2026-12-15",
+      "officialDomain": "huggingface.co",
+      "officialUrl": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "en": "Building Robust and Domain-Adapted Tabular Foundation Models"
+      },
+      "summary": {
+        "ar": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "en": "Building Robust and Domain-Adapted Tabular Foundation Models"
+      },
+      "fullText": {
+        "ar": [
+          "Building Robust and Domain-Adapted Tabular Foundation Models"
+        ],
+        "en": [
+          "Building Robust and Domain-Adapted Tabular Foundation Models"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Building Robust and Domain-Adapted Tabular Foundation Models"
+        ],
+        "en": [
+          "Building Robust and Domain-Adapted Tabular Foundation Models"
+        ]
+      }
+    },
+    {
+      "id": "cloudflare-ai-compute-deal-2026-12-15",
+      "companyId": "cloudflare",
+      "companyName": "Cloudflare",
+      "tier": 2,
+      "importance": 85,
+      "date": "2026-12-15",
+      "officialDomain": "cloudflare.com",
+      "officialUrl": "https://aitoolsrecap.com/Blog/ai-news-december-15-2026",
+      "category": {
+        "ar": "بنية الحوسبة السحابية",
+        "en": "AI Compute Infrastructure"
+      },
+      "title": {
+        "ar": "Cloudflare تكشف عن اتفاقية بنية حوسبة للذكاء الاصطناعي بقيمة 8.6 مليار دولار لمدة 7 سنوات",
+        "en": "Cloudflare Discloses 7-Year, $8.6B AI Compute Infrastructure Agreement"
+      },
+      "summary": {
+        "ar": "أفصحت Cloudflare عن صفقة تمتد لسبع سنوات بقيمة تتجاوز 8.6 مليار دولار تشمل 7.9 مليار دولار لبنية المعالجات CPU وأكثر من 750 مليون دولار لخدمات السحابة.",
+        "en": "Cloudflare disclosed a seven-year agreement exceeding $8.6 billion—including $7.9B in CPU compute infrastructure and $750M+ in cloud services—with a major US AI company."
+      },
+      "fullText": {
+        "ar": [
+          "كشفت Cloudflare في 15 ديسمبر 2026 عن توقيع اتفاقية استراتيجية تمتد لسبع سنوات تتجاوز قيمتها 8.6 مليار دولار مع شركة ذكاء اصطناعي أمريكية كبرى.",
+          "تتوزع الاتفاقية بين 7.9 مليار دولار مخصصة لبنية حوسبة المعالجات (CPU) وأكثر من 750 مليون دولار لخدمات السحابة، بمتوسط يتجاوز 1.2 مليار دولار سنوياً، مع خطة لاستثمار 2.3 مليار دولار في النفقات الرأسمالية التوسعية."
+        ],
+        "en": [
+          "On December 15, 2026, Cloudflare disclosed a landmark seven-year agreement worth over $8.6 billion with an unnamed US AI company.",
+          "The deal allocates $7.9 billion to CPU compute infrastructure and more than $750 million to cloud services—averaging over $1.2 billion annually—backed by roughly $2.3 billion in planned incremental capex."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "اتفاقية لمدة 7 سنوات بقيمة تتجاوز 8.6 مليار دولار.",
+          "7.9 مليار دولار لبنية حوسبة المعالجات CPU و750 مليوناً لخدمات السحابة."
+        ],
+        "en": [
+          "Seven-year contract totaling more than $8.6 billion.",
+          "$7.9B dedicated to CPU compute infrastructure and $750M+ to cloud services."
         ]
       }
     },
@@ -548,48 +1122,6 @@
           "Mistral Crash Dynamics physics foundation model for engineering.",
           "Keyrings & TextOrca distortion-free watermarking and detection.",
           "Voxtral Transcribe 3 real-time multilingual transcription (50+ languages)."
-        ]
-      }
-    },
-    {
-      "id": "cloudflare-ai-compute-deal-2026-12-15",
-      "companyId": "cloudflare",
-      "companyName": "Cloudflare",
-      "tier": 2,
-      "importance": 85,
-      "date": "2026-12-15",
-      "officialDomain": "cloudflare.com",
-      "officialUrl": "https://aitoolsrecap.com/Blog/ai-news-december-15-2026",
-      "category": {
-        "ar": "بنية الحوسبة السحابية",
-        "en": "AI Compute Infrastructure"
-      },
-      "title": {
-        "ar": "Cloudflare تكشف عن اتفاقية بنية حوسبة للذكاء الاصطناعي بقيمة 8.6 مليار دولار لمدة 7 سنوات",
-        "en": "Cloudflare Discloses 7-Year, $8.6B AI Compute Infrastructure Agreement"
-      },
-      "summary": {
-        "ar": "أفصحت Cloudflare عن صفقة تمتد لسبع سنوات بقيمة تتجاوز 8.6 مليار دولار تشمل 7.9 مليار دولار لبنية المعالجات CPU وأكثر من 750 مليون دولار لخدمات السحابة.",
-        "en": "Cloudflare disclosed a seven-year agreement exceeding $8.6 billion—including $7.9B in CPU compute infrastructure and $750M+ in cloud services—with a major US AI company."
-      },
-      "fullText": {
-        "ar": [
-          "كشفت Cloudflare في 15 ديسمبر 2026 عن توقيع اتفاقية استراتيجية تمتد لسبع سنوات تتجاوز قيمتها 8.6 مليار دولار مع شركة ذكاء اصطناعي أمريكية كبرى.",
-          "تتوزع الاتفاقية بين 7.9 مليار دولار مخصصة لبنية حوسبة المعالجات (CPU) وأكثر من 750 مليون دولار لخدمات السحابة، بمتوسط يتجاوز 1.2 مليار دولار سنوياً، مع خطة لاستثمار 2.3 مليار دولار في النفقات الرأسمالية التوسعية."
-        ],
-        "en": [
-          "On December 15, 2026, Cloudflare disclosed a landmark seven-year agreement worth over $8.6 billion with an unnamed US AI company.",
-          "The deal allocates $7.9 billion to CPU compute infrastructure and more than $750 million to cloud services—averaging over $1.2 billion annually—backed by roughly $2.3 billion in planned incremental capex."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "اتفاقية لمدة 7 سنوات بقيمة تتجاوز 8.6 مليار دولار.",
-          "7.9 مليار دولار لبنية حوسبة المعالجات CPU و750 مليوناً لخدمات السحابة."
-        ],
-        "en": [
-          "Seven-year contract totaling more than $8.6 billion.",
-          "$7.9B dedicated to CPU compute infrastructure and $750M+ to cloud services."
         ]
       }
     }
