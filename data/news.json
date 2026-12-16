@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T15:25:48Z",
-  "agent_version": "1.0.0",
+  "last_updated": "2026-12-16T16:35:04Z",
+  "agent_version": "1.2.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
     "OpenAI",
@@ -14,154 +14,86 @@
   ],
   "articles": [
     {
-      "id": "openai-how-deutsche-telekom-turns-conversation-into-connection-2026-12-16",
-      "companyId": "openai",
-      "companyName": "OpenAI",
+      "id": "google-gemini-titanium-cyber-defense-2026-12-16",
+      "companyId": "google",
+      "companyName": "Google",
       "tier": 1,
-      "importance": 98,
+      "importance": 96,
       "date": "2026-12-16",
-      "officialDomain": "openai.com",
-      "officialUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "officialDomain": "blog.google",
+      "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الأمن السيبراني",
+        "en": "Cyber Defense"
       },
       "title": {
-        "ar": "How Deutsche Telekom turns conversation into connection",
-        "en": "How Deutsche Telekom turns conversation into connection"
+        "ar": "Google تعزز قدرات الدفاع السيبراني المتقدم عبر نموذج Gemini Titanium",
+        "en": "Advancing frontier cyber defense with Gemini Titanium"
       },
       "summary": {
-        "ar": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-        "en": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+        "ar": "أعلنت Google وGoogle DeepMind عن مبادرة رسمية لتطوير الدفاع السيبراني المتقدم بالاعتماد على نموذج Gemini Titanium.",
+        "en": "Google and Google DeepMind announced new frontier cyber defense advances powered by Gemini Titanium."
       },
       "fullText": {
         "ar": [
-          "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+          "كشفت Google عبر مدونتها الرسمية ومدونة Google DeepMind عن تحديث بعنوان \"تعزيز الدفاع السيبراني المتقدم باستخدام Gemini Titanium\".",
+          "يمثل الإعلان تركيز Google المتزايد على توظيف نماذج Gemini المتقدمة لتعزيز قدرات الحماية والدفاع السيبراني."
         ],
         "en": [
-          "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+          "Google announced \"Advancing frontier cyber defense with Gemini Titanium\" across both the official Google blog and Google DeepMind blog.",
+          "The announcement highlights Google’s focus on applying its frontier Gemini Titanium model to cyber defense."
         ]
       },
       "highlights": {
         "ar": [
-          "How Deutsche Telekom turns conversation into connection"
+          "إعلان رسمي متزامن على مدونتَي Google وGoogle DeepMind.",
+          "التركيز على توظيف نموذج Gemini Titanium في الدفاع السيبراني المتقدم."
         ],
         "en": [
-          "How Deutsche Telekom turns conversation into connection"
+          "Joint official announcement on the Google and Google DeepMind blogs.",
+          "Applies Gemini Titanium to frontier cyber defense."
         ]
       }
     },
     {
-      "id": "meta-introducing-the-strongest-standard-for-teens-on-instagram-an-2026-12-16",
-      "companyId": "meta",
-      "companyName": "Meta",
+      "id": "anthropic-model-hardware-standard-arm-2026-12-16",
+      "companyId": "anthropic",
+      "companyName": "Anthropic",
       "tier": 1,
-      "importance": 91,
+      "importance": 94,
       "date": "2026-12-16",
-      "officialDomain": "about.fb.com",
-      "officialUrl": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+      "officialDomain": "anthropic.com",
+      "officialUrl": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "معايير العتاد والوكلاء",
+        "en": "Hardware Standards"
       },
       "title": {
-        "ar": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
-        "en": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us"
+        "ar": "Anthropic تتعاون مع Arm وHHMI Janelia لتطوير معيار تشغيل الأجهزة للوكلاء",
+        "en": "Advancing the Model Hardware Standard with Arm"
       },
       "summary": {
-        "ar": "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook. The post Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us appeared first on Meta Newsroom .",
-        "en": "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook. The post Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us appeared first on Meta Newsroom ."
+        "ar": "تعمل Anthropic مع Arm وHHMI Janelia على توسيع نطاق الأجهزة الفيزيائية التي يمكن لوكلاء الذكاء الاصطناعي تشغيلها عبر معيار Model Hardware Standard.",
+        "en": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
       },
       "fullText": {
         "ar": [
-          "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook. The post Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us appeared first on Meta Newsroom ."
+          "أعلنت Anthropic رسمياً عن شراكة مع شركة Arm ومعهد HHMI Janelia لتطوير معيار Model Hardware Standard (MHS).",
+          "يهدف التعاون إلى توسيع أنواع الأجهزة الفيزيائية التي يستطيع وكلاء الذكاء الاصطناعي التفاعل معها وتشغيلها عبر مواصفة موحّدة وآمنة."
         ],
         "en": [
-          "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook. The post Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us appeared first on Meta Newsroom ."
+          "Anthropic announced a collaboration with Arm and HHMI Janelia to advance the Model Hardware Standard (MHS).",
+          "The effort expands the range of physical devices that AI agents can operate through a shared specification."
         ]
       },
       "highlights": {
         "ar": [
-          "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us"
+          "شراكة بين Anthropic وArm وHHMI Janelia.",
+          "توسيع الأجهزة الفيزيائية المتوافقة مع معيار Model Hardware Standard."
         ],
         "en": [
-          "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us"
-        ]
-      }
-    },
-    {
-      "id": "meta-disrupting-the-connectivity-behind-myanmar-based-scam-center-2026-12-16",
-      "companyId": "meta",
-      "companyName": "Meta",
-      "tier": 1,
-      "importance": 91,
-      "date": "2026-12-16",
-      "officialDomain": "about.fb.com",
-      "officialUrl": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
-      "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
-      },
-      "title": {
-        "ar": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
-        "en": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers"
-      },
-      "summary": {
-        "ar": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world. The post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom .",
-        "en": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world. The post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom ."
-      },
-      "fullText": {
-        "ar": [
-          "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world. The post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom ."
-        ],
-        "en": [
-          "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world. The post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom ."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "Disrupting the Connectivity Behind Myanmar-Based Scam Centers"
-        ],
-        "en": [
-          "Disrupting the Connectivity Behind Myanmar-Based Scam Centers"
-        ]
-      }
-    },
-    {
-      "id": "meta-muse-is-now-in-india-and-connects-people-with-the-brands-the-2026-12-16",
-      "companyId": "meta",
-      "companyName": "Meta",
-      "tier": 1,
-      "importance": 91,
-      "date": "2026-12-16",
-      "officialDomain": "about.fb.com",
-      "officialUrl": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
-      "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
-      },
-      "title": {
-        "ar": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
-        "en": "Muse is Now in India and Connects People with the Brands they Love and Use Daily"
-      },
-      "summary": {
-        "ar": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom .",
-        "en": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom ."
-      },
-      "fullText": {
-        "ar": [
-          "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom ."
-        ],
-        "en": [
-          "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom ."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "Muse is Now in India and Connects People with the Brands they Love and Use Daily"
-        ],
-        "en": [
-          "Muse is Now in India and Connects People with the Brands they Love and Use Daily"
+          "Collaboration between Anthropic, Arm, and HHMI Janelia.",
+          "Expands physical devices AI agents can operate under MHS."
         ]
       }
     },
@@ -210,78 +142,86 @@
       }
     },
     {
-      "id": "openai-dynamic-weird-machine-programming-2026-12-15",
+      "id": "openai-deutsche-telekom-iaw-2026-12-16",
       "companyId": "openai",
       "companyName": "OpenAI",
       "tier": 1,
-      "importance": 98,
-      "date": "2026-12-15",
+      "importance": 90,
+      "date": "2026-12-16",
       "officialDomain": "openai.com",
-      "officialUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+      "officialUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "تطبيقات المؤسسات",
+        "en": "Enterprise AI"
       },
       "title": {
-        "ar": "Dynamic Weird Machine Programming",
-        "en": "Dynamic Weird Machine Programming"
+        "ar": "Deutsche Telekom تعتمد نماذج OpenAI وCodex للترجمة الفورية داخل المكالمات الهاتفية",
+        "en": "How Deutsche Telekom turns conversation into connection"
       },
       "summary": {
-        "ar": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-        "en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+        "ar": "تستخدم Deutsche Telekom نماذج OpenAI وأداة Codex لدمج الترجمة الفورية بالذكاء الاصطناعي في المكالمات الهاتفية، مما يزيل حواجز اللغة ويسرّع وتيرة الابتكار.",
+        "en": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
       },
       "fullText": {
         "ar": [
-          "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+          "استعرضت OpenAI في قصة عملاء رسمية تجربة شركة الاتصالات Deutsche Telekom في توظيف نماذج OpenAI وأداة Codex.",
+          "تركّز التجربة على بناء قدرات ترجمة صوتية فورية مدعومة بالذكاء الاصطناعي داخل المكالمات الهاتفية مباشرة لتجاوز الحواجز اللغوية وتسريع إطلاق الابتكارات الجديدة."
         ],
         "en": [
-          "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+          "OpenAI published an official customer story detailing how Deutsche Telekom deploys OpenAI models alongside Codex.",
+          "The initiative integrates real-time AI translation directly into phone calls to remove language barriers and accelerate innovation across its services."
         ]
       },
       "highlights": {
         "ar": [
-          "Dynamic Weird Machine Programming"
+          "توظيف نماذج OpenAI وأداة Codex في البنية الاتصالية لـ Deutsche Telekom.",
+          "إدماج الترجمة الفورية بالذكاء الاصطناعي مباشرة في المكالمات الهاتفية."
         ],
         "en": [
-          "Dynamic Weird Machine Programming"
+          "Deploys OpenAI models and Codex inside Deutsche Telekom workflows.",
+          "Brings real-time AI translation directly into live phone calls."
         ]
       }
     },
     {
-      "id": "openai-the-judgement-bubble-2026-12-15",
-      "companyId": "openai",
-      "companyName": "OpenAI",
+      "id": "meta-strongest-standard-teens-2026-12-16",
+      "companyId": "meta",
+      "companyName": "Meta",
       "tier": 1,
-      "importance": 98,
-      "date": "2026-12-15",
-      "officialDomain": "openai.com",
-      "officialUrl": "https://openai.com/index/the-judgement-bubble",
+      "importance": 89,
+      "date": "2026-12-16",
+      "officialDomain": "about.fb.com",
+      "officialUrl": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "السلامة الرقمية",
+        "en": "Digital Safety"
       },
       "title": {
-        "ar": "The judgement bubble",
-        "en": "The judgement bubble"
+        "ar": "Meta تطلق أقوى معيار لحماية المراهقين على Instagram وFacebook وتدعو المنافسين لتبنيه",
+        "en": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us"
       },
       "summary": {
-        "ar": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-        "en": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+        "ar": "بدأت Meta بطرح أوسع حزمة حماية حتى الآن للمراهقين وأولياء الأمور على Instagram وFacebook، داعيةً شركات التقنية الأخرى للانضمام إلى المعيار نفسه.",
+        "en": "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook."
       },
       "fullText": {
         "ar": [
-          "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+          "أعلنت Meta عبر غرفة الأخبار الرسمية بدء إطلاق أوسع حزمة من إجراءات الحماية حتى اليوم لفئة المراهقين وأولياء الأمور عبر منصتي Instagram وFacebook.",
+          "كما وجّهت الشركة دعوة رسمية إلى الشركات النظيرة في القطاع التقني لتبني معايير مماثلة لحماية القُصّر على الإنترنت."
         ],
         "en": [
-          "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+          "Meta Newsroom announced the rollout of its most significant protections to date for teens and parents across Instagram and Facebook.",
+          "Alongside the rollout, Meta called on peer technology companies to adopt matching safety standards."
         ]
       },
       "highlights": {
         "ar": [
-          "The judgement bubble"
+          "أوسع حزمة حماية للمراهقين وأولياء الأمور تطرحها Meta على Instagram وFacebook.",
+          "دعوة رسمية للشركات المنافسة لتبني معيار الحماية ذاته."
         ],
         "en": [
-          "The judgement bubble"
+          "Meta’s most significant protections to date for teens and parents.",
+          "Public call for industry peers to join the standard."
         ]
       }
     },
@@ -328,82 +268,6 @@
           "Analyzed 1M+ scientific AI interactions and 185,000 Google Antigravity workflows.",
           "AI now touches 94% of scientific subfields and 54% of all scientific tasks.",
           "74% of surveyed scientists reported stronger cross-disciplinary insights."
-        ]
-      }
-    },
-    {
-      "id": "google-a-more-helpful-creative-agent-in-google-flow-2026-12-15",
-      "companyId": "google",
-      "companyName": "Google",
-      "tier": 1,
-      "importance": 97,
-      "date": "2026-12-15",
-      "officialDomain": "blog.google",
-      "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
-      },
-      "title": {
-        "ar": "A more helpful creative agent in Google Flow",
-        "en": "A more helpful creative agent in Google Flow"
-      },
-      "summary": {
-        "ar": "a video showing the flow launch film",
-        "en": "a video showing the flow launch film"
-      },
-      "fullText": {
-        "ar": [
-          "a video showing the flow launch film"
-        ],
-        "en": [
-          "a video showing the flow launch film"
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "A more helpful creative agent in Google Flow"
-        ],
-        "en": [
-          "A more helpful creative agent in Google Flow"
-        ]
-      }
-    },
-    {
-      "id": "google-how-gemini-4-is-helping-scientists-accelerate-their-research-2026-12-15",
-      "companyId": "google",
-      "companyName": "Google",
-      "tier": 1,
-      "importance": 97,
-      "date": "2026-12-15",
-      "officialDomain": "blog.google",
-      "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
-      },
-      "title": {
-        "ar": "How Gemini 4 is helping scientists accelerate their research",
-        "en": "How Gemini 4 is helping scientists accelerate their research"
-      },
-      "summary": {
-        "ar": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-        "en": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
-      },
-      "fullText": {
-        "ar": [
-          "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
-        ],
-        "en": [
-          "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "How Gemini 4 is helping scientists accelerate their research"
-        ],
-        "en": [
-          "How Gemini 4 is helping scientists accelerate their research"
         ]
       }
     },
@@ -496,6 +360,90 @@
           "HappyOyster 1.5 generates 3+ minutes of continuous 720p interactive video + audio.",
           "1-second interactive response time with spatial-temporal consistency memory.",
           "Complements Alibaba Cloud’s 2.4T-parameter Qwen4-Max MoE flagship."
+        ]
+      }
+    },
+    {
+      "id": "anthropic-disrupting-deceptive-recruitment-2026-12-15",
+      "companyId": "anthropic",
+      "companyName": "Anthropic",
+      "tier": 1,
+      "importance": 91,
+      "date": "2026-12-15",
+      "officialDomain": "anthropic.com",
+      "officialUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "category": {
+        "ar": "الأمان وإساءة الاستخدام",
+        "en": "Threat Disruption"
+      },
+      "title": {
+        "ar": "Anthropic تعلن تعطيل عملية تجنيد مضلّلة استُخدم فيها Claude",
+        "en": "Disrupting a deceptive recruitment operation"
+      },
+      "summary": {
+        "ar": "نشرت Anthropic تقريراً يوضح كيف استُخدم Claude في عملية لتجنيد رعايا أجانب بطرق مضلّلة لصالح الحرب الروسية ضد أوكرانيا وكيف استجابت الشركة لتعطيلها.",
+        "en": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
+      },
+      "fullText": {
+        "ar": [
+          "أصدرت Anthropic تقريراً أمنياً رسمياً يكشف عن رصد وتعطيل عملية تجنيد مضلّلة اعتمدت على نموذج Claude لاستهداف رعايا أجانب لصالح الحرب الروسية ضد أوكرانيا.",
+          "يستعرض التقرير تفاصيل أسلوب إساءة الاستخدام المرصود وإجراءات الاستجابة والتعطيل التي اتخذتها الشركة."
+        ],
+        "en": [
+          "Anthropic published a formal threat report documenting how Claude was used in a deceptive operation to recruit foreign nationals for Russia’s war against Ukraine.",
+          "The report outlines the misuse observed and the steps Anthropic took to disrupt the operation."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "رصد وتعطيل عملية تجنيد مضلّلة استُخدم فيها نموذج Claude.",
+          "نشر تفاصيل الاستجابة الأمنية رسمياً عبر موقع Anthropic."
+        ],
+        "en": [
+          "Identified and disrupted a deceptive recruitment operation using Claude.",
+          "Published official response details on anthropic.com."
+        ]
+      }
+    },
+    {
+      "id": "microsoft-ai-small-businesses-2026-12-15",
+      "companyId": "microsoft",
+      "companyName": "Microsoft",
+      "tier": 1,
+      "importance": 88,
+      "date": "2026-12-15",
+      "officialDomain": "microsoft.com",
+      "officialUrl": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/15/ai-for-small-businesses-start-small-grow-smart-stay-secure/",
+      "category": {
+        "ar": "الأعمال والحوسبة السحابية",
+        "en": "Enterprise & Cloud"
+      },
+      "title": {
+        "ar": "مايكروسوفت تقدم دليلاً لتبني الذكاء الاصطناعي في الشركات الصغيرة بأمان وكفاءة",
+        "en": "AI for small businesses: Start small, grow smart, stay secure"
+      },
+      "summary": {
+        "ar": "نشرت مدونة Microsoft Cloud إرشادات عملية للشركات الصغيرة لاختيار مهمة أسبوعية محددة، وضبط صلاحيات وصول الذكاء الاصطناعي للبيانات، وقياس الأثر الفعلي على الفريق.",
+        "en": "Pick a job your team does every week, decide what AI can see, and measure what it gives your people room to take on next."
+      },
+      "fullText": {
+        "ar": [
+          "قدمت Microsoft عبر مدونة Microsoft Cloud الرسمية إطاراً عملياً مبسطاً لمساعدة الشركات الصغيرة على تبني الذكاء الاصطناعي دون تعقيد أو مخاطر أمنية.",
+          "يوصي الإطار بالبدء بمهمة متكررة ينفذها الفريق أسبوعياً، وتحديد نطاق البيانات التي يُسمح للنظام بالاطلاع عليها، وقياس الوقت والمهام الجديدة التي يتفرغ لها الموظفون."
+        ],
+        "en": [
+          "The Microsoft Cloud Blog published practical guidance helping small businesses adopt AI securely and incrementally.",
+          "It recommends choosing one recurring weekly workflow, defining clear data-visibility boundaries, and measuring what teams gain capacity to tackle next."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "البدء بمهمة أسبوعية متكررة لقياس الجدوى بسرعة.",
+          "ضبط صلاحيات البيانات التي يمكن لأنظمة الذكاء الاصطناعي رؤيتها."
+        ],
+        "en": [
+          "Start with one recurring weekly team task.",
+          "Set clear boundaries on what data AI tools can access."
         ]
       }
     },
@@ -636,44 +584,6 @@
       }
     },
     {
-      "id": "nvidia-what-should-companies-invest-in-when-ai-models-keep-getting--2026-12-14",
-      "companyId": "nvidia",
-      "companyName": "NVIDIA",
-      "tier": 1,
-      "importance": 93,
-      "date": "2026-12-14",
-      "officialDomain": "blogs.nvidia.com",
-      "officialUrl": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-      "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
-      },
-      "title": {
-        "ar": "What Should Companies Invest in When AI Models Keep Getting Better?",
-        "en": "What Should Companies Invest in When AI Models Keep Getting Better?"
-      },
-      "summary": {
-        "ar": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
-        "en": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]"
-      },
-      "fullText": {
-        "ar": [
-          "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]"
-        ],
-        "en": [
-          "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]"
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "What Should Companies Invest in When AI Models Keep Getting Better?"
-        ],
-        "en": [
-          "What Should Companies Invest in When AI Models Keep Getting Better?"
-        ]
-      }
-    },
-    {
       "id": "nvidia-omniverse-nemotron-2026-12-14",
       "companyId": "nvidia",
       "companyName": "NVIDIA",
@@ -762,44 +672,6 @@
       }
     },
     {
-      "id": "nvidia-into-the-omniverse-how-developers-turn-ideas-into-simulation-2026-12-10",
-      "companyId": "nvidia",
-      "companyName": "NVIDIA",
-      "tier": 1,
-      "importance": 93,
-      "date": "2026-12-10",
-      "officialDomain": "blogs.nvidia.com",
-      "officialUrl": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
-      },
-      "title": {
-        "ar": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-        "en": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
-      },
-      "summary": {
-        "ar": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
-        "en": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
-      },
-      "fullText": {
-        "ar": [
-          "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
-        ],
-        "en": [
-          "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
-        ],
-        "en": [
-          "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
-        ]
-      }
-    },
-    {
       "id": "microsoft-ai-safety-2026-12-08",
       "companyId": "microsoft",
       "companyName": "Microsoft",
@@ -846,154 +718,86 @@
       }
     },
     {
-      "id": "nvidia-perplexity-computer-runs-on-nvidia-accelerated-computing-spe-2026-12-08",
-      "companyId": "nvidia",
-      "companyName": "NVIDIA",
-      "tier": 1,
-      "importance": 93,
-      "date": "2026-12-08",
-      "officialDomain": "blogs.nvidia.com",
-      "officialUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "id": "huggingface-tokenizers-v1-2026-12-16",
+      "companyId": "huggingface",
+      "companyName": "Hugging Face",
+      "tier": 2,
+      "importance": 88,
+      "date": "2026-12-16",
+      "officialDomain": "huggingface.co",
+      "officialUrl": "https://huggingface.co/blog/tokenizers-v1-release",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "أدوات المطورين مفتوحة المصدر",
+        "en": "Open-Source Tooling"
       },
       "title": {
-        "ar": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-        "en": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+        "ar": "Hugging Face تطلق الإصدار tokenizers v1.0.0 بأداء أسرع ودقة أعلى",
+        "en": "tokenizers v1.0.0: Faster. Correct. Everywhere."
       },
       "summary": {
-        "ar": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
-        "en": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
+        "ar": "أعلنت Hugging Face عبر مدونتها الرسمية عن إطلاق الإصدار الرئيسي tokenizers v1.0.0 لتحسين سرعة وصحة وتوافق معالجة الرموز (Tokenization) عبر البيئات المختلفة.",
+        "en": "Hugging Face officially released tokenizers v1.0.0, focusing on speed, correctness, and portability across environments."
       },
       "fullText": {
         "ar": [
-          "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
+          "أطلقت Hugging Face الإصدار الرئيسي v1.0.0 من مكتبة tokenizers المفتوحة المصدر، وهي إحدى الركائز الأساسية في تشغيل وتدريب نماذج اللغة الكبيرة.",
+          "يركّز الإصدار الجديد وفق الإعلان الرسمي على ثلاثة محاور: السرعة، وصحة النتائج، والعمل بسلاسة في جميع البيئات."
         ],
         "en": [
-          "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
+          "Hugging Face announced the v1.0.0 milestone release of its open-source tokenizers library, a core component in modern LLM training and inference.",
+          "The release emphasizes faster performance, correctness, and cross-environment availability."
         ]
       },
       "highlights": {
         "ar": [
-          "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+          "وصول مكتبة tokenizers إلى الإصدار الرئيسي المستقر v1.0.0.",
+          "تحسينات متركزة حول السرعة وصحة التقطيع والتوافق عبر المنصات."
         ],
         "en": [
-          "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+          "Major v1.0.0 release of Hugging Face’s tokenizers library.",
+          "Focused on speed, correctness, and broad portability."
         ]
       }
     },
     {
-      "id": "huggingface-nvidia-kumo-labs-tabular-language-prediction-model-brings-ta-2026-12-15",
-      "companyId": "huggingface",
-      "companyName": "Hugging Face",
+      "id": "cloudflare-oidc-workers-bindings-2026-12-16",
+      "companyId": "cloudflare",
+      "companyName": "Cloudflare",
       "tier": 2,
-      "importance": 86,
-      "date": "2026-12-15",
-      "officialDomain": "huggingface.co",
-      "officialUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "importance": 83,
+      "date": "2026-12-16",
+      "officialDomain": "blog.cloudflare.com",
+      "officialUrl": "https://blog.cloudflare.com/oidc-workers-bindings/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "أمن الوكلاء والسحابة",
+        "en": "Cloud & AI Security"
       },
       "title": {
-        "ar": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-        "en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+        "ar": "Cloudflare تطلق OIDC bindings لمصادقة Workers مع OpenAI وAnthropic دون مفاتيح ثابتة",
+        "en": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers"
       },
       "summary": {
-        "ar": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-        "en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+        "ar": "تتيح الميزة الجديدة مصادقة تطبيقات Cloudflare Workers مع AWS وGoogle Cloud وAnthropic وOpenAI دون أي مفاتيح ثابتة ودون كشف رموز OIDC أو رموز الوصول للشيفرة أو السجلات.",
+        "en": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies."
       },
       "fullText": {
         "ar": [
-          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+          "كشفت Cloudflare عن ميزة OIDC bindings لبيئة Workers، ما يسمح للمطورين بمصادقة تطبيقاتهم ووكلائهم مع مزودي السحابة والذكاء الاصطناعي مثل AWS وGoogle Cloud وAnthropic وOpenAI.",
+          "تعالج الميزة مخاطر تسريب الأسرار عبر إلغاء الحاجة للمفاتيح الثابتة وعدم كشف رموز OIDC JWT أو رموز الوصول القصيرة الأجل للشيفرة البرمجية أو السجلات أو الاعتماديات."
         ],
         "en": [
-          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+          "Cloudflare introduced OIDC bindings for Workers, enabling zero-static-key authentication to AWS, Google Cloud, Anthropic, and OpenAI.",
+          "By keeping OIDC JWTs and short-lived access tokens out of application code, logs, and dependencies, the design prevents accidental token leakage."
         ]
       },
       "highlights": {
         "ar": [
-          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+          "مصادقة مباشرة مع AWS وGoogle Cloud وAnthropic وOpenAI دون مفاتيح ثابتة.",
+          "عزل كامل لرموز OIDC عن الشيفرة البرمجية والسجلات والاعتماديات."
         ],
         "en": [
-          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
-        ]
-      }
-    },
-    {
-      "id": "huggingface-ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills--2026-12-15",
-      "companyId": "huggingface",
-      "companyName": "Hugging Face",
-      "tier": 2,
-      "importance": 86,
-      "date": "2026-12-15",
-      "officialDomain": "huggingface.co",
-      "officialUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
-      },
-      "title": {
-        "ar": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-        "en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
-      },
-      "summary": {
-        "ar": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-        "en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
-      },
-      "fullText": {
-        "ar": [
-          "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
-        ],
-        "en": [
-          "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
-        ],
-        "en": [
-          "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
-        ]
-      }
-    },
-    {
-      "id": "huggingface-building-robust-and-domain-adapted-tabular-foundation-models-2026-12-15",
-      "companyId": "huggingface",
-      "companyName": "Hugging Face",
-      "tier": 2,
-      "importance": 86,
-      "date": "2026-12-15",
-      "officialDomain": "huggingface.co",
-      "officialUrl": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
-      },
-      "title": {
-        "ar": "Building Robust and Domain-Adapted Tabular Foundation Models",
-        "en": "Building Robust and Domain-Adapted Tabular Foundation Models"
-      },
-      "summary": {
-        "ar": "Building Robust and Domain-Adapted Tabular Foundation Models",
-        "en": "Building Robust and Domain-Adapted Tabular Foundation Models"
-      },
-      "fullText": {
-        "ar": [
-          "Building Robust and Domain-Adapted Tabular Foundation Models"
-        ],
-        "en": [
-          "Building Robust and Domain-Adapted Tabular Foundation Models"
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "Building Robust and Domain-Adapted Tabular Foundation Models"
-        ],
-        "en": [
-          "Building Robust and Domain-Adapted Tabular Foundation Models"
+          "Zero static keys for AWS, Google Cloud, Anthropic, and OpenAI.",
+          "Keeps OIDC JWTs and short-lived tokens hidden from code, logs, and dependencies."
         ]
       }
     },
@@ -1005,7 +809,7 @@
       "importance": 85,
       "date": "2026-12-15",
       "officialDomain": "cloudflare.com",
-      "officialUrl": "https://aitoolsrecap.com/Blog/ai-news-december-15-2026",
+      "officialUrl": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
       "category": {
         "ar": "بنية الحوسبة السحابية",
         "en": "AI Compute Infrastructure"
