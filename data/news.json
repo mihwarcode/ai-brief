@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T18:19:38Z",
+  "last_updated": "2026-12-16T22:57:56Z",
   "agent_version": "1.2.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -48,6 +48,44 @@
         ],
         "en": [
           "How Brex is testing Daybreak to speed up security reviews"
+        ]
+      }
+    },
+    {
+      "id": "google-pushing-the-frontier-of-natural-conversations-with-gemini-li-2026-12-16",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 97,
+      "date": "2026-12-16",
+      "officialDomain": "deepmind.google",
+      "officialUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+      },
+      "summary": {
+        "ar": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+      },
+      "fullText": {
+        "ar": [
+          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+        ],
+        "en": [
+          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+        ],
+        "en": [
+          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
         ]
       }
     },
@@ -132,6 +170,44 @@
         "en": [
           "Collaboration between Anthropic, Arm, and HHMI Janelia.",
           "Expands physical devices AI agents can operate under MHS."
+        ]
+      }
+    },
+    {
+      "id": "meta-tell-your-story-with-new-muse-image-and-video-features-2026-12-16",
+      "companyId": "meta",
+      "companyName": "Meta",
+      "tier": 1,
+      "importance": 91,
+      "date": "2026-12-16",
+      "officialDomain": "about.fb.com",
+      "officialUrl": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Tell Your Story With New Muse Image and Video Features",
+        "en": "Tell Your Story With New Muse Image and Video Features"
+      },
+      "summary": {
+        "ar": "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2.",
+        "en": "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2."
+      },
+      "fullText": {
+        "ar": [
+          "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2."
+        ],
+        "en": [
+          "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Tell Your Story With New Muse Image and Video Features"
+        ],
+        "en": [
+          "Tell Your Story With New Muse Image and Video Features"
         ]
       }
     },
@@ -1402,6 +1478,82 @@
       }
     },
     {
+      "id": "microsoft-copilot-at-microsoft-ignite-expanding-what-s-possible-with-i-2026-11-17",
+      "companyId": "microsoft",
+      "companyName": "Microsoft",
+      "tier": 1,
+      "importance": 94,
+      "date": "2026-11-17",
+      "officialDomain": "microsoft.com",
+      "officialUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work",
+        "en": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work"
+      },
+      "summary": {
+        "ar": "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code.",
+        "en": "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code."
+      },
+      "fullText": {
+        "ar": [
+          "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code."
+        ],
+        "en": [
+          "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work"
+        ],
+        "en": [
+          "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work"
+        ]
+      }
+    },
+    {
+      "id": "microsoft-what-ai-at-work-really-costs-2026-11-16",
+      "companyId": "microsoft",
+      "companyName": "Microsoft",
+      "tier": 1,
+      "importance": 94,
+      "date": "2026-11-16",
+      "officialDomain": "microsoft.com",
+      "officialUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "What AI at work really costs",
+        "en": "What AI at work really costs"
+      },
+      "summary": {
+        "ar": "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work.",
+        "en": "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work."
+      },
+      "fullText": {
+        "ar": [
+          "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work."
+        ],
+        "en": [
+          "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "What AI at work really costs"
+        ],
+        "en": [
+          "What AI at work really costs"
+        ]
+      }
+    },
+    {
       "id": "deepseek-releasing-the-full-suite-of-application-apis-2026-11-13",
       "companyId": "deepseek",
       "companyName": "DeepSeek",
@@ -1436,6 +1588,44 @@
         ],
         "en": [
           "Releasing the full suite of application APIs"
+        ]
+      }
+    },
+    {
+      "id": "microsoft-bringing-claude-models-in-microsoft-copilot-into-the-eu-data-2026-11-05",
+      "companyId": "microsoft",
+      "companyName": "Microsoft",
+      "tier": 1,
+      "importance": 94,
+      "date": "2026-11-05",
+      "officialDomain": "microsoft.com",
+      "officialUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Bringing Claude models in Microsoft Copilot into the EU Data Boundary",
+        "en": "Bringing Claude models in Microsoft Copilot into the EU Data Boundary"
+      },
+      "summary": {
+        "ar": "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot.",
+        "en": "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot."
+      },
+      "fullText": {
+        "ar": [
+          "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot."
+        ],
+        "en": [
+          "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Bringing Claude models in Microsoft Copilot into the EU Data Boundary"
+        ],
+        "en": [
+          "Bringing Claude models in Microsoft Copilot into the EU Data Boundary"
         ]
       }
     },
