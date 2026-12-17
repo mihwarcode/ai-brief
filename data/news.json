@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T14:57:54Z",
+  "last_updated": "2026-12-17T20:24:43Z",
   "agent_version": "1.2.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -13,6 +13,44 @@
     "Meta"
   ],
   "articles": [
+    {
+      "id": "openai-global-post-election-report-2026-12-17",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-17",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/global-post-election-report",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Global post-election report",
+        "en": "Global post-election report"
+      },
+      "summary": {
+        "ar": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+        "en": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+      },
+      "fullText": {
+        "ar": [
+          "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+        ],
+        "en": [
+          "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Global post-election report"
+        ],
+        "en": [
+          "Global post-election report"
+        ]
+      }
+    },
     {
       "id": "openai-perfectted-is-making-ai-everyone-s-advantage-2026-12-17",
       "companyId": "openai",
@@ -48,6 +86,82 @@
         ],
         "en": [
           "PerfectTed is making AI everyone’s advantage"
+        ]
+      }
+    },
+    {
+      "id": "google-introducing-embeddinggemma-for-biomedicine-2026-12-17",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 97,
+      "date": "2026-12-17",
+      "officialDomain": "blog.google",
+      "officialUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Introducing EmbeddingGemma for Biomedicine",
+        "en": "Introducing EmbeddingGemma for Biomedicine"
+      },
+      "summary": {
+        "ar": "EmbeddingGemma for Biomedicine",
+        "en": "EmbeddingGemma for Biomedicine"
+      },
+      "fullText": {
+        "ar": [
+          "EmbeddingGemma for Biomedicine"
+        ],
+        "en": [
+          "EmbeddingGemma for Biomedicine"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Introducing EmbeddingGemma for Biomedicine"
+        ],
+        "en": [
+          "Introducing EmbeddingGemma for Biomedicine"
+        ]
+      }
+    },
+    {
+      "id": "google-try-the-new-google-finance-app-on-ios-for-real-time-market-d-2026-12-17",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 97,
+      "date": "2026-12-17",
+      "officialDomain": "blog.google",
+      "officialUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+        "en": "Try the new Google Finance app on iOS for real-time market data and instant insights."
+      },
+      "summary": {
+        "ar": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+        "en": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+      },
+      "fullText": {
+        "ar": [
+          "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+        ],
+        "en": [
+          "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Try the new Google Finance app on iOS for real-time market data and instant insights."
+        ],
+        "en": [
+          "Try the new Google Finance app on iOS for real-time market data and instant insights."
         ]
       }
     },
@@ -1702,6 +1816,158 @@
         ],
         "en": [
           "Bringing Claude models in Microsoft Copilot into the EU Data Boundary"
+        ]
+      }
+    },
+    {
+      "id": "mistral-mistral-5-nano-and-flash-2026-12-17",
+      "companyId": "mistral",
+      "companyName": "Mistral AI",
+      "tier": 2,
+      "importance": 87,
+      "date": "2026-12-17",
+      "officialDomain": "mistral.ai",
+      "officialUrl": "https://mistral.ai/news/mistral-5/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Mistral 5. Nano and Flash",
+        "en": "Mistral 5. Nano and Flash"
+      },
+      "summary": {
+        "ar": "Mistral 5. Nano and Flash",
+        "en": "Mistral 5. Nano and Flash"
+      },
+      "fullText": {
+        "ar": [
+          "Mistral 5. Nano and Flash"
+        ],
+        "en": [
+          "Mistral 5. Nano and Flash"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Mistral 5. Nano and Flash"
+        ],
+        "en": [
+          "Mistral 5. Nano and Flash"
+        ]
+      }
+    },
+    {
+      "id": "huggingface-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-2026-12-17",
+      "companyId": "huggingface",
+      "companyName": "Hugging Face",
+      "tier": 2,
+      "importance": 86,
+      "date": "2026-12-17",
+      "officialDomain": "huggingface.co",
+      "officialUrl": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "en": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+      },
+      "summary": {
+        "ar": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "en": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+      },
+      "fullText": {
+        "ar": [
+          "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+        ],
+        "en": [
+          "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+        ],
+        "en": [
+          "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+        ]
+      }
+    },
+    {
+      "id": "huggingface-granite-switch-4-1-2-augmenting-frontier-models-with-granite-2026-12-17",
+      "companyId": "huggingface",
+      "companyName": "Hugging Face",
+      "tier": 2,
+      "importance": 86,
+      "date": "2026-12-17",
+      "officialDomain": "huggingface.co",
+      "officialUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+      },
+      "summary": {
+        "ar": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+      },
+      "fullText": {
+        "ar": [
+          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+        ],
+        "en": [
+          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+        ],
+        "en": [
+          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+        ]
+      }
+    },
+    {
+      "id": "huggingface-mapping-the-ai-evaluation-ecosystem-expertise-access-and-ope-2026-12-17",
+      "companyId": "huggingface",
+      "companyName": "Hugging Face",
+      "tier": 2,
+      "importance": 86,
+      "date": "2026-12-17",
+      "officialDomain": "huggingface.co",
+      "officialUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+      },
+      "summary": {
+        "ar": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+      },
+      "fullText": {
+        "ar": [
+          "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+        ],
+        "en": [
+          "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+        ],
+        "en": [
+          "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
         ]
       }
     },
