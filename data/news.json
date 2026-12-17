@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T05:16:31Z",
+  "last_updated": "2026-12-17T14:57:54Z",
   "agent_version": "1.2.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -13,6 +13,82 @@
     "Meta"
   ],
   "articles": [
+    {
+      "id": "openai-perfectted-is-making-ai-everyone-s-advantage-2026-12-17",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-17",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/business/customer-stories/perfectted",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "PerfectTed is making AI everyone’s advantage",
+        "en": "PerfectTed is making AI everyone’s advantage"
+      },
+      "summary": {
+        "ar": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+        "en": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+      },
+      "fullText": {
+        "ar": [
+          "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+        ],
+        "en": [
+          "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "PerfectTed is making AI everyone’s advantage"
+        ],
+        "en": [
+          "PerfectTed is making AI everyone’s advantage"
+        ]
+      }
+    },
+    {
+      "id": "google-what-artists-taught-us-about-creative-tools-in-2026-2026-12-17",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 97,
+      "date": "2026-12-17",
+      "officialDomain": "blog.google",
+      "officialUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "What artists taught us about creative tools in 2026",
+        "en": "What artists taught us about creative tools in 2026"
+      },
+      "summary": {
+        "ar": "Scrolling collage of various artistic works",
+        "en": "Scrolling collage of various artistic works"
+      },
+      "fullText": {
+        "ar": [
+          "Scrolling collage of various artistic works"
+        ],
+        "en": [
+          "Scrolling collage of various artistic works"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "What artists taught us about creative tools in 2026"
+        ],
+        "en": [
+          "What artists taught us about creative tools in 2026"
+        ]
+      }
+    },
     {
       "id": "openai-how-brex-is-testing-daybreak-to-speed-up-security-reviews-2026-12-16",
       "companyId": "openai",
