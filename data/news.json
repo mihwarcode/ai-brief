@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T14:48:23Z",
+  "last_updated": "2026-12-18T20:25:10Z",
   "agent_version": "1.2.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -13,6 +13,196 @@
     "Meta"
   ],
   "articles": [
+    {
+      "id": "openai-staying-in-the-loop-measuring-human-oversight-of-agent-media-2026-12-18",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-18",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "en": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+      },
+      "summary": {
+        "ar": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "en": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+      },
+      "fullText": {
+        "ar": [
+          "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+        ],
+        "en": [
+          "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+        ],
+        "en": [
+          "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+        ]
+      }
+    },
+    {
+      "id": "openai-how-we-built-intelligent-ui-in-chatgpt-2026-12-18",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-18",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "How we built Intelligent UI in ChatGPT",
+        "en": "How we built Intelligent UI in ChatGPT"
+      },
+      "summary": {
+        "ar": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "en": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+      },
+      "fullText": {
+        "ar": [
+          "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+        ],
+        "en": [
+          "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "How we built Intelligent UI in ChatGPT"
+        ],
+        "en": [
+          "How we built Intelligent UI in ChatGPT"
+        ]
+      }
+    },
+    {
+      "id": "openai-introducing-gpt-live-1-2-with-full-duplex-video-2026-12-18",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-18",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Introducing GPT-Live-1.2 with full-duplex video",
+        "en": "Introducing GPT-Live-1.2 with full-duplex video"
+      },
+      "summary": {
+        "ar": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+      },
+      "fullText": {
+        "ar": [
+          "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+        ],
+        "en": [
+          "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Introducing GPT-Live-1.2 with full-duplex video"
+        ],
+        "en": [
+          "Introducing GPT-Live-1.2 with full-duplex video"
+        ]
+      }
+    },
+    {
+      "id": "google-google-s-2026-year-in-review-research-breakthroughs-for-the--2026-12-18",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 97,
+      "date": "2026-12-18",
+      "officialDomain": "blog.google",
+      "officialUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "en": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+      },
+      "summary": {
+        "ar": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+        "en": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+      },
+      "fullText": {
+        "ar": [
+          "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+        ],
+        "en": [
+          "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+        ],
+        "en": [
+          "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+        ]
+      }
+    },
+    {
+      "id": "meta-meta-s-2026-highlights-muse-ai-glasses-and-building-a-positi-2026-12-18",
+      "companyId": "meta",
+      "companyName": "Meta",
+      "tier": 1,
+      "importance": 91,
+      "date": "2026-12-18",
+      "officialDomain": "about.fb.com",
+      "officialUrl": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+        "en": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future"
+      },
+      "summary": {
+        "ar": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products.",
+        "en": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products."
+      },
+      "fullText": {
+        "ar": [
+          "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products."
+        ],
+        "en": [
+          "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future"
+        ],
+        "en": [
+          "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future"
+        ]
+      }
+    },
     {
       "id": "openai-global-post-election-report-2026-12-17",
       "companyId": "openai",
@@ -1892,6 +2082,44 @@
         ],
         "en": [
           "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+        ]
+      }
+    },
+    {
+      "id": "cloudflare-observing-bgp-during-an-rpki-outage-2026-12-18",
+      "companyId": "cloudflare",
+      "companyName": "Cloudflare",
+      "tier": 2,
+      "importance": 84,
+      "date": "2026-12-18",
+      "officialDomain": "blog.cloudflare.com",
+      "officialUrl": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Observing BGP during an RPKI outage",
+        "en": "Observing BGP during an RPKI outage"
+      },
+      "summary": {
+        "ar": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+        "en": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future."
+      },
+      "fullText": {
+        "ar": [
+          "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future."
+        ],
+        "en": [
+          "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Observing BGP during an RPKI outage"
+        ],
+        "en": [
+          "Observing BGP during an RPKI outage"
         ]
       }
     },
