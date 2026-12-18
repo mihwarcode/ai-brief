@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T20:24:43Z",
+  "last_updated": "2026-12-18T04:43:26Z",
   "agent_version": "1.2.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -1854,6 +1854,44 @@
         ],
         "en": [
           "Mistral 5. Nano and Flash"
+        ]
+      }
+    },
+    {
+      "id": "huggingface-fine-tuning-nvidia-nemotron-3-5-decision-for-model-handoff-i-2026-12-17",
+      "companyId": "huggingface",
+      "companyName": "Hugging Face",
+      "tier": 2,
+      "importance": 86,
+      "date": "2026-12-17",
+      "officialDomain": "huggingface.co",
+      "officialUrl": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+      },
+      "summary": {
+        "ar": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+      },
+      "fullText": {
+        "ar": [
+          "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+        ],
+        "en": [
+          "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+        ],
+        "en": [
+          "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
         ]
       }
     },
