@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T04:43:26Z",
+  "last_updated": "2026-12-18T14:48:23Z",
   "agent_version": "1.2.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -1816,6 +1816,82 @@
         ],
         "en": [
           "Bringing Claude models in Microsoft Copilot into the EU Data Boundary"
+        ]
+      }
+    },
+    {
+      "id": "huggingface-arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-promp-2026-12-18",
+      "companyId": "huggingface",
+      "companyName": "Hugging Face",
+      "tier": 2,
+      "importance": 86,
+      "date": "2026-12-18",
+      "officialDomain": "huggingface.co",
+      "officialUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+      },
+      "summary": {
+        "ar": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+      },
+      "fullText": {
+        "ar": [
+          "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+        ],
+        "en": [
+          "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+        ],
+        "en": [
+          "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+        ]
+      }
+    },
+    {
+      "id": "huggingface-the-finest-qwen4-harness-adapters-a-single-lora-adapter-for--2026-12-18",
+      "companyId": "huggingface",
+      "companyName": "Hugging Face",
+      "tier": 2,
+      "importance": 86,
+      "date": "2026-12-18",
+      "officialDomain": "huggingface.co",
+      "officialUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+      },
+      "summary": {
+        "ar": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+      },
+      "fullText": {
+        "ar": [
+          "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+        ],
+        "en": [
+          "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+        ],
+        "en": [
+          "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
         ]
       }
     },
