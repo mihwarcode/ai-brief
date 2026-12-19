@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T20:25:10Z",
+  "last_updated": "2026-12-19T04:35:23Z",
   "agent_version": "1.2.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -162,6 +162,44 @@
         ],
         "en": [
           "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+        ]
+      }
+    },
+    {
+      "id": "anthropic-expanding-our-safeguards-on-ai-research-2026-12-18",
+      "companyId": "anthropic",
+      "companyName": "Anthropic",
+      "tier": 1,
+      "importance": 96,
+      "date": "2026-12-18",
+      "officialDomain": "anthropic.com",
+      "officialUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "Expanding our safeguards on AI research",
+        "en": "Expanding our safeguards on AI research"
+      },
+      "summary": {
+        "ar": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+        "en": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+      },
+      "fullText": {
+        "ar": [
+          "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+        ],
+        "en": [
+          "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "Expanding our safeguards on AI research"
+        ],
+        "en": [
+          "Expanding our safeguards on AI research"
         ]
       }
     },
