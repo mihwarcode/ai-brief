@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T19:52:37Z",
+  "last_updated": "2026-12-20T23:13:06Z",
   "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -2663,31 +2663,43 @@
       "officialDomain": "blog.cloudflare.com",
       "officialUrl": "https://blog.cloudflare.com/radar-2026-year-in-review/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الأمن السيبراني وتجارة الإنترنت",
+        "en": "Cybersecurity & Internet Traffic"
       },
       "title": {
-        "ar": "A year in milliseconds: 2026 Radar Year in Review",
+        "ar": "ملخص عام 2026: نظرة على تقرير رادار من كلاودفلير",
         "en": "A year in milliseconds: 2026 Radar Year in Review"
       },
       "summary": {
-        "ar": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
-        "en": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026."
+        "ar": "أصدرت كلاودفلير تقرير رادار لعام 2026، والذي أظهر تحولاً في حركة الإنترنت حيث أصبحت الروبوتات تشكل أغلبية طلبات HTML، وتأثر حركة المرور العالمية بنهائي كأس العالم، وتوسع نطاق ستارلينك لتشمل مناطق نائية، فضلاً عن زيادة مستوى أمان الإنترنت.",
+        "en": "Cloudflare published its 2026 Radar Year in Review, highlighting that bots became the majority of HTML requests, global traffic shifted due to a World Cup final, Starlink expanded to remote regions, and overall internet security improved."
       },
       "fullText": {
         "ar": [
-          "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026."
+          "أصبحت الروبوتات تمثل الأغلبية من إجمالي طلبات صفحات HTML على شبكة الإنترنت.",
+          "تسبب نهائي كأس العالم في تحريك وتغيير أنماط حركة المرور العالمية عبر الإنترنت.",
+          "وصلت خدمة ستارلينك إلى المناطق النائية في شتى أنحاء العالم.",
+          "شهد الإنترنت مستويات أعلى من الأمان خلال العام."
         ],
         "en": [
-          "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026."
+          "Bots became the majority of HTML requests on the internet.",
+          "A World Cup final caused shifts in global internet traffic.",
+          "Starlink reached remote corners of the map.",
+          "The internet became more secure over the course of the year."
         ]
       },
       "highlights": {
         "ar": [
-          "A year in milliseconds: 2026 Radar Year in Review"
+          "الروبوتات تشكل أغلبية طلبات HTML",
+          "تأثر حركة المرور العالمية ببطولة كأس العالم",
+          "توسيع تغطية ستارلينك للمناطق النائية",
+          "تعزيز أمان الإنترنت بشكل عام"
         ],
         "en": [
-          "A year in milliseconds: 2026 Radar Year in Review"
+          "Bots became the majority of HTML requests",
+          "World Cup final impacted global traffic",
+          "Starlink expanded to remote areas",
+          "Overall improvement in internet security"
         ]
       }
     },
@@ -2701,31 +2713,35 @@
       "officialDomain": "blog.cloudflare.com",
       "officialUrl": "https://blog.cloudflare.com/crawler-waste-freshness/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي وتكنولوجيا الويب",
+        "en": "AI & Web Technology"
       },
       "title": {
-        "ar": "So much crawling goes to waste. We looked at how to make it smarter.",
+        "ar": "معالجة هدر عمليات الزحف عبر الويب وجعلها أكثر ذكاءً",
         "en": "So much crawling goes to waste. We looked at how to make it smarter."
       },
       "summary": {
-        "ar": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
-        "en": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed."
+        "ar": "أظهر قياس جديد من كلاودفلير أن نحو ثلث طلبات الزحف على الويب تعيد جلب محتوى يمتلكه الزاحف بالفعل، مما يسلط الضوء على أسباب حدوث ذلك وكيفية مساعدة الزحف على العودة فقط عند تغير المحتوى.",
+        "en": "A new measurement by Cloudflare shows that about one in three crawler requests fetches content the crawler already has, highlighting why this happens and how to help crawlers return only when content changes."
       },
       "fullText": {
         "ar": [
-          "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed."
+          "أظهرت قياسات جديدة أن حوالي واحد من كل ثلاثة طلبات زحف يجلب محتوى يمتلكه الزاحف بالفعل.",
+          "تم تحليل أسباب حدوث هذا الهدر في عمليات الزحف وبحث السبل الكفيلة بمساعدة الزحف للعودة حصرياً عند حدوث تغييرات في المحتوى."
         ],
         "en": [
-          "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed."
+          "New measurements show that about one in three crawler requests fetches something the crawler already has.",
+          "Cloudflare examined why this happens and what would help crawlers come back only when something has changed."
         ]
       },
       "highlights": {
         "ar": [
-          "So much crawling goes to waste. We looked at how to make it smarter."
+          "حوالي ثلث طلبات الزحف على الويب تعتبر هداراً لأنها تجلب بيانات مكررة.",
+          "الحاجة لعودة الزواحف فقط عند تغير المحتوى لتحسين الكفاءة."
         ],
         "en": [
-          "So much crawling goes to waste. We looked at how to make it smarter."
+          "About one in three crawler requests fetches already existing content.",
+          "Aims to help crawlers return only when content changes for better efficiency."
         ]
       }
     },
@@ -2781,31 +2797,35 @@
       "officialDomain": "huggingface.co",
       "officialUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "ar": "نموذج التنبؤ اللغوي للبيانات الجدولية من NVIDIA و Kumo-Labs يجلب التعلم ضمن السياق للنماذج اللغوية الكبيرة",
         "en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
       },
       "summary": {
-        "ar": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-        "en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+        "ar": "أعلنت Hugging Face عن إطلاق نموذج التنبؤ اللغوي للبيانات الجدولية من NVIDIA و Kumo-Labs، والذي يتيح ميزة التعلم ضمن السياق للبيانات الجدولية في النماذج اللغوية الكبيرة.",
+        "en": "Hugging Face announced the NVIDIA Kumo-Labs Tabular Language Prediction Model, which brings tabular in-context learning capabilities to Large Language Models."
       },
       "fullText": {
         "ar": [
-          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+          "أعلنت Hugging Face عن نموذج التنبؤ اللغوي للبيانات الجدولية الناتج عن التعاون بين NVIDIA و Kumo-Labs.",
+          "يجلب هذا النموذج الجديد قدرات التعلم ضمن السياق (In-Context Learning) الخاصة بالبيانات الجدولية إلى النماذج اللغوية الكبيرة (LLMs)."
         ],
         "en": [
-          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+          "Hugging Face announced the NVIDIA Kumo-Labs Tabular Language Prediction Model resulting from collaboration between NVIDIA and Kumo-Labs.",
+          "This new model brings tabular in-context learning capabilities to Large Language Models (LLMs)."
         ]
       },
       "highlights": {
         "ar": [
-          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+          "إطلاق نموذج التنبؤ اللغوي للبيانات الجدولية من NVIDIA و Kumo-Labs عبر منصة Hugging Face.",
+          "دمج قدرات التعلم ضمن السياق للبيانات الجدولية في النماذج اللغوية الكبيرة."
         ],
         "en": [
-          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+          "Launch of the NVIDIA Kumo-Labs Tabular Language Prediction Model via Hugging Face.",
+          "Integration of tabular in-context learning capabilities into Large Language Models."
         ]
       }
     },
@@ -2903,31 +2923,35 @@
       "officialDomain": "mistral.ai",
       "officialUrl": "https://mistral.ai/news/mistral-crash-dynamics/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Introducing Mistral Crash Dynamics.",
-        "en": "Introducing Mistral Crash Dynamics."
+        "ar": "تقديم نموذج Mistral Crash Dynamics",
+        "en": "Introducing Mistral Crash Dynamics"
       },
       "summary": {
-        "ar": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
-        "en": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
+        "ar": "أعلنت شركة ميسترال للذكاء الاصطناعي عن إطلاق نظام Mistral Crash Dynamics، المعروف بـ Crashtral، والذي يتوقع مسارات تصادم المركبات الكاملة في ثوانٍ وبدقة تصل إلى مستوى المليمتر.",
+        "en": "Mistral AI has introduced Mistral Crash Dynamics, also known as Crashtral, which predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
       },
       "fullText": {
         "ar": [
-          "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
+          "أعلنت شركة ميسترال للذكاء الاصطناعي عن نظام Mistral Crash Dynamics، المعروف أيضاً باسم Crashtral.",
+          "يقوم النظام بتوقع مسارات تصادم المركبات الكاملة في ثوانٍ معدودة وبدقة تصل إلى مستوى المليمتر."
         ],
         "en": [
-          "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
+          "Mistral AI has announced Mistral Crash Dynamics, also known as Crashtral.",
+          "The system predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
         ]
       },
       "highlights": {
         "ar": [
-          "Introducing Mistral Crash Dynamics."
+          "التنبؤ بمسارات تصادم المركبات الكاملة في ثوانٍ",
+          "دقة تصل إلى مستوى المليمتر"
         ],
         "en": [
-          "Introducing Mistral Crash Dynamics."
+          "Predicts full-vehicle crash trajectories in seconds",
+          "Millimeter-scale accuracy"
         ]
       }
     },
@@ -2985,31 +3009,39 @@
       "officialDomain": "mistral.ai",
       "officialUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
-        "en": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding"
+        "ar": "إطلاق Keyrings وTextOrca: تقنية علامة مائية ومعماري كشف متطوران مع التفكيك التخميني",
+        "en": "Keyrings and TextOrca: A Diversity-Preserving, Distortion-Free Watermark and a Stronger Detector, Served Under Speculative Decoding"
       },
       "summary": {
-        "ar": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
-        "en": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding"
+        "ar": "أعلنت شركة ميسترال إيه آي (Mistral AI) عن Keyrings وTextOrca، وهما تقنية علامة مائية تحافظ على التنوع وخالية من التشوه بالإضافة إلى كشف أقوى، ويتم تقديمها باستخدام تقنية التفكيك التخميني.",
+        "en": "Mistral AI announced Keyrings and TextOrca, a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding."
       },
       "fullText": {
         "ar": [
-          "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding"
+          "أعلنت شركة ميسترال إيه آي (Mistral AI) عن نظام Keyrings وTextOrca.",
+          "يقدم هذا النظام علامة مائية تحافظ على التنوع وخالية من التشوه إلى جانب كشف أقوى.",
+          "يتم تقديم هذه الخدمات باستخدام تقنية التفكيك التخميني."
         ],
         "en": [
-          "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding"
+          "Mistral AI announced Keyrings and TextOrca.",
+          "The release features a diversity-preserving, distortion-free watermark alongside a stronger detector.",
+          "These features are served under speculative decoding."
         ]
       },
       "highlights": {
         "ar": [
-          "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding"
+          "تقنية علامة مائية تحافظ على التنوع وخالية من التشوه (Keyrings وTextOrca)",
+          "نظام كشف أقوى للعلامات المائية",
+          "تقديم الخدمات تحت تقنية التفكيك التخميني"
         ],
         "en": [
-          "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding"
+          "Diversity-preserving, distortion-free watermark (Keyrings and TextOrca)",
+          "A stronger detector for watermarking",
+          "Served under speculative decoding"
         ]
       }
     },
@@ -3023,31 +3055,35 @@
       "officialDomain": "mistral.ai",
       "officialUrl": "https://mistral.ai/news/content-authenticity/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Content authenticity and detection tools for generative AI transparency",
+        "ar": "أدوات أصالة المحتوى والكشف عنه لشفافية الذكاء الاصطناعي التوليدي",
         "en": "Content authenticity and detection tools for generative AI transparency"
       },
       "summary": {
-        "ar": "Content authenticity and detection tools for generative AI transparency",
-        "en": "Content authenticity and detection tools for generative AI transparency"
+        "ar": "أعلنت شركة ميسترال إيه آي عن أدوات أصالة المحتوى والكشف عنه بهدف تعزيز شفافية الذكاء الاصطناعي التوليدي.",
+        "en": "Mistral AI announced content authenticity and detection tools aimed at enhancing generative AI transparency."
       },
       "fullText": {
         "ar": [
-          "Content authenticity and detection tools for generative AI transparency"
+          "أعلنت شركة ميسترال إيه آي عن أدوات جديدة لأصالة المحتوى والكشف عنه.",
+          "تهدف هذه الأدوات إلى تعزيز شفافية الذكاء الاصطناعي التوليدي."
         ],
         "en": [
-          "Content authenticity and detection tools for generative AI transparency"
+          "Mistral AI announced new content authenticity and detection tools.",
+          "These tools aim to enhance the transparency of generative artificial intelligence."
         ]
       },
       "highlights": {
         "ar": [
-          "Content authenticity and detection tools for generative AI transparency"
+          "إطلاق أدوات أصالة المحتوى والكشف عنه",
+          "تعزيز شفافية الذكاء الاصطناعي التوليدي"
         ],
         "en": [
-          "Content authenticity and detection tools for generative AI transparency"
+          "Launch of content authenticity and detection tools",
+          "Enhancing generative AI transparency"
         ]
       }
     }
