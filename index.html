@@ -33,7 +33,7 @@
   <!-- Preload critical data in parallel with CSS/JS -->
   <link rel="preload" href="./data/news.json" as="fetch" crossorigin="anonymous" />
   <link rel="icon" type="image/png" href="./assets/favicon.png" />
-  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="stylesheet" href="./css/styles.css?v=2" />
 
   <!-- Non-blocking Google Fonts (instant system fallback on weak internet) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -158,6 +158,11 @@
                 <div id="statSourcesCount" class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tabular-nums">--</div>
                 <div class="hero-stat-label text-xs text-slate-500 dark:text-slate-400 mt-1" data-i18n="statSourcesLabel">مصادر أصلية</div>
               </div>
+            </div>
+
+            <div id="heroLastUpdated" class="hidden pt-4 text-xs text-slate-500 dark:text-slate-400 items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" aria-hidden="true"></span>
+              <span id="heroLastUpdatedText"></span>
             </div>
           </div>
 
@@ -469,6 +474,6 @@
     </div>
   </footer>
 
-  <script src="./js/app.js" defer></script>
+  <script src="./js/app.js?v=2" defer></script>
 </body>
 </html>
