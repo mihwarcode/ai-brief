@@ -7,7 +7,7 @@ Runs automatically (via GitHub Actions cron or local scheduler) with ZERO manual
    + other major AI companies.
 2. Enforces 100% official domain verification (rejects unofficial sources).
 3. Deduplicates against data/news.json.
-4. Loads .env locally (without extra dependencies) and uses Gemini API (GEMINI_API_KEY)
+4. Reads GEMINI_API_KEY strictly from os.environ and uses Gemini API (gemini-3.5-flash-lite)
    to produce accurate Arabic & English summaries, full structured briefings, and key highlights.
 5. Writes updated data/news.json sorted with Priority Leaders first, then Others by importance.
 """
@@ -25,14 +25,16 @@ import requests
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT_DIR / "data" / "news.json"
-ENV_PATH = ROOT_DIR / ".env"
-USER_AGENT = "AIBrief-Autonomous-Agent/1.1 (+https://mihwarcode.web.app)"
+USER_AGENT = "AIBrief-Autonomous-Agent/1.3 (+https://mihwarcode.web.app)"
 ARABIC_RE = re.compile(r"[\u0600-\u06FF]")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 MAX_AGE_DAYS = 45
+MAX_BACKFILL_PER_RUN = 15
+GEMINI_MODELS = ("gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-flash-lite-latest")
 
-# Track Gemini API auth status per run so we fail fast on 401/403 instead of spamming requests
+# Track Gemini API health per run so we fail fast on 401/403/429/all-404 instead of spamming requests
 _GEMINI_DISABLED = False
+_GEMINI_KEY_WARNED = False
 
 # Official Verified Sources Registry (Strict Domain Allowlist)
 SOURCES = [
@@ -167,22 +169,14 @@ SOURCES = [
 ]
 
 
-def load_dotenv_file(path: Path = ENV_PATH) -> None:
-    """Minimal stdlib .env loader; never overwrites real environment variables."""
-    if not path.exists():
-        return
-    try:
-        for raw_line in path.read_text(encoding="utf-8").splitlines():
-            line = raw_line.strip()
-            if not line or line.startswith("#") or "=" not in line:
-                continue
-            k, v = line.split("=", 1)
-            key = k.strip()
-            val = v.strip().strip('"').strip("'")
-            if key and key not in os.environ:
-                os.environ[key] = val
-    except Exception as exc:
-        print(f"[WARN] Could not read .env: {exc}")
+def get_gemini_api_key() -> str:
+    """Reads GEMINI_API_KEY strictly from process environment variables (os.environ)."""
+    global _GEMINI_KEY_WARNED
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key and not _GEMINI_KEY_WARNED:
+        print("[WARN] GEMINI_API_KEY is not set in os.environ; skipping Arabic AI enrichment.")
+        _GEMINI_KEY_WARNED = True
+    return key
 
 
 def is_official_domain(url: str, allowed_domains: list[str]) -> bool:
@@ -227,11 +221,11 @@ def is_valid_enrichment(data: object) -> bool:
 
 
 def enrich_with_gemini(title: str, raw_summary: str, company: str) -> dict | None:
-    """Uses Gemini API (if valid GEMINI_API_KEY is set) for accurate AR/EN summarization."""
+    """Uses Gemini API (GEMINI_API_KEY from os.environ) for accurate AR/EN summarization."""
     global _GEMINI_DISABLED
     if _GEMINI_DISABLED:
         return None
-    api_key = os.getenv("GEMINI_API_KEY", "").strip()
+    api_key = get_gemini_api_key()
     if not api_key:
         return None
 
@@ -250,7 +244,8 @@ Return STRICT JSON only (with accurate Modern Standard Arabic in all "ar" fields
   "highlights": {{"ar": ["...", "..."], "en": ["...", "..."]}}
 }}"""
 
-    for model in ("gemini-2.5-flash", "gemini-2.5-flash-lite"):
+    not_found_models = []
+    for model in GEMINI_MODELS:
         endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
             res = requests.post(
@@ -260,26 +255,28 @@ Return STRICT JSON only (with accurate Modern Standard Arabic in all "ar" fields
                     "contents": [{"parts": [{"text": prompt}]}],
                     "generationConfig": {"responseMimeType": "application/json"},
                 },
-                timeout=25,
+                timeout=30,
             )
             if res.ok:
                 text = res.json()["candidates"][0]["content"]["parts"][0]["text"]
                 parsed = json.loads(text)
                 if is_valid_enrichment(parsed):
                     return parsed
-                print(f"[WARN] Gemini returned incomplete AR/EN JSON for '{title[:60]}'")
+                print(f"[WARN] Gemini ({model}) returned incomplete AR/EN JSON for '{title[:60]}'")
                 return None
 
+            err_reason = ""
+            err_msg = ""
+            try:
+                err_info = res.json().get("error", {})
+                err_msg = str(err_info.get("message", "")).replace(api_key, "[REDACTED]")
+                details = err_info.get("details") or []
+                if details and isinstance(details[0], dict):
+                    err_reason = details[0].get("reason", "")
+            except Exception:
+                err_msg = f"HTTP {res.status_code}"
+
             if res.status_code in (401, 403):
-                err_reason = ""
-                try:
-                    err_info = res.json().get("error", {})
-                    err_msg = err_info.get("message", "")
-                    details = err_info.get("details") or []
-                    if details and isinstance(details[0], dict):
-                        err_reason = details[0].get("reason", "")
-                except Exception:
-                    err_msg = "Authentication failed"
                 print(
                     f"[WARN] Gemini API auth failed (HTTP {res.status_code}"
                     f"{', ' + err_reason if err_reason else ''}): {err_msg}. "
@@ -288,15 +285,32 @@ Return STRICT JSON only (with accurate Modern Standard Arabic in all "ar" fields
                 _GEMINI_DISABLED = True
                 return None
 
+            if res.status_code == 429:
+                print(
+                    f"[WARN] Gemini API quota/rate limit hit (HTTP 429, {model}): {err_msg}. "
+                    "Skipping remaining Gemini calls for this run."
+                )
+                _GEMINI_DISABLED = True
+                return None
+
             if res.status_code == 404:
+                not_found_models.append(model)
+                print(f"[WARN] Gemini model unavailable (HTTP 404, {model}): {err_msg}")
                 continue
 
-            print(f"[WARN] Gemini HTTP {res.status_code} ({model}) for '{title[:50]}'")
+            print(f"[WARN] Gemini HTTP {res.status_code} ({model}) for '{title[:50]}': {err_msg}")
             return None
         except Exception as exc:
             safe_err = str(exc).replace(api_key, "[REDACTED]")
-            print(f"[WARN] Gemini enrichment skipped for '{title[:50]}': {safe_err}")
+            print(f"[WARN] Gemini enrichment skipped ({model}) for '{title[:50]}': {safe_err}")
             return None
+
+    if len(not_found_models) == len(GEMINI_MODELS):
+        print(
+            f"[WARN] All configured Gemini models returned HTTP 404 ({', '.join(not_found_models)}). "
+            "Skipping remaining Gemini calls for this run."
+        )
+        _GEMINI_DISABLED = True
     return None
 
 
@@ -489,13 +503,13 @@ def fetch_source(source: dict, existing_urls: set[str], existing_titles: set[tup
         return []
 
 
-def backfill_missing_arabic(articles: list[dict]) -> int:
-    """Translates any existing English-in-Arabic articles if GEMINI_API_KEY is valid."""
-    if _GEMINI_DISABLED or not os.getenv("GEMINI_API_KEY", "").strip():
+def backfill_missing_arabic(articles: list[dict], max_items: int = MAX_BACKFILL_PER_RUN) -> int:
+    """Translates existing English-in-Arabic articles (up to max_items per run) via os.environ GEMINI_API_KEY."""
+    if _GEMINI_DISABLED or not get_gemini_api_key():
         return 0
     updated = 0
     for item in articles:
-        if _GEMINI_DISABLED:
+        if _GEMINI_DISABLED or updated >= max_items:
             break
         ar_title = (item.get("title") or {}).get("ar", "")
         if has_arabic(ar_title):
@@ -517,14 +531,13 @@ def backfill_missing_arabic(articles: list[dict]) -> int:
 
 
 def main() -> None:
-    load_dotenv_file()
-
     if DATA_PATH.exists():
         data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     else:
         data = {"articles": []}
 
     articles = data.get("articles", [])
+    prev_last_updated = data.get("last_updated", "")
     existing_urls = {a.get("officialUrl", "") for a in articles}
     existing_titles = {
         (a.get("companyId", ""), slugify((a.get("title") or {}).get("en", "")))
@@ -559,9 +572,16 @@ def main() -> None:
         )
     )
 
+    has_changes = bool(new_articles) or translated_existing > 0 or not DATA_PATH.exists()
+    last_updated = (
+        datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        if has_changes
+        else (prev_last_updated or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+    )
+
     payload = {
-        "last_updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "agent_version": "1.2.0",
+        "last_updated": last_updated,
+        "agent_version": "1.3.0",
         "verification_policy": "100% official company domains only",
         "priority_companies": [
             "OpenAI", "Google", "Anthropic", "Microsoft",

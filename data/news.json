@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T14:11:33Z",
-  "agent_version": "1.2.0",
+  "last_updated": "2026-12-20T16:53:42Z",
+  "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
     "OpenAI",
@@ -23,31 +23,37 @@
       "officialDomain": "openai.com",
       "officialUrl": "https://openai.com/index/human-oversight-of-ai-research",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "أبحاث الذكاء الاصطناعي",
+        "en": "AI Research"
       },
       "title": {
-        "ar": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "ar": "البقاء في الصورة: قياس الإشراف البشري على أبحاث الذكاء الاصطناعي بوساطة الوكلاء",
         "en": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
       },
       "summary": {
-        "ar": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "ar": "تقوم شركة أوبن إيه آي (OpenAI) بقياس الإشراف البشري في أبحاث الذكاء الاصطناعي، من خلال تتبع القرارات التي يتخذها نموذج كودكس (Codex) عند تصميم التجارب ومدى قدرة الباحثين على تحديدها.",
         "en": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
       "fullText": {
         "ar": [
-          "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+          "تقيس شركة أوبن إيه آي الإشراف البشري في أبحاث الذكاء الاصطناعي.",
+          "تتعقب الشركة القرارات التي يتخذها نموذج كودكس عند تصميم التجارب ومدى قدرة الباحثين على التعرف عليها."
         ],
         "en": [
-          "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+          "OpenAI measures human oversight in AI research.",
+          "The company tracks the decisions Codex makes when designing experiments and how often researchers can identify them."
         ]
       },
       "highlights": {
         "ar": [
-          "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+          "قياس الإشراف البشري في أبحاث الذكاء الاصطناعي",
+          "تتبع قرارات نموذج كودكس أثناء تصميم التجارب",
+          "تقييم مدى قدرة الباحثين على تحديد قرارات النموذج"
         ],
         "en": [
-          "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+          "Measuring human oversight in AI research",
+          "Tracking Codex decisions during experiment design",
+          "Assessing how often researchers can identify model decisions"
         ]
       }
     },
@@ -61,31 +67,35 @@
       "officialDomain": "openai.com",
       "officialUrl": "https://openai.com/index/how-we-built-intelligent-ui",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "How we built Intelligent UI in ChatGPT",
+        "ar": "كيف أنشأنا واجهة المستخدم الذكية في ChatGPT",
         "en": "How we built Intelligent UI in ChatGPT"
       },
       "summary": {
-        "ar": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-        "en": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+        "ar": "تستعرض أوبن إيه آي كيفية بناء واجهة المستخدم الذكية في ChatGPT باستخدام تنسيق استجابة جديد، ومترجم من جهة الخادم، وقت تشغيل العميل، وعارضات أصلية للنظام الأساسي.",
+        "en": "OpenAI shares how they built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
       },
       "fullText": {
         "ar": [
-          "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+          "نشرت أوبن إيه آي تفاصيل حول بناء واجهة المستخدم الذكية في ChatGPT.",
+          "تعتمد البنية على تنسيق استجابة جديد، ومترجم من جهة الخادم، ووقت تشغيل العميل، بالإضافة إلى عارضات أصلية للنظام الأساسي."
         ],
         "en": [
-          "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+          "OpenAI published details on how they built Intelligent UI in ChatGPT.",
+          "The architecture relies on a new response format, a server-side compiler, a client runtime, and platform-native renderers."
         ]
       },
       "highlights": {
         "ar": [
-          "How we built Intelligent UI in ChatGPT"
+          "استخدام تنسيق استجابة جديد",
+          "الاعتماد على مترجم من جهة الخادم ووقت تشغيل العميل"
         ],
         "en": [
-          "How we built Intelligent UI in ChatGPT"
+          "Using a new response format",
+          "Relying on a server-side compiler and client runtime"
         ]
       }
     },
@@ -99,31 +109,37 @@
       "officialDomain": "openai.com",
       "officialUrl": "https://openai.com/index/introducing-gpt-live-1-2",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Introducing GPT-Live-1.2 with full-duplex video",
+        "ar": "إطلاق GPT-Live-1.2 مع ميزة الفيديو ثنائي الاتجاه بالكامل",
         "en": "Introducing GPT-Live-1.2 with full-duplex video"
       },
       "summary": {
-        "ar": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-        "en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+        "ar": "أعلنت OpenAI عن إطلاق نموذج GPT-Live-1.2 الذي يدعم الفيديو ثنائي الاتجاه بالكامل لكل من ChatGPT واستمري API، مما يتيح له رؤية ما تشاركه والاستماع إليك والرد في الوقت الفعلي.",
+        "en": "OpenAI has introduced GPT-Live-1.2, bringing full-duplex video to ChatGPT and the OpenAI API, enabling it to see what you share while listening and responding in real time."
       },
       "fullText": {
         "ar": [
-          "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+          "يقدم نموذج GPT-Live-1.2 ميزة الفيديو ثنائي الاتجاه بالكامل إلى تطبيق ChatGPT وواجهة برمجة التطبيقات OpenAI API.",
+          "يستطيع النموذج رؤية ما تشاركه بينما يستمع إليك ويستجيب في الوقت الفعلي."
         ],
         "en": [
-          "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+          "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+          "It can see what you share while listening and responding to you in real time."
         ]
       },
       "highlights": {
         "ar": [
-          "Introducing GPT-Live-1.2 with full-duplex video"
+          "إطلاق نموذج GPT-Live-1.2",
+          "دعم الفيديو ثنائي الاتجاه بالكامل في ChatGPT و API",
+          "القدرة على الرؤية والاستماع والاستجابة في الوقت الفعلي"
         ],
         "en": [
-          "Introducing GPT-Live-1.2 with full-duplex video"
+          "Launch of GPT-Live-1.2",
+          "Full-duplex video support in ChatGPT and API",
+          "Ability to see, listen, and respond in real time"
         ]
       }
     },
@@ -137,31 +153,39 @@
       "officialDomain": "blog.google",
       "officialUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "أبحاث الذكاء الاصطناعي",
+        "en": "AI Research"
       },
       "title": {
-        "ar": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "ar": "حصاد عام 2026 من جوجل: اختراقات بحثية لعصر الوكلاء",
         "en": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
       },
       "summary": {
-        "ar": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-        "en": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+        "ar": "نشرت جوجل ملخصاً لأبرز أبحاثها لعام 2026، والذي يركز على عصر وكلاء الذكاء الاصطناعي ويتضمن صوراً مرئية لروبوت في مطبخ، وطائر طنان، وإشارات إلى Gemini Neon وGemma 4.",
+        "en": "Google published its 2026 year in review focusing on research breakthroughs for the agentic era, featuring visuals including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
       "fullText": {
         "ar": [
-          "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+          "نشرت جوجل نظرة عامة على أبحاثها لعام 2026 تحت عنوان \"اختراقات بحثية لعصر الوكلاء\".",
+          "تضمن الإعلان ملصقاً يضم صوراً مرئية لأبحاث عام 2026، مثل روبوت داخل مطبخ وطائر طنان.",
+          "كما تضمن الإعلان لوحات تشير إلى إصدارات مستقبلية محتملة تشمل Gemini Neon وGemma 4."
         ],
         "en": [
-          "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+          "Google released its 2026 year in review overview titled \"Research breakthroughs for the agentic era\".",
+          "The announcement featured a collage of 2026 research visuals, including a robot in a kitchen and a hummingbird.",
+          "The visuals also included tiles referencing Gemini Neon and Gemma 4."
         ]
       },
       "highlights": {
         "ar": [
-          "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+          "التركيز على عصر الوكلاء في أبحاث جوجل لعام 2026.",
+          "عرض مرئيات تتضمن روبوتاً في مطبخ وطائراً طناناً.",
+          "الإشارة إلى مشاريع ومنتجات تشمل Gemini Neon وGemma 4."
         ],
         "en": [
-          "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+          "Focus on the agentic era in Google's 2026 research.",
+          "Display of visuals featuring a robot in a kitchen and a hummingbird.",
+          "Inclusion of tiles referencing Gemini Neon and Gemma 4."
         ]
       }
     },
@@ -175,31 +199,35 @@
       "officialDomain": "anthropic.com",
       "officialUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Expanding our safeguards on AI research",
-        "en": "Expanding our safeguards on AI research"
+        "ar": "أنثروبيك توسع إجراءات الأمان الخاصة بأبحاث الذكاء الاصطناعي",
+        "en": "Anthropic expanding safeguards on AI research"
       },
       "summary": {
-        "ar": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-        "en": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+        "ar": "أعلن مسؤول القياس المسؤول في شركة أنثروبيك، سام ماككاندليش، أن الشركة ستوقف أبحاث التدريب المسبق لنموذج أوبوس القادم وتبطئ وتيرة تحسين قدرات نموذج كلود في أبحاث وتطوير النماذج اللغوية الكبيرة.",
+        "en": "Anthropic's Responsible Scaling Officer, Sam McCandlish, announced that the company will block pretraining research on its next Opus model and slow the rate at which Claude improves at LLM research and development."
       },
       "fullText": {
         "ar": [
-          "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+          "أوضح مسؤول القياس المسؤول في شركة أنثروبيك، سام ماككاندليش، أسباب اتخاذ الشركة لهذه الخطوات.",
+          "ستقوم أنثروبيك بحظر أبحاث التدريب المسبق لنموذج أوبوس القادم وإبطاء سرعة تحسن نموذج كلود في مجالات أبحاث وتطوير النماذج اللغوية الكبيرة."
         ],
         "en": [
-          "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+          "Anthropic's Responsible Scaling Officer, Sam McCandlish, explained why the company is taking these steps.",
+          "Anthropic will block pretraining research on its next Opus model and slow how quickly Claude improves at LLM research and development."
         ]
       },
       "highlights": {
         "ar": [
-          "Expanding our safeguards on AI research"
+          "حظر أبحاث التدريب المسبق لنموذج أوبوس القادم.",
+          "إبطاء سرعة تحسن نموذج كلود في أبحاث وتطوير النماذج اللغوية الكبيرة."
         ],
         "en": [
-          "Expanding our safeguards on AI research"
+          "Blocking pretraining research on the next Opus model.",
+          "Slowing how quickly Claude improves at LLM research and development."
         ]
       }
     },
@@ -213,31 +241,41 @@
       "officialDomain": "about.fb.com",
       "officialUrl": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+        "ar": "أبرز محطات ميتا لعام 2026: ميوز، والنظارات الذكية، وبناء مستقبل إيجابي للذكاء الاصطناعي",
         "en": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future"
       },
       "summary": {
-        "ar": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products.",
-        "en": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products."
+        "ar": "أعلنت ميتا عن إطلاق \"ميوز\" كأول وكيل ذكاء اصطناعي شخصي في العالم، وطرح نظارات وقدرات ذكاء اصطناعي جديدة، وتطوير البنية التحتية، وتعزيز حماية المراهقين.",
+        "en": "Meta announced the launch of Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, advanced AI infrastructure, and increased protections for teens."
       },
       "fullText": {
         "ar": [
-          "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products."
+          "أطلقت ميتا هذا العام \"ميوز\"، أول وكيل ذكاء اصطناعي شخصي في العالم.",
+          "تم تقديم نظارات وقدرات ذكاء اصطناعي جديدة، مع الاستمرار في تطوير البنية التحتية للذكاء الاصطناعي وزيادة حماية المراهقين.",
+          "أصبحت قوة الذكاء الاصطناعي الخارق الشخصي متاحة للجميع ومدمجة عبر تطبيقات ومنتجات ميتا."
         ],
         "en": [
-          "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products."
+          "This year, Meta launched Muse, the world’s first personal AI agent.",
+          "Meta introduced new AI glasses and capabilities, continued to advance AI infrastructure, and increased protections for teens.",
+          "The power of personal superintelligence is now available to everyone and embedded across Meta's apps and products."
         ]
       },
       "highlights": {
         "ar": [
-          "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future"
+          "إطلاق وكيل الذكاء الاصطناعي الشخصي \"ميوز\".",
+          "تقديم نظارات وقدرات جديدة للذكاء الاصطناعي.",
+          "تطوير البنية التحتية للذكاء الاصطناعي.",
+          "زيادة حماية المراهقين عبر المنصات."
         ],
         "en": [
-          "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future"
+          "Launched Muse, the world's first personal AI agent.",
+          "Introduced new AI glasses and capabilities.",
+          "Advanced AI infrastructure.",
+          "Increased protections for teens."
         ]
       }
     },
@@ -251,31 +289,35 @@
       "officialDomain": "openai.com",
       "officialUrl": "https://openai.com/index/global-post-election-report",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Global post-election report",
-        "en": "Global post-election report"
+        "ar": "تقرير OpenAI العالمي لما بعد الانتخابات",
+        "en": "OpenAI Global Post-Election Report"
       },
       "summary": {
-        "ar": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-        "en": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+        "ar": "تستعرض شركة OpenAI كيفية مساعدة ChatGPT للناخبين في العثور على معلومات موثوقة في عام 2026، مع تسليط الضوء على الجهود المبذولة للحد من إساءة استخدام الذكاء الاصطناعي وحماية الأنظمة الانتخابية.",
+        "en": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026, highlighting efforts to curb AI misuse and protect election systems."
       },
       "fullText": {
         "ar": [
-          "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+          "استعرضت شركة OpenAI كيف ساعد ChatGPT الناخبين في العثور على معلومات موثوقة خلال عام 2026.",
+          "غطى التقرير الجهود المبذولة للحد من سوء استخدام الذكاء الاصطناعي وحماية الأنظمة الانتخابية."
         ],
         "en": [
-          "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+          "OpenAI reviewed how ChatGPT helped voters find reliable information in 2026.",
+          "The report covered efforts to curb AI misuse and protect election systems."
         ]
       },
       "highlights": {
         "ar": [
-          "Global post-election report"
+          "مساعدة الناخبين في العثور على معلومات موثوقة عبر ChatGPT في عام 2026.",
+          "جهود للحد من إساءة استخدام الذكاء الاصطناعي وحماية الأنظمة الانتخابية."
         ],
         "en": [
-          "Global post-election report"
+          "Helping voters find reliable information via ChatGPT in 2026.",
+          "Efforts to curb AI misuse and protect election systems."
         ]
       }
     },
@@ -289,31 +331,35 @@
       "officialDomain": "openai.com",
       "officialUrl": "https://openai.com/business/customer-stories/perfectted",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي والأعمال",
+        "en": "AI & Business"
       },
       "title": {
-        "ar": "PerfectTed is making AI everyone’s advantage",
+        "ar": "برفكت تيد تجعل الذكاء الاصطناعي ميزة للجميع",
         "en": "PerfectTed is making AI everyone’s advantage"
       },
       "summary": {
-        "ar": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+        "ar": "تستكشف شركة PerfectTed كيف تستخدم ChatGPT وCodex واجهة برمجة تطبيقات OpenAI لإطلاق العنان للإبداع، وأتمتة سير العمل، وتمكين فريقها من توسيع نطاق علامة تجارية عالمية للماتشا.",
         "en": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
       },
       "fullText": {
         "ar": [
-          "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+          "تستخدم شركة PerfectTed تقنيات ChatGPT وCodex واجهة برمجة تطبيقات OpenAI.",
+          "تساعد هذه التقنيات الشركة في إطلاق العنان للإبداع، وأتمتة سير العمل، وتمكين فريقها من توسيع نطاق علامة تجارية عالمية للماتشا."
         ],
         "en": [
-          "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+          "PerfectTed uses ChatGPT, Codex and the OpenAI API.",
+          "These technologies help the company unlock creativity, automate workflows, and empower its team to scale a global matcha brand."
         ]
       },
       "highlights": {
         "ar": [
-          "PerfectTed is making AI everyone’s advantage"
+          "استخدام ChatGPT وCodex واجهة برمجة تطبيقات OpenAI",
+          "أتمتة سير العمل وتوسيع نطاق العلامة التجارية"
         ],
         "en": [
-          "PerfectTed is making AI everyone’s advantage"
+          "Using ChatGPT, Codex and the OpenAI API",
+          "Automating workflows and scaling the brand"
         ]
       }
     },
@@ -327,31 +373,35 @@
       "officialDomain": "blog.google",
       "officialUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Introducing EmbeddingGemma for Biomedicine",
+        "ar": "تقديم نموذج EmbeddingGemma للطب الحيوي",
         "en": "Introducing EmbeddingGemma for Biomedicine"
       },
       "summary": {
-        "ar": "EmbeddingGemma for Biomedicine",
-        "en": "EmbeddingGemma for Biomedicine"
+        "ar": "أعلنت جوجل عن إطلاق نموذج EmbeddingGemma المخصص لمجال الطب الحيوي، والذي يقدم قدرات متقدمة لتضمين النصوص والبيانات الطبية الحيوية.",
+        "en": "Google has announced the release of EmbeddingGemma for Biomedicine, offering advanced capabilities for embedding biomedical texts and data."
       },
       "fullText": {
         "ar": [
-          "EmbeddingGemma for Biomedicine"
+          "أعلنت جوجل عن إطلاق نموذج EmbeddingGemma للطب الحيوي.",
+          "تم تصميم هذا النموذج لخدمة التطبيقات والاحتياجات الخاصة بمجال الطب الحيوي."
         ],
         "en": [
-          "EmbeddingGemma for Biomedicine"
+          "Google has introduced EmbeddingGemma for Biomedicine.",
+          "The model is designed to serve applications and specific needs within the biomedical field."
         ]
       },
       "highlights": {
         "ar": [
-          "Introducing EmbeddingGemma for Biomedicine"
+          "إطلاق نموذج EmbeddingGemma للطب الحيوي من قبل جوجل.",
+          "تركيز النموذج على دعم تطبيقات قطاع الطب الحيوي."
         ],
         "en": [
-          "Introducing EmbeddingGemma for Biomedicine"
+          "Launch of EmbeddingGemma for Biomedicine by Google.",
+          "Focus of the model on supporting biomedical sector applications."
         ]
       }
     },
@@ -365,31 +415,41 @@
       "officialDomain": "blog.google",
       "officialUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "تطبيقات الذكاء الاصطناعي",
+        "en": "AI Applications"
       },
       "title": {
-        "ar": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-        "en": "Try the new Google Finance app on iOS for real-time market data and instant insights."
+        "ar": "إطلاق تطبيق Google Finance الجديد لنظام iOS",
+        "en": "New Google Finance App Launched on iOS"
       },
       "summary": {
-        "ar": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-        "en": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+        "ar": "أعلنت جوجل عن توفر تطبيق Google Finance الجديد لنظام iOS، والذي يتيح للمستخدمين تتبع المحافظ الاستثمارية ببيانات فورية والحصول على رؤى فورية مدعومة بالذكاء الاصطناعي.",
+        "en": "Google has announced the availability of the new Google Finance app on iOS, allowing users to track portfolios with real-time data and get instant AI-powered insights."
       },
       "fullText": {
         "ar": [
-          "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+          "أصبح تطبيق Google Finance الجديد متاحاً الآن لنظام iOS.",
+          "يمكن للمستخدمين تتبع المحافظ الاستثمارية باستخدام بيانات السوق الفورية.",
+          "يوفر التطبيق رؤى فورية مدعومة بالذكاء الاصطناعي.",
+          "التطبيق متاح للتحميل ابتداءً من اليوم."
         ],
         "en": [
-          "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+          "The new Google Finance app is now available on iOS.",
+          "Users can track portfolios using real-time market data.",
+          "The app provides instant AI-powered insights.",
+          "The app is available for download starting today."
         ]
       },
       "highlights": {
         "ar": [
-          "Try the new Google Finance app on iOS for real-time market data and instant insights."
+          "التطبيق متاح الآن لنظام iOS",
+          "تتبع المحافظ ببيانات فورية",
+          "رؤى فورية مدعومة بالذكاء الاصطناعي"
         ],
         "en": [
-          "Try the new Google Finance app on iOS for real-time market data and instant insights."
+          "Now available on iOS",
+          "Track portfolios with real-time data",
+          "Instant AI insights"
         ]
       }
     },
@@ -403,31 +463,35 @@
       "officialDomain": "blog.google",
       "officialUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي والإبداع",
+        "en": "AI & Creativity"
       },
       "title": {
-        "ar": "What artists taught us about creative tools in 2026",
+        "ar": "ما علّمه لنا الفنانون حول الأدوات الإبداعية في عام 2026",
         "en": "What artists taught us about creative tools in 2026"
       },
       "summary": {
-        "ar": "Scrolling collage of various artistic works",
-        "en": "Scrolling collage of various artistic works"
+        "ar": "تستعرض جوجل نظرة الفنانين وتجاربهم في استخدام الأدوات الإبداعية خلال عام 2026 من خلال مجموعة من الأعمال الفنية المتنوعة.",
+        "en": "Google explores artists' perspectives and experiences using creative tools in 2026 through a scrolling collage of various artistic works."
       },
       "fullText": {
         "ar": [
-          "Scrolling collage of various artistic works"
+          "تُسلط جوجل الضوء على تجارب الفنانين وإسهاماتهم في تطوير وفهم الأدوات الإبداعية خلال عام 2026.",
+          "يتم عرض هذه التجربة من خلال مجموعة مرئية متحركة تضم أعمالاً فنية متنوعة."
         ],
         "en": [
-          "Scrolling collage of various artistic works"
+          "Google highlights the experiences and contributions of artists in shaping and understanding creative tools throughout 2026.",
+          "This insight is presented through a scrolling collage featuring various artistic works."
         ]
       },
       "highlights": {
         "ar": [
-          "What artists taught us about creative tools in 2026"
+          "دروس مستفادة من الفنانين حول الأدوات الإبداعية في عام 2026",
+          "استعراض مجموعة مرئية من الأعمال الفنية المتنوعة"
         ],
         "en": [
-          "What artists taught us about creative tools in 2026"
+          "Lessons learned from artists regarding creative tools in 2026",
+          "Display of a scrolling collage showcasing diverse artistic works"
         ]
       }
     },
@@ -441,31 +505,35 @@
       "officialDomain": "openai.com",
       "officialUrl": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "أخبار الذكاء الاصطناعي",
+        "en": "AI News"
       },
       "title": {
-        "ar": "How Brex is testing Daybreak to speed up security reviews",
+        "ar": "كيف تختبر شركة Brex أداة Daybreak لتسريع مراجعات الأمان",
         "en": "How Brex is testing Daybreak to speed up security reviews"
       },
       "summary": {
-        "ar": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-        "en": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+        "ar": "تختبر شركة Brex نظام Daybreak في مجال أمن التطبيقات، حيث يشارك رئيس الثقة رؤى المهندسين حول تحديد أولويات التنبيهات خلال المراجعات المبكرة.",
+        "en": "Brex is testing Daybreak in application security, with its Head of Trust sharing insights on how engineers learned to prioritize alerts during early reviews."
       },
       "fullText": {
         "ar": [
-          "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+          "تختبر شركة Brex نظام Daybreak في مجال أمن التطبيقات.",
+          "شارك رئيس الثقة في الشركة ما تعلمه المهندسون حول تحديد أولويات التنبيهات أثناء المراجعات المبكرة."
         ],
         "en": [
-          "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+          "Brex is testing Daybreak in application security.",
+          "Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
         ]
       },
       "highlights": {
         "ar": [
-          "How Brex is testing Daybreak to speed up security reviews"
+          "شركة Brex تختبر Daybreak لأمن التطبيقات",
+          "التركيز على تحديد أولويات التنبيهات خلال المراجعات المبكرة"
         ],
         "en": [
-          "How Brex is testing Daybreak to speed up security reviews"
+          "Brex tests Daybreak for application security",
+          "Focus on prioritizing alerts during early reviews"
         ]
       }
     },
@@ -479,31 +547,37 @@
       "officialDomain": "deepmind.google",
       "officialUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "ar": "دفع حدود المحادثات الطبيعية مع Gemini Live 1 و Gemini Live Duplex 1",
         "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
       },
       "summary": {
-        "ar": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+        "ar": "تعلن جوجل عن دفع حدود المحادثات الطبيعية من خلال إطلاق Gemini Live 1 و Gemini Live Duplex 1.",
+        "en": "Google announces pushing the frontier of natural conversations with the introduction of Gemini Live 1 and Gemini Live Duplex 1."
       },
       "fullText": {
         "ar": [
-          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+          "دفع حدود المحادثات الطبيعية مع Gemini Live 1 و Gemini Live Duplex 1.",
+          "تكشف جوجل عن تطورات جديدة في مجال المحادثات الطبيعية عبر تقنيات Gemini Live."
         ],
         "en": [
-          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
+          "Google reveals new developments in natural conversations through Gemini Live technologies."
         ]
       },
       "highlights": {
         "ar": [
-          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+          "إطلاق Gemini Live 1",
+          "إطلاق Gemini Live Duplex 1",
+          "التركيز على المحادثات الطبيعية"
         ],
         "en": [
-          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+          "Introduction of Gemini Live 1",
+          "Introduction of Gemini Live Duplex 1",
+          "Focus on natural conversations"
         ]
       }
     },
@@ -601,31 +675,35 @@
       "officialDomain": "about.fb.com",
       "officialUrl": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Tell Your Story With New Muse Image and Video Features",
+        "ar": "أروِ قصتك مع ميزات الصور والفيديو الجديدة من Muse",
         "en": "Tell Your Story With New Muse Image and Video Features"
       },
       "summary": {
-        "ar": "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2.",
-        "en": "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2."
+        "ar": "أعلنت شركة ميتا عن طرق جديدة للإبداع باستخدام أدوات Muse، المدعومة بنموذجي Muse Video 2 وMuse Image 2.",
+        "en": "Meta is introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2."
       },
       "fullText": {
         "ar": [
-          "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2."
+          "أعلنت شركة ميتا اليوم عن تقديم طرق جديدة للإبداع باستخدام أدوات Muse.",
+          "تعتمد هذه الميزات الجديدة على نموذجي Muse Video 2 وMuse Image 2."
         ],
         "en": [
-          "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2."
+          "Today, Meta is introducing new ways to create with Muse.",
+          "These new features are powered by Muse Video 2 and Muse Image 2."
         ]
       },
       "highlights": {
         "ar": [
-          "Tell Your Story With New Muse Image and Video Features"
+          "إطلاق طرق جديدة للإبداع باستخدام أداة Muse",
+          "الاعتماد على نموذجي Muse Video 2 وMuse Image 2"
         ],
         "en": [
-          "Tell Your Story With New Muse Image and Video Features"
+          "Introduction of new ways to create with Muse",
+          "Powered by Muse Video 2 and Muse Image 2"
         ]
       }
     },
@@ -639,31 +717,35 @@
       "officialDomain": "about.fb.com",
       "officialUrl": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الأمن السيبراني",
+        "en": "Cybersecurity"
       },
       "title": {
-        "ar": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
+        "ar": "ميتا تعطل شبكات الاتصال التابعة لمراكز الاحتيال في ميانمار",
         "en": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers"
       },
       "summary": {
-        "ar": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world.",
+        "ar": "تعاونت شركة ميتا مع كبرى شركات التكنولوجيا والشرطة الملكية التايوانية ومكتب التحقيقات الفيدرالي (FBI) وشركاء آخرين لتعطيل مراكز الاحتيال الإجرامية حول العالم.",
         "en": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world."
       },
       "fullText": {
         "ar": [
-          "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world."
+          "عملت شركة ميتا بالتنسيق مع شركات التكنولوجيا الرائدة والشرطة الملكية التايوانية ومكتب التحقيقات الفيدرالي (FBI) بالإضافة إلى شركاء آخرين.",
+          "هدف هذا التعاون إلى تعطيل مراكز الاحتيال الإجرامية التي تنشط حول العالم."
         ],
         "en": [
-          "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world."
+          "Meta worked in coordination with leading tech companies, the Royal Thai Police, the FBI, and other partners.",
+          "The goal of this collaboration was to disrupt criminal scam centers operating around the world."
         ]
       },
       "highlights": {
         "ar": [
-          "Disrupting the Connectivity Behind Myanmar-Based Scam Centers"
+          "التعاون بين ميتا وشركات التكنولوجيا الكبرى والجهات الأمنية",
+          "استهداف وتعطيل مراكز الاحتيال الإجرامية العالمية"
         ],
         "en": [
-          "Disrupting the Connectivity Behind Myanmar-Based Scam Centers"
+          "Collaboration between Meta, major tech companies, and law enforcement",
+          "Targeting and disrupting global criminal scam centers"
         ]
       }
     },
