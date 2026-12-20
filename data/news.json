@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T17:50:05Z",
+  "last_updated": "2026-12-20T19:52:37Z",
   "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -1989,20 +1989,20 @@
       "officialDomain": "anthropic.com",
       "officialUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "أخبار الذكاء الاصطناعي",
+        "en": "AI News"
       },
       "title": {
-        "ar": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "ar": "بيان مشترك بين أنثروبيك وأوبن إيه آي بشأن التطورات الأخيرة في التشفير",
         "en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
       },
       "summary": {
-        "ar": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "ar": "شركة أنثروبيك هي شركة لأبحاث وسلامة الذكاء الاصطناعي تعمل على بناء أنظمة ذكاء اصطناعي موثوقة وقابلة للتفسير وقابلة للتوجيه.",
         "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
       },
       "fullText": {
         "ar": [
-          "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+          "أنثروبيك هي شركة أبحاث وسلامة تعمل على بناء أنظمة ذكاء اصطناعي موثوقة وقابلة للتفسير وقابلة للتوجيه."
         ],
         "en": [
           "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
@@ -2010,10 +2010,12 @@
       },
       "highlights": {
         "ar": [
-          "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+          "أنثروبيك شركة لأبحاث وسلامة الذكاء الاصطناعي",
+          "التركيز على بناء أنظمة ذكاء اصطناعي موثوقة وقابلة للتفسير وقابلة للتوجيه"
         ],
         "en": [
-          "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+          "Anthropic is an AI safety and research company",
+          "Focus on building reliable, interpretable, and steerable AI systems"
         ]
       }
     },
@@ -2027,31 +2029,37 @@
       "officialDomain": "anthropic.com",
       "officialUrl": "https://www.anthropic.com/news/ipo-close",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Anthropic announces closing of initial public offering",
+        "ar": "أنثروبيك تعلن عن إغلاق طرحها العام الأولي",
         "en": "Anthropic announces closing of initial public offering"
       },
       "summary": {
-        "ar": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
-        "en": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price."
+        "ar": "أعلنت شركة أنثروبيك عن إغلاق طرحها العام الأولي بإجمالي 1,127,000,000 سهم من أسهم العادية من الفئة أ بسعر 83.00 دولاراً للسهم الواحد.",
+        "en": "Anthropic announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of Class A common stock at a public offering price of $83.00 per share."
       },
       "fullText": {
         "ar": [
-          "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price."
+          "أعلنت شركة أنثروبيك عن إغلاق طرحها العام الأولي لأسهم العادية من الفئة أ.",
+          "بلغ إجمالي الأسهم المعروضة 1,127,000,000 سهم بسعر 83.00 دولاراً للسهم الواحد، والذي شمل ممارسة المتعهدّين لخيارهم بالكامل لشراء 147,000,000 سهم إضافي."
         ],
         "en": [
-          "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price."
+          "Anthropic, PBC announced the closing of its initial public offering of Class A common stock.",
+          "The offering included an aggregate of 1,127,000,000 shares at a public offering price of $83.00 per share, including the full exercise by underwriters of their option to purchase an additional 147,000,000 shares."
         ]
       },
       "highlights": {
         "ar": [
-          "Anthropic announces closing of initial public offering"
+          "إغلاق الطرح العام الأولي لشركة أنثروبيك",
+          "إجمالي 1,127,000,000 سهم من الفئة أ بسعر 83.00 دولاراً للسهم",
+          "تضمن الطرح ممارسة المتعهدّين لخيار شراء 147,000,000 سهم إضافي"
         ],
         "en": [
-          "Anthropic announces closing of initial public offering"
+          "Anthropic announces closing of its initial public offering",
+          "1,127,000,000 total Class A shares at $83.00 per share",
+          "Includes underwriters exercising option to purchase 147,000,000 additional shares"
         ]
       }
     },
@@ -2065,31 +2073,35 @@
       "officialDomain": "microsoft.com",
       "officialUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work",
+        "ar": "Copilot في مؤتمر Microsoft Ignite: توسيع آفاق القدرات المدعومة بالذكاء الاصطناعي المخصص للعمل",
         "en": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work"
       },
       "summary": {
-        "ar": "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code.",
-        "en": "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code."
+        "ar": "أعلنت مايكروسوفت في مؤتمر Microsoft Ignite 2026 عن تجارب وقدرات جديدة لـ Copilot، تشمل Home وAutopilot وWorkspaces وCode.",
+        "en": "Microsoft announced new Copilot experiences and capabilities at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code."
       },
       "fullText": {
         "ar": [
-          "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code."
+          "استعرضت مايكروسوفت في مؤتمر Microsoft Ignite 2026 تجارب وقدرات جديدة كلياً لـ Microsoft Copilot المصممة للعمل.",
+          "تتضمن الإعلانات الجديدة ميزات رئيسية مثل Home وAutopilot وWorkspaces وCode."
         ],
         "en": [
-          "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code."
+          "Microsoft explored new Microsoft Copilot experiences and capabilities built for work, announced at Microsoft Ignite 2026.",
+          "The new offerings include Home, Autopilot, Workspaces, and Code."
         ]
       },
       "highlights": {
         "ar": [
-          "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work"
+          "الإعلان عن تجارب وقدرات جديدة لـ Microsoft Copilot في مؤتمر Ignite 2026",
+          "تقديم ميزات جديدة تشمل Home وAutopilot وWorkspaces وCode"
         ],
         "en": [
-          "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work"
+          "Announced new Microsoft Copilot experiences and capabilities at Microsoft Ignite 2026",
+          "Introduced new features including Home, Autopilot, Workspaces, and Code"
         ]
       }
     },
@@ -2103,31 +2115,35 @@
       "officialDomain": "microsoft.com",
       "officialUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "What AI at work really costs",
+        "ar": "ما هي التكلفة الحقيقية للذكاء الاصطناعي في العمل؟",
         "en": "What AI at work really costs"
       },
       "summary": {
-        "ar": "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work.",
-        "en": "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work."
+        "ar": "بحث جديد تقارن فيه مايكروسوفت التكلفة الإجمالية لخيارات الذكاء الاصطناعي المؤسسية الرائدة، وتستكشف العوامل التي تحدد تكلفة مهام الذكاء الاصطناعي اليومية والمتقدمة.",
+        "en": "New research from Microsoft compares the total cost of leading enterprise AI options and explores the factors shaping the cost of everyday and advanced AI work."
       },
       "fullText": {
         "ar": [
-          "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work."
+          "تتناول الأبحاث الجديدة التكلفة الإجمالية لخيارات الذكاء الاصطناعي المؤسسية الرائدة.",
+          "يستكشف التقرير العوامل التي يمكن أن تشكل تكلفة العمل اليومي والمتقدم بالذكاء الاصطناعي."
         ],
         "en": [
-          "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work."
+          "New research compares the total cost of leading enterprise AI options.",
+          "The content explores the factors that can shape the cost of everyday and advanced AI work."
         ]
       },
       "highlights": {
         "ar": [
-          "What AI at work really costs"
+          "مقارنة التكلفة الإجمالية لخيارات الذكاء الاصطناعي المؤسسية",
+          "استكشاف العوامل المؤثرة على تكاليف العمل اليومي والمتقدم بالذكاء الاصطناعي"
         ],
         "en": [
-          "What AI at work really costs"
+          "Comparing the total cost of leading enterprise AI options",
+          "Exploring factors shaping everyday and advanced AI work costs"
         ]
       }
     },
@@ -2141,31 +2157,37 @@
       "officialDomain": "api-docs.deepseek.com",
       "officialUrl": "https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Releasing the full suite of application APIs",
-        "en": "Releasing the full suite of application APIs"
+        "ar": "DeepSeek تطلق مجموعة واجهات برمجة التطبيقات الكاملة",
+        "en": "DeepSeek Releasing the Full Suite of Application APIs"
       },
       "summary": {
-        "ar": "In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know. Today we open these capabilities to developers: enable the corresponding parameters in the existing APIs to get conversation features such as web search, file input and URL reading, with the tool calls and context assembly handled by the service.",
-        "en": "In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know. Today we open these capabilities to developers: enable the corresponding parameters in the existing APIs to get conversation features such as web search, file input and URL reading, with the tool calls and context assembly handled by the service."
+        "ar": "أعلنت شركة DeepSeek عن إتاحة ميزات تطبيقها المتقدمة مثل البحث عبر الويب، وإدخال الملفات، وقراءة عناوين URL للمطورين من خلال واجهات برمجة التطبيقات الخاصة بها.",
+        "en": "DeepSeek has announced the release of its advanced application features, such as web search, file input, and URL reading, to developers through its APIs."
       },
       "fullText": {
         "ar": [
-          "In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know. Today we open these capabilities to developers: enable the corresponding parameters in the existing APIs to get conversation features such as web search, file input and URL reading, with the tool calls and context assembly handled by the service."
+          "في تطبيق DeepSeek (بما في ذلك إصدار الويب)، تتكامل ميزات البحث عبر الويب، وإدخال الملفات، وقراءة عناوين URL، والتفاعل الصوتي، والسلامة مع استدلال النموذج لتوفير تجربة المحادثة.",
+          "اليوم، أتاحت الشركة هذه القدرات للمطورين من خلال تفعيل المعلمات المقابلة في واجهات برمجة التطبيقات الحالية للحصول على ميزات المحادثة مع إدارة استدعاء الأدوات وتجميع السياق بواسطة الخدمة."
         ],
         "en": [
-          "In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know. Today we open these capabilities to developers: enable the corresponding parameters in the existing APIs to get conversation features such as web search, file input and URL reading, with the tool calls and context assembly handled by the service."
+          "In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction, and safety work together with model inference to form the conversation experience.",
+          "Today, the company opened these capabilities to developers by enabling the corresponding parameters in existing APIs to get conversation features with tool calls and context assembly handled by the service."
         ]
       },
       "highlights": {
         "ar": [
-          "Releasing the full suite of application APIs"
+          "إطلاق مجموعة واجهات برمجة التطبيقات الكاملة للمطورين.",
+          "دعم ميزات البحث عبر الويب، وإدخال الملفات، وقراءة عناوين URL في واجهات برمجة التطبيقات.",
+          "إدارة استدعاء الأدوات وتجميع السياق تلقائياً بواسطة الخدمة."
         ],
         "en": [
-          "Releasing the full suite of application APIs"
+          "Releasing the full suite of application APIs to developers.",
+          "Supporting web search, file input, and URL reading features in the APIs.",
+          "Tool calls and context assembly are handled automatically by the service."
         ]
       }
     },
@@ -2179,31 +2201,35 @@
       "officialDomain": "microsoft.com",
       "officialUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Bringing Claude models in Microsoft Copilot into the EU Data Boundary",
+        "ar": "جلب نماذج Claude إلى حد بيانات الاتحاد الأوروبي في Microsoft Copilot",
         "en": "Bringing Claude models in Microsoft Copilot into the EU Data Boundary"
       },
       "summary": {
-        "ar": "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot.",
-        "en": "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot."
+        "ar": "تعلن مايكروسوفت عن توفير خيارات نماذج أكبر وحماية متسقة من خلال جلب نماذج Claude إلى حد بيانات الاتحاد الأوروبي في Microsoft Copilot.",
+        "en": "Microsoft announces greater model choice and consistent protection by bringing Claude models into the EU Data Boundary in Microsoft Copilot."
       },
       "fullText": {
         "ar": [
-          "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot."
+          "تأتي نماذج Claude إلى حد بيانات الاتحاد الأوروبي في Microsoft Copilot.",
+          "يوفر هذا التحديث خيارات نماذج أكبر مع حماية متسقة للمستخدمين."
         ],
         "en": [
-          "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot."
+          "Claude models are coming to the EU Data Boundary in Microsoft Copilot.",
+          "This update provides greater model choice along with consistent protection for users."
         ]
       },
       "highlights": {
         "ar": [
-          "Bringing Claude models in Microsoft Copilot into the EU Data Boundary"
+          "إدراج نماذج Claude في Microsoft Copilot",
+          "الالتزام بحد بيانات الاتحاد الأوروبي للحماية المتسقة"
         ],
         "en": [
-          "Bringing Claude models in Microsoft Copilot into the EU Data Boundary"
+          "Integration of Claude models into Microsoft Copilot",
+          "Adherence to the EU Data Boundary for consistent protection"
         ]
       }
     },
@@ -2217,31 +2243,35 @@
       "officialDomain": "huggingface.co",
       "officialUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "ar": "التعرف الآلي على الكلام باللغة العربية مع نموذج NVIDIA Nemotron 3.5 Transcribe: لماذا لغة التوجيه مهمة",
         "en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
       },
       "summary": {
-        "ar": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+        "ar": "مناقشة أداء نموذج NVIDIA Nemotron 3.5 Transcribe في التعرف الآلي على الكلام باللغة العربية وأهمية اختيار لغة التوجيه.",
+        "en": "Discussion on the performance of the NVIDIA Nemotron 3.5 Transcribe model for Arabic automatic speech recognition and the importance of prompt language."
       },
       "fullText": {
         "ar": [
-          "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+          "يتناول هذا الإعلان استخدام نموذج NVIDIA Nemotron 3.5 Transcribe للتعرف الآلي على الكلام باللغة العربية.",
+          "يسلط الضوء على تأثير واهمية اختيار لغة التوجيه (Prompt Language) على دقة وأداء عملية النسخ."
         ],
         "en": [
-          "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+          "This announcement discusses the use of the NVIDIA Nemotron 3.5 Transcribe model for Arabic automatic speech recognition.",
+          "It highlights the impact and importance of prompt language choice on transcription accuracy and performance."
         ]
       },
       "highlights": {
         "ar": [
-          "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+          "استخدام نموذج NVIDIA Nemotron 3.5 Transcribe للغة العربية",
+          "أهمية وتأثير اختيار لغة التوجيه على النتائج"
         ],
         "en": [
-          "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+          "Usage of NVIDIA Nemotron 3.5 Transcribe for Arabic",
+          "Importance and impact of prompt language selection on results"
         ]
       }
     },
@@ -2255,31 +2285,37 @@
       "officialDomain": "huggingface.co",
       "officialUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "ar": "أفضل محولات Qwen4: محول LoRA واحد للبرمجة الوكيلية الفعالة في كل مستوى استدلال",
         "en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
       },
       "summary": {
-        "ar": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-        "en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+        "ar": "أعلنت Hugging Face عن إطلاق محولات Qwen4 التي تستخدم محول LoRA واحداً لتحقيق برمجة وكيلية فعالة عبر مستويات الاستدلال المختلفة.",
+        "en": "Hugging Face announced the release of Qwen4 harness adapters featuring a single LoRA adapter for efficient agentic coding across every reasoning level."
       },
       "fullText": {
         "ar": [
-          "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+          "أعلنت Hugging Face عن أفضل محولات Qwen4.",
+          "تتضمن هذه المحولات محول LoRA واحداً للبرمجة الوكيلية الفعالة في كل مستوى استدلال."
         ],
         "en": [
-          "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+          "Hugging Face announced the finest Qwen4 harness adapters.",
+          "They feature a single LoRA adapter for efficient agentic coding at every reasoning level."
         ]
       },
       "highlights": {
         "ar": [
-          "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+          "إطلاق محولات Qwen4 الجديدة",
+          "استخدام محول LoRA واحد للبرمجة الوكيلية الفعالة",
+          "دعم جميع مستويات الاستدلال"
         ],
         "en": [
-          "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+          "Launch of the new Qwen4 harness adapters",
+          "Use of a single LoRA adapter for efficient agentic coding",
+          "Support for every reasoning level"
         ]
       }
     },
@@ -2293,31 +2329,37 @@
       "officialDomain": "blog.cloudflare.com",
       "officialUrl": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "أمن الشبكات والأمن السيبراني",
+        "en": "Network Security and Cybersecurity"
       },
       "title": {
-        "ar": "Observing BGP during an RPKI outage",
+        "ar": "مراقبة نظام توجيه الحدود (BGP) أثناء انقطاع بنية مفتاح المصادقة لتوجيه الإنترنت (RPKI)",
         "en": "Observing BGP during an RPKI outage"
       },
       "summary": {
-        "ar": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
-        "en": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future."
+        "ar": "في 18 نوفمبر 2026، أصدرت منظمة RIPE NCC شهادة جذر جديدة لبنية مفتاح المصادقة لتوجيه الإنترنت (RPKI) مما أدى إلى حدوث انقطاع لبعض الشبكات، ويستعرض هذا التقرير تأثير ذلك الانقطاع على نظام توجيه الحدود (BGP) ويقترح حلولاً تخفيفية للمستقبل.",
+        "en": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks, and this report examines how it impacted BGP and suggests future mitigations."
       },
       "fullText": {
         "ar": [
-          "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future."
+          "في 18 نوفمبر 2026، نشرت منظمة RIPE NCC شهادة جذر جديدة لبنية مفتاح المصادقة لتوجيه الإنترنت (RPKI) تسببت في حدوث انقطاع لبعض الشبكات.",
+          "تتناول هذه المراجعة تأثير هذا الانقطاع على نظام توجيه الحدود (BGP) وتقدم مقترحات لتخفيف هذه المشكلات في المستقبل."
         ],
         "en": [
-          "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future."
+          "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks.",
+          "Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future."
         ]
       },
       "highlights": {
         "ar": [
-          "Observing BGP during an RPKI outage"
+          "تاريخ الحدث: 18 نوفمبر 2026.",
+          "السبب: نشر شهادة جذر جديدة لبنية مفتاح المصادقة (RPKI) بواسطة RIPE NCC.",
+          "الأثر: حدوث انقطاع في بعض الشبكات وتأثر نظام توجيه الحدود (BGP)."
         ],
         "en": [
-          "Observing BGP during an RPKI outage"
+          "Event Date: November 18, 2026.",
+          "Cause: RIPE NCC published a renewed RPKI Trust Anchor certificate.",
+          "Impact: Caused an RPKI outage for some networks and affected BGP."
         ]
       }
     },
@@ -2331,31 +2373,35 @@
       "officialDomain": "mistral.ai",
       "officialUrl": "https://mistral.ai/news/mistral-5/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "إصدارات النماذج",
+        "en": "Model Releases"
       },
       "title": {
-        "ar": "Mistral 5. Nano and Flash",
-        "en": "Mistral 5. Nano and Flash"
+        "ar": "ميسترال 5: نانو وفلاش",
+        "en": "Mistral 5: Nano and Flash"
       },
       "summary": {
-        "ar": "Mistral 5. Nano and Flash",
-        "en": "Mistral 5. Nano and Flash"
+        "ar": "أعلنت شركة ميسترال إيه آي عن إطلاق نموذجي 'ميسترال 5: نانو وفلاش'.",
+        "en": "Mistral AI has announced the release of the 'Mistral 5: Nano and Flash' models."
       },
       "fullText": {
         "ar": [
-          "Mistral 5. Nano and Flash"
+          "أعلنت شركة ميسترال إيه آي عن إطلاق نموذجي 'ميسترال 5: نانو وفلاش'.",
+          "يمثل هذا الإعلان الكشف عن نسختين جديدتين ضمن عائلة نماذج ميسترال 5."
         ],
         "en": [
-          "Mistral 5. Nano and Flash"
+          "Mistral AI has announced the release of the 'Mistral 5: Nano and Flash' models.",
+          "This announcement represents the unveiling of two new versions within the Mistral 5 model family."
         ]
       },
       "highlights": {
         "ar": [
-          "Mistral 5. Nano and Flash"
+          "إطلاق نموذج ميسترال 5 نانو",
+          "إطلاق نموذج ميسترال 5 فلاش"
         ],
         "en": [
-          "Mistral 5. Nano and Flash"
+          "Launch of the Mistral 5 Nano model",
+          "Launch of the Mistral 5 Flash model"
         ]
       }
     },
@@ -2369,31 +2415,35 @@
       "officialDomain": "huggingface.co",
       "officialUrl": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "ar": "ضبط نموذج NVIDIA Nemotron 3.5 لقرار تسليم النماذج في الوكلاء",
         "en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
       },
       "summary": {
-        "ar": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+        "ar": "إعلان رسمي من Hugging Face يتعلق بضبط نموذج NVIDIA Nemotron 3.5 لاتخاذ قرارات تسليم النماذج في أنظمة الوكلاء الذكية.",
+        "en": "An official announcement from Hugging Face regarding the fine-tuning of NVIDIA Nemotron 3.5 for model handoff decisions in agent systems."
       },
       "fullText": {
         "ar": [
-          "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+          "تتناول هذه الإحاطة عملية ضبط نموذج NVIDIA Nemotron 3.5.",
+          "يركز الضبط على تحسين اتخاذ القرارات الخاصة بتسليم النماذج (Model Handoff) داخل أنظمة الوكلاء (Agents)."
         ],
         "en": [
-          "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+          "This brief covers the fine-tuning process of the NVIDIA Nemotron 3.5 model.",
+          "The fine-tuning focuses on improving model handoff decision-making within agent systems."
         ]
       },
       "highlights": {
         "ar": [
-          "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+          "ضبط نموذج NVIDIA Nemotron 3.5",
+          "التركيز على قرار تسليم النماذج في الوكلاء الذكية"
         ],
         "en": [
-          "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+          "Fine-tuning NVIDIA Nemotron 3.5",
+          "Focusing on model handoff for intelligent agents"
         ]
       }
     },
@@ -2407,31 +2457,35 @@
       "officialDomain": "huggingface.co",
       "officialUrl": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "ar": "إضافة التجزئة والتوجيه بدون نص إلى vLLM لنموذج Molmo 3",
         "en": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
       },
       "summary": {
-        "ar": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "en": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+        "ar": "أعلنت شركة Hugging Face عن دمج ميزات التجزئة (segmentation) والتوجيه بدون نص (text-free pointing) لنموذج Molmo 3 داخل إطار العمل vLLM.",
+        "en": "Hugging Face announced the integration of segmentation and text-free pointing features for Molmo 3 into the vLLM framework."
       },
       "fullText": {
         "ar": [
-          "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+          "قامت شركة Hugging Face بإضافة ميزات جديدة تشمل التجزئة والتوجيه بدون نص لنموذج Molmo 3.",
+          "تم دمج هذه الميزات خصيصاً داخل إطار العمل vLLM لتحسين أداء النموذج."
         ],
         "en": [
-          "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+          "Hugging Face has added new features including segmentation and text-free pointing for the Molmo 3 model.",
+          "These features have been integrated directly into the vLLM framework to enhance model performance."
         ]
       },
       "highlights": {
         "ar": [
-          "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+          "إضافة التجزئة لنموذج Molmo 3",
+          "دعم التوجيه بدون نص في إطار vLLM"
         ],
         "en": [
-          "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+          "Added segmentation for Molmo 3",
+          "Supported text-free pointing within vLLM"
         ]
       }
     },
@@ -2445,31 +2499,35 @@
       "officialDomain": "huggingface.co",
       "officialUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "ذكاء اصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "ar": "إصدار Granite Switch 4.1.2: تعزيز النماذج الرائدة باستخدام Granite Switch",
         "en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
       },
       "summary": {
-        "ar": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-        "en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+        "ar": "أعلنت هักينغ فايس (Hugging Face) عن إطلاق تحديث Granite Switch 4.1.2 الذي يهدف إلى تعزيز النماذج الرائدة.",
+        "en": "Hugging Face announced the release of Granite Switch 4.1.2, aimed at augmenting frontier models using Granite Switch."
       },
       "fullText": {
         "ar": [
-          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+          "أعلنت هักينغ فايس عن إصدار Granite Switch 4.1.2.",
+          "يركز هذا الإصدار على تعزيز النماذج الرائدة باستخدام تقنية Granite Switch."
         ],
         "en": [
-          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+          "Hugging Face announced the release of Granite Switch 4.1.2.",
+          "This release focuses on augmenting frontier models with Granite Switch."
         ]
       },
       "highlights": {
         "ar": [
-          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+          "إطلاق الإصدار Granite Switch 4.1.2",
+          "تعزيز النماذج الرائدة باستخدام تقنية Granite Switch"
         ],
         "en": [
-          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+          "Release of Granite Switch 4.1.2",
+          "Augmenting frontier models with Granite Switch"
         ]
       }
     },
@@ -2483,31 +2541,35 @@
       "officialDomain": "huggingface.co",
       "officialUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "ar": "رسم خريطة بيئة تقييم الذكاء الاصطناعي: الخبرة والوصول والانفتاح",
         "en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
       },
       "summary": {
-        "ar": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-        "en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+        "ar": "أعلنت شركة هاغينغ فيس عن رسم خريطة لبيئة تقييم الذكاء الاصطناعي مع التركيز على الخبرة والوصول والانفتاح.",
+        "en": "Hugging Face announced the mapping of the AI evaluation ecosystem, focusing on expertise, access, and openness."
       },
       "fullText": {
         "ar": [
-          "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+          "رسم خريطة بيئة تقييم الذكاء الاصطناعي: الخبرة والوصول والانفتاح.",
+          "تسلط هذه المبادرة الضوء على جوانب الخبرة والوصول والانفتاح في مجال تقييم أنظمة الذكاء الاصطناعي."
         ],
         "en": [
-          "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+          "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness.",
+          "This initiative highlights the aspects of expertise, access, and openness within the field of AI systems evaluation."
         ]
       },
       "highlights": {
         "ar": [
-          "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+          "رسم خريطة بيئة تقييم الذكاء الاصطناعي",
+          "التركيز على الخبرة والوصول والانفتاح"
         ],
         "en": [
-          "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+          "Mapping the AI evaluation ecosystem",
+          "Focusing on expertise, access, and openness"
         ]
       }
     },
@@ -2563,31 +2625,31 @@
       "officialDomain": "huggingface.co",
       "officialUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Hugging Face Memo Series",
+        "ar": "سلسلة مذكرات هوغين فيس",
         "en": "Hugging Face Memo Series"
       },
       "summary": {
-        "ar": "Hugging Face Memo Series",
-        "en": "Hugging Face Memo Series"
+        "ar": "أعلنت شركة هوغين فيس عن إطلاق سلسلة مذكرات هوغين فيس.",
+        "en": "Hugging Face has announced the launch of the Hugging Face Memo Series."
       },
       "fullText": {
         "ar": [
-          "Hugging Face Memo Series"
+          "أعلنت شركة هوغين فيس عن إطلاق سلسلة مذكرات هوغين فيس."
         ],
         "en": [
-          "Hugging Face Memo Series"
+          "Hugging Face announced the release of the Hugging Face Memo Series."
         ]
       },
       "highlights": {
         "ar": [
-          "Hugging Face Memo Series"
+          "إطلاق سلسلة مذكرات هوغين فيس"
         ],
         "en": [
-          "Hugging Face Memo Series"
+          "Launch of the Hugging Face Memo Series"
         ]
       }
     },
