@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T16:53:42Z",
+  "last_updated": "2026-12-20T17:50:05Z",
   "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -759,31 +759,39 @@
       "officialDomain": "about.fb.com",
       "officialUrl": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي والتكنولوجيا",
+        "en": "AI & Technology"
       },
       "title": {
-        "ar": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+        "ar": "ميوز تتوفر الآن في الهند لربط الأضحاد بالعلامات التجارية التي يحبونها ويستخدمونها يومياً",
         "en": "Muse is Now in India and Connects People with the Brands they Love and Use Daily"
       },
       "summary": {
-        "ar": "Connectors and Website Experiences Available At Launch.",
-        "en": "Connectors and Website Experiences Available At Launch."
+        "ar": "أعلنت ميتا عن إطلاق منصة \"ميوز\" في الهند، والتي تهدف إلى ربط الأفراد بالعلامات التجارية التي يفضلونها ويستخدمونها في حياتهم اليومية، مع توفر ميزات الموصلات وتجارب مواقع الويب عند الإطلاق.",
+        "en": "Meta announced the launch of Muse in India, aiming to connect people with the brands they love and use daily, with connectors and website experiences available at launch."
       },
       "fullText": {
         "ar": [
-          "Connectors and Website Experiences Available At Launch."
+          "أعلنت شركة ميتا عن إطلاق منصة \"ميوز\" (Muse) في الهند.",
+          "تهدف المنصة إلى ربط الأفراد بالعلامات التجارية التي يحبونها ويستخدمونها يومياً.",
+          "تتضمن الإطلاق توفر ميزات الموصلات (Connectors) وتجارب مواقع الويب (Website Experiences)."
         ],
         "en": [
-          "Connectors and Website Experiences Available At Launch."
+          "Meta has announced the launch of Muse in India.",
+          "The platform aims to connect people with the brands they love and use daily.",
+          "Connectors and website experiences are available at launch."
         ]
       },
       "highlights": {
         "ar": [
-          "Muse is Now in India and Connects People with the Brands they Love and Use Daily"
+          "إطلاق منصة \"ميوز\" في الهند",
+          "ربط المستهلكين بالعلامات التجارية اليومية",
+          "توفر ميزات الموصلات وتجارب مواقع الويب عند الإطلاق"
         ],
         "en": [
-          "Muse is Now in India and Connects People with the Brands they Love and Use Daily"
+          "Launch of Muse in India",
+          "Connecting consumers with daily brands",
+          "Connectors and website experiences available at launch"
         ]
       }
     },
@@ -925,31 +933,35 @@
       "officialDomain": "openai.com",
       "officialUrl": "https://openai.com/index/dynamic-weird-machine-programming",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي والأمن السيبراني",
+        "en": "AI and Cybersecurity"
       },
       "title": {
-        "ar": "Dynamic Weird Machine Programming",
-        "en": "Dynamic Weird Machine Programming"
+        "ar": "برمجة الآلة الغريبة الديناميكية من OpenAI",
+        "en": "OpenAI Dynamic Weird Machine Programming"
       },
       "summary": {
-        "ar": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-        "en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+        "ar": "استخدمت OpenAI نموذج GPT-6 Cyber وبرمجة الآلة الغريبة الديناميكية لتقييم ثغرة في بروتوكول NGINX HTTP/2، مما أظهر أن بعض العيوب قد تكون قابلة للاستغلال بشكل أكثر موثوقية مما كان يُعتقد سابقاً.",
+        "en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, indicating that some flaws may be more reliably exploitable than previously thought."
       },
       "fullText": {
         "ar": [
-          "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+          "استخدمت شركة OpenAI نظام GPT-6 Cyber وتقنية برمجة الآلة الغريبة الديناميكية لتقييم ثغرة أمنية في خادم NGINX HTTP/2.",
+          "أظهر التقييم أن بعض العيوب البرمجية قد تكون قابلة للاستغلال بطريقة أكثر موثوقية مقارنة بما كان متوقعاً في السابق."
         ],
         "en": [
-          "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+          "OpenAI utilized GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+          "The assessment revealed that certain flaws may be more reliably exploitable than previously believed."
         ]
       },
       "highlights": {
         "ar": [
-          "Dynamic Weird Machine Programming"
+          "استخدام GPT-6 Cyber وبرمجة الآلة الغريبة الديناميكية.",
+          "تقييم ثغرة NGINX HTTP/2 واكتشاف احتمالية استغلال بعض العيوب بشكل أكبر."
         ],
         "en": [
-          "Dynamic Weird Machine Programming"
+          "Utilization of GPT-6 Cyber and dynamic weird machine programming.",
+          "Assessment of an NGINX HTTP/2 vulnerability revealing reliable exploitability of certain flaws."
         ]
       }
     },
@@ -1009,31 +1021,35 @@
       "officialDomain": "blog.google",
       "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "A more helpful creative agent in Google Flow",
+        "ar": "وكيل إبداعي أكثر فائدة في Google Flow",
         "en": "A more helpful creative agent in Google Flow"
       },
       "summary": {
-        "ar": "a video showing the flow launch film",
-        "en": "a video showing the flow launch film"
+        "ar": "أعلنت جوجل عن إطلاق فيديو فيلم إطلاق Google Flow، والذي يسلط الضوء على وكيل إبداعي أكثر فائدة.",
+        "en": "Google announced the launch film video for Google Flow, highlighting a more helpful creative agent."
       },
       "fullText": {
         "ar": [
-          "a video showing the flow launch film"
+          "نشرت جوجل مقطع فيديو يعرض فيلم إطلاق منصة Google Flow.",
+          "يستعرض الإعلان الوكيل الإبداعي الجديد والمفيد داخل المنصة."
         ],
         "en": [
-          "a video showing the flow launch film"
+          "Google released a video showcasing the Google Flow launch film.",
+          "The announcement highlights the new and helpful creative agent within the platform."
         ]
       },
       "highlights": {
         "ar": [
-          "A more helpful creative agent in Google Flow"
+          "إطلاق فيديو فيلم Google Flow",
+          "التركيز على وكيل إبداعي أكثر فائدة"
         ],
         "en": [
-          "A more helpful creative agent in Google Flow"
+          "Launch of the Google Flow film video",
+          "Focus on a more helpful creative agent"
         ]
       }
     },
@@ -1047,31 +1063,35 @@
       "officialDomain": "blog.google",
       "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "How Gemini 4 is helping scientists accelerate their research",
+        "ar": "كيف يساعد جيميناي 4 العلماء على تسريع أبحاثهم",
         "en": "How Gemini 4 is helping scientists accelerate their research"
       },
       "summary": {
-        "ar": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-        "en": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+        "ar": "إعلان رسمي من جوجل حول دور نموذج جيميناي 4 في مساعدة العلماء على تسريع وتيرة أبحاثهم العلمية.",
+        "en": "An official announcement from Google regarding the role of Gemini 4 in helping scientists accelerate their scientific research."
       },
       "fullText": {
         "ar": [
-          "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+          "نشرت جوجل إعلاناً رسمياً بعنوان: كيف يساعد جيميناي 4 العلماء على تسريع أبحاثهم.",
+          "تضمن المحتوى وصفاً لفن رقمي ثلاثي الأبعاد يصور شبكات جزيئية وعناصر هندسية."
         ],
         "en": [
-          "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+          "Google published an official announcement titled: How Gemini 4 is helping scientists accelerate their research.",
+          "The content featured a description of 3D digital art depicting molecular lattices and geometric elements."
         ]
       },
       "highlights": {
         "ar": [
-          "How Gemini 4 is helping scientists accelerate their research"
+          "تركيز جوجل على مساعدة العلماء في الأبحاث",
+          "استخدام نموذج جيميناي 4 لتسريع الاكتشافات"
         ],
         "en": [
-          "How Gemini 4 is helping scientists accelerate their research"
+          "Google's focus on assisting scientists with research",
+          "Using Gemini 4 to accelerate discoveries"
         ]
       }
     },
@@ -1085,31 +1105,35 @@
       "officialDomain": "deepmind.google",
       "officialUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Lyria 4: Evolving music generation into co-production",
+        "ar": "ليريا 4: تطور توليد الموسيقى إلى الإنتاج المشترك",
         "en": "Lyria 4: Evolving music generation into co-production"
       },
       "summary": {
-        "ar": "Lyria 4: Evolving music generation into co-production",
-        "en": "Lyria 4: Evolving music generation into co-production"
+        "ar": "أعلنت جوجل عن إصدار \"ليريا 4\" (Lyria 4)، والذي يمثل تطوراً في توليد الموسيقى لينتقل نحو مفهوم الإنتاج المشترك.",
+        "en": "Google announced \"Lyria 4\", representing an evolution in music generation moving towards the concept of co-production."
       },
       "fullText": {
         "ar": [
-          "Lyria 4: Evolving music generation into co-production"
+          "أعلنت جوجل عن \"ليريا 4\" (Lyria 4).",
+          "يهدف هذا الإصدار إلى تطور توليد الموسيقى ليصبح بمثابة عملية إنتاج مشترك."
         ],
         "en": [
-          "Lyria 4: Evolving music generation into co-production"
+          "Google announced \"Lyria 4\".",
+          "This release aims to evolve music generation into a co-production process."
         ]
       },
       "highlights": {
         "ar": [
-          "Lyria 4: Evolving music generation into co-production"
+          "الإعلان عن ليريا 4 من قبل جوجل",
+          "تطور توليد الموسيقى إلى الإنتاج المشترك"
         ],
         "en": [
-          "Lyria 4: Evolving music generation into co-production"
+          "Announcement of Lyria 4 by Google",
+          "Evolution of music generation into co-production"
         ]
       }
     },
@@ -1169,31 +1193,39 @@
       "officialDomain": "anthropic.com",
       "officialUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Policy principles for embedding independent evaluators in frontier AI companies",
+        "ar": "مبادئ سياسية لإدراج مقيمين مستقلين في شركات الذكاء الاصطناعي الرائدة",
         "en": "Policy principles for embedding independent evaluators in frontier AI companies"
       },
       "summary": {
-        "ar": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
-        "en": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
+        "ar": "أعلنت شركة أنثروبيك عن سبعة مبادئ للقوانين التي قد تدمج مقيمين مستقلين داخل شركات الذكاء الاصطناعي الرائدة، وتشمل الوصول والاستقلال والتقارير العامة والإجراءات الحكومية.",
+        "en": "Anthropic announced seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
       },
       "fullText": {
         "ar": [
-          "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
+          "أصدرت شركة أنثروبيك سبعة مبادئ لتوجيه القوانين المستقبلية.",
+          "تهدف هذه المبادئ إلى دمج مقيمين مستقلين داخل شركات الذكاء الاصطناعي الرائدة.",
+          "تغطي المبادئ جوانب رئيسية تشمل الوصول، والاستقلال، وإعداد التقارير العامة، والإجراءات الحكومية."
         ],
         "en": [
-          "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
+          "Anthropic has issued seven principles to guide future legislation.",
+          "These principles aim to embed independent evaluators inside frontier AI companies.",
+          "The principles cover key aspects including access, independence, public reporting, and government action."
         ]
       },
       "highlights": {
         "ar": [
-          "Policy principles for embedding independent evaluators in frontier AI companies"
+          "سبعة مبادئ لتنظيم عمل المقيمين المستقلين",
+          "التركيز على الوصول والاستقلال والتقارير العامة",
+          "توجيه القوانين المتعلقة بشركات الذكاء الاصطناعي الرائدة"
         ],
         "en": [
-          "Policy principles for embedding independent evaluators in frontier AI companies"
+          "Seven principles for governing independent evaluators",
+          "Focus on access, independence, and public reporting",
+          "Guiding legislation for frontier AI companies"
         ]
       }
     },
@@ -1207,31 +1239,35 @@
       "officialDomain": "techcommunity.microsoft.com",
       "officialUrl": "https://techcommunity.microsoft.com/blog/skills-hub-blog/this-is-hrs-moment-why-chief-people-officers-need-to-lead/4576050",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي والموارد البشرية",
+        "en": "AI & HR"
       },
       "title": {
-        "ar": "This is HR’s moment: Why Chief People Officers need to lead",
+        "ar": "هذه هي اللحظة المناسبة للموارد البشرية: لماذا يحتاج مسؤولو الموارد البشرية إلى القيادة",
         "en": "This is HR’s moment: Why Chief People Officers need to lead"
       },
       "summary": {
-        "ar": "AI is changing how people and organizations work, creating opportunities for HR leadership. Explore Microsoft's new guide to frontier transformation for Chief People Officers.",
-        "en": "AI is changing how people and organizations work, creating opportunities for HR leadership. Explore Microsoft's new guide to frontier transformation for Chief People Officers."
+        "ar": "تغير تكنولوجيا الذكاء الاصطناعي أسلوب عمل الأفراد والمؤسسات، مما يخلق فرصاً جديدة لقيادة الموارد البشرية. أطلقت مايكروسوفت دليلاً جديداً لتحول الحدود مخصصاً لمسؤولي الموارد البشرية الرئيسيين.",
+        "en": "AI is changing how people and organizations work, creating opportunities for HR leadership. Microsoft has introduced a new frontier transformation guide for Chief People Officers."
       },
       "fullText": {
         "ar": [
-          "AI is changing how people and organizations work, creating opportunities for HR leadership. Explore Microsoft's new guide to frontier transformation for Chief People Officers."
+          "يُغير الذكاء الاصطناعي كيفية عمل الأفراد والمؤسسات، مما يخلق فرصاً جديدة لقيادة الموارد البشرية.",
+          "تستكشف مايكروسوفت من خلال دليلها الجديد التحول الجذري المخصص لمسؤولي الموارد البشرية الرئيسيين."
         ],
         "en": [
-          "AI is changing how people and organizations work, creating opportunities for HR leadership. Explore Microsoft's new guide to frontier transformation for Chief People Officers."
+          "AI is changing how people and organizations work, creating opportunities for HR leadership.",
+          "Explore Microsoft's new guide to frontier transformation designed for Chief People Officers."
         ]
       },
       "highlights": {
         "ar": [
-          "This is HR’s moment: Why Chief People Officers need to lead"
+          "الذكاء الاصطناعي يغير أسلوب العمل والأفراد والمؤسسات",
+          "إصدار دليل جديد من مايكروسوفت لمسؤولي الموارد البشرية"
         ],
         "en": [
-          "This is HR’s moment: Why Chief People Officers need to lead"
+          "AI transforms work methods for people and organizations",
+          "Microsoft releases a new guide for Chief People Officers"
         ]
       }
     },
@@ -1467,31 +1503,39 @@
       "officialDomain": "api-docs.deepseek.com",
       "officialUrl": "https://api-docs.deepseek.com/updates#deepseek-v4-1-flash-1214-update",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "تحديثات الذكاء الاصطناعي",
+        "en": "AI Updates"
       },
       "title": {
-        "ar": "DeepSeek-V4.1-Flash-1214 Update",
+        "ar": "تحديث DeepSeek-V4.1-Flash-1214",
         "en": "DeepSeek-V4.1-Flash-1214 Update"
       },
       "summary": {
-        "ar": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App & API. The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model.",
-        "en": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App & API. The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model."
+        "ar": "أعلنت DeepSeek عن تحديث نموذج DeepSeek V4.1 Flash إلى الإصدار الأحدث DeepSeek-V4.1-Flash-1214، والذي تم التدريب المشترك له على وحدات معالجة الرسومات من نوع NVIDIA وAscend 950DT، مع توفره الآن عبر الويب والتطبيق وواجهة برمجة التطبيقات بنفس الأسعار وطرق الاستدعاء.",
+        "en": "DeepSeek announced the update of the DeepSeek V4.1 Flash model to the latest version DeepSeek-V4.1-Flash-1214, which was jointly trained on NVIDIA and Ascend 950DT GPUs, and is now live across Web, App, and API with unchanged pricing and calling methods."
       },
       "fullText": {
         "ar": [
-          "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App & API. The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model."
+          "تم التدريب المشترك لنموذج DeepSeek V4.1 Flash على وحدات معالجة الرسومات من نوع NVIDIA وAscend 950DT.",
+          "تم تحديث النموذج إلى الإصدار الأحدث DeepSeek-V4.1-Flash-1214 وهو متاح الآن عبر الويب والتطبيق وواجهة برمجة التطبيقات (API).",
+          "طريقة استدعاء واجهة برمجة التطبيقات والأسعار لا تزال كما هي، حيث يمكن استخدام deepseek-flash للوصول إلى أحدث نموذج."
         ],
         "en": [
-          "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App & API. The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model."
+          "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs.",
+          "The model has been updated to the latest version DeepSeek-V4.1-Flash-1214 and is now live across Web, App, and API.",
+          "The API calling method and pricing remain unchanged, simply use deepseek-flash to access the latest model."
         ]
       },
       "highlights": {
         "ar": [
-          "DeepSeek-V4.1-Flash-1214 Update"
+          "التدريب المشترك على معالجات NVIDIA وAscend 950DT",
+          "إطلاق الإصدار المحدث DeepSeek-V4.1-Flash-1214 عبر الويب والتطبيق وAPI",
+          "ثبات أسعار وطريقة استدعاء واجهة برمجة التطبيقات"
         ],
         "en": [
-          "DeepSeek-V4.1-Flash-1214 Update"
+          "Jointly trained on NVIDIA and Ascend 950DT GPUs",
+          "Release of DeepSeek-V4.1-Flash-1214 across Web, App, and API",
+          "Unchanged API calling method and pricing"
         ]
       }
     },
@@ -1549,31 +1593,35 @@
       "officialDomain": "microsoft.com",
       "officialUrl": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/14/accelerating-frontier-transformation-bend-the-curve-on-innovation/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Accelerating Frontier Transformation: Bend the curve on innovation",
+        "ar": "تسريع التحول الرائد: الانحناء بمنحنى الابتكار",
         "en": "Accelerating Frontier Transformation: Bend the curve on innovation"
       },
       "summary": {
-        "ar": "AI helps organizations accelerate innovation, expand opportunities, and turn ideas into meaningful outcomes through trust and human expertise.",
+        "ar": "تساعد الأنظمة الذكية المؤسسات على تسريع وتيرة الابتكار وتوسيع نطاق الفرص وتحويل الأفكار إلى نتائج هادفة من خلال الثقة والخبرة البشرية.",
         "en": "AI helps organizations accelerate innovation, expand opportunities, and turn ideas into meaningful outcomes through trust and human expertise."
       },
       "fullText": {
         "ar": [
-          "AI helps organizations accelerate innovation, expand opportunities, and turn ideas into meaningful outcomes through trust and human expertise."
+          "يساعد الذكاء الاصطناعي المؤسسات على تسريع الابتكار وتوسيع الفرص.",
+          "يتم تحويل الأفكار إلى نتائج هادفة من خلال الثقة والخبرة البشرية."
         ],
         "en": [
-          "AI helps organizations accelerate innovation, expand opportunities, and turn ideas into meaningful outcomes through trust and human expertise."
+          "AI helps organizations accelerate innovation and expand opportunities.",
+          "Ideas are turned into meaningful outcomes through trust and human expertise."
         ]
       },
       "highlights": {
         "ar": [
-          "Accelerating Frontier Transformation: Bend the curve on innovation"
+          "تسريع الابتكار وتوسيع الفرص للمؤسسات",
+          "الاعتماد على الثقة والخبرة البشرية لتحقيق النتائج"
         ],
         "en": [
-          "Accelerating Frontier Transformation: Bend the curve on innovation"
+          "Accelerating innovation and expanding opportunities for organizations",
+          "Leveraging trust and human expertise to achieve outcomes"
         ]
       }
     },
@@ -1587,31 +1635,37 @@
       "officialDomain": "blogs.nvidia.com",
       "officialUrl": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "What Should Companies Invest in When AI Models Keep Getting Better?",
+        "ar": "فيما ينبغي على الشركات الاستثمار فيه عندما تستمر نماذج الذكاء الاصطناعي في التحسن؟",
         "en": "What Should Companies Invest in When AI Models Keep Getting Better?"
       },
       "summary": {
-        "ar": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
-        "en": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]"
+        "ar": "تستكشف هذه المقالة من سلسلة مدونة Nemotron Labs التابعة لشركة نيفيديا كيفية مساعدة النماذج المفتوحة والبيانات وتقنيات التدريب الحديثة للشركات في بناء أنظمة وتطبيقات ذكاء اصطناعي متخصصة على منصات نيفيديا.",
+        "en": "This post from NVIDIA's Nemotron Labs blog series explores how the latest open models, datasets, and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms."
       },
       "fullText": {
         "ar": [
-          "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]"
+          "تعد هذه المقالة جزءاً من سلسلة مدونة Nemotron Labs التي تستكشف كيف تساعد أحدث النماذج المفتوحة ومجموعات البيانات وتقنيات التدريب الشركات على بناء أنظمة وتطبيقات ذكاء اصطناعي متخصصة على منصات نيفيديا.",
+          "يسلط كل منشور الضوء على طرق عمليّة لاستخدام حزمة برمجية مفتوحة لتحقيق قيمة حقيقية في بيئة الإنتاج، بدءاً من مساعدي البحث الشفافين وغير ذلك."
         ],
         "en": [
-          "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]"
+          "This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms.",
+          "Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots and beyond."
         ]
       },
       "highlights": {
         "ar": [
-          "What Should Companies Invest in When AI Models Keep Getting Better?"
+          "سلسلة مدونة Nemotron Labs تستكشف النماذج ومجموعات البيانات وتقنيات التدريب الحديثة.",
+          "مساعدة الشركات على بناء أنظمة وتطبيقات ذكاء اصطناعي متخصصة على منصات نيفيديا.",
+          "تسليط الضوء على طرق عملية للاستفادة من الحزمة المفتوحة لتقديم قيمة حقيقية في الإنتاج."
         ],
         "en": [
-          "What Should Companies Invest in When AI Models Keep Getting Better?"
+          "Nemotron Labs blog series explores the latest open models, datasets, and training techniques.",
+          "Helps businesses build specialized AI systems and applications on NVIDIA platforms.",
+          "Highlights practical ways to use an open stack to deliver real value in production."
         ]
       }
     },
@@ -1713,31 +1767,37 @@
       "officialDomain": "anthropic.com",
       "officialUrl": "https://www.anthropic.com/news/risk-report-updates",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "ذكاء اصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "ar": "تحديث تقييمات محاذاة ومخاطر البحث والتطوير في مجال الذكاء الاصطناعي من تقرير المخاطر لشهر أغسطس",
         "en": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
       },
       "summary": {
-        "ar": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-        "en": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+        "ar": "تنشر شركة أنثروبيك تحديثين لتقرير المخاطر الخاص بها لشهر أغسطس 2026، يتناولان المخاطر الكارثية الناجمة عن سوء المحاذاة والبحث والتطوير الآلي للذكاء الاصطناعي.",
+        "en": "Anthropic is publishing two updates to its August 2026 Risk Report, focusing on catastrophic risks from misalignment and automated AI research and development."
       },
       "fullText": {
         "ar": [
-          "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+          "تنشر شركة أنثروبيك تحديثين لتقرير المخاطر الصادر في أغسطس 2026.",
+          "يركز التحديثان على تقييم المخاطر الكارثية الناجمة عن سوء المحاذاة ومخاطر البحث والتطوير الآلي للذكاء الاصطناعي."
         ],
         "en": [
-          "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+          "Anthropic is publishing two updates to its August 2026 Risk Report.",
+          "The updates focus on evaluating catastrophic risks from AI misalignment and automated AI research and development."
         ]
       },
       "highlights": {
         "ar": [
-          "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+          "نشر تحديثين لتقرير المخاطر لشهر أغسطس 2026",
+          "التركيز على المخاطر الكارثية لسوء المحاذاة",
+          "التركيز على مخاطر البحث والتطوير الآلي للذكاء الاصطناعي"
         ],
         "en": [
-          "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+          "Publishing two updates to the August 2026 Risk Report",
+          "Focusing on catastrophic risks from misalignment",
+          "Focusing on risks from automated AI research and development"
         ]
       }
     },
@@ -1751,31 +1811,37 @@
       "officialDomain": "blogs.nvidia.com",
       "officialUrl": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-        "en": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
+        "ar": "كيف يُمكّن وكلاء الذكاء الاصطناعي المطورين من تحويل الأفكار إلى محاكاة عبر Omniverse",
+        "en": "How Developers Turn Ideas Into Simulations With Frontier AI Agents in Omniverse"
       },
       "summary": {
-        "ar": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
-        "en": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
+        "ar": "يجمع المطورون بين نماذج الذكاء الاصطناعي الرائدة ومكتبات NVIDIA Omniverse لمساعدتهم في تجميع الأصول، وربط الفيزياء والعرض، والتحقق من سلوك المشاهد لبناء تطبيقات لاستكشاف السيناريوهات، والتحقيق في الأعطال، وتحسين التصميمات.",
+        "en": "Developers are combining frontier AI models with NVIDIA Omniverse libraries to assemble assets, connect physics and rendering, and verify scene behavior to build applications for exploring scenarios, investigating failures, and improving designs."
       },
       "fullText": {
         "ar": [
-          "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
+          "يتطلب تحويل فكرة المحاكاة إلى تطبيق عامل تجميع الأصول، وربط الفيزياء والعرض، والتحقق من سلوك المشهد كما هو مقصود.",
+          "يقوم المطورون بدمج نماذج الذكاء الاصطناعي المتقدمة مع مكتبات NVIDIA Omniverse للمساعدة في تنفيذ هذا العمل وبناء تطبيقات لاستكشاف السيناريوهات، والتحقيق في الأعطال، وتحسين التصميمات."
         ],
         "en": [
-          "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
+          "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.",
+          "Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs."
         ]
       },
       "highlights": {
         "ar": [
-          "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
+          "استخدام نماذج الذكاء الاصطناعي المتقدمة مع مكتبات NVIDIA Omniverse.",
+          "تجميع الأصول وربط الفيزياء والعرض لتطوير المحاكاة.",
+          "بناء تطبيقات لاستكشاف السيناريوهات وتحسين التصميمات."
         ],
         "en": [
-          "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
+          "Combining frontier AI models with NVIDIA Omniverse libraries.",
+          "Assembling assets, connecting physics and rendering for simulations.",
+          "Building applications to explore scenarios and improve designs."
         ]
       }
     },
@@ -1789,31 +1855,35 @@
       "officialDomain": "microsoft.com",
       "officialUrl": "https://www.microsoft.com/en-us/microsoft-cloud/blog/government/2026/12/08/frontier-transformation-in-local-government-the-city-of-barrie/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Frontier Transformation in local government: The City of Barrie",
+        "ar": "تحول ريادي في الحكومة المحلية: مدينة باري",
         "en": "Frontier Transformation in local government: The City of Barrie"
       },
       "summary": {
-        "ar": "The City of Barrie is transforming local government with Microsoft Copilot and AI agents, empowering employees to work more efficiently, improve resident services, and innovate responsibly despite tight budgets.",
-        "en": "The City of Barrie is transforming local government with Microsoft Copilot and AI agents, empowering employees to work more efficiently, improve resident services, and innovate responsibly despite tight budgets."
+        "ar": "تقوم مدينة باري بتحويل الحكومة المحلية باستخدام Microsoft Copilot وكلاء الذكاء الاصطناعي، لتمكين الموظفين من العمل بشكل أكثر كفاءة.",
+        "en": "The City of Barrie is transforming local government with Microsoft Copilot and AI agents, empowering employees to work more efficiently."
       },
       "fullText": {
         "ar": [
-          "The City of Barrie is transforming local government with Microsoft Copilot and AI agents, empowering employees to work more efficiently, improve resident services, and innovate responsibly despite tight budgets."
+          "تقوم مدينة باري بتحويل الحكومة المحلية باستخدام Microsoft Copilot وكلاء الذكاء الاصطناعي.",
+          "يهدف هذا التحول إلى تمكين الموظفين من العمل بكفاءة أكبر، وتحسين خدمات المقيمين، والابتكار بشكل مسؤولة على الرغم من الميزانيات المحدودة."
         ],
         "en": [
-          "The City of Barrie is transforming local government with Microsoft Copilot and AI agents, empowering employees to work more efficiently, improve resident services, and innovate responsibly despite tight budgets."
+          "The City of Barrie is transforming local government with Microsoft Copilot and AI agents.",
+          "This initiative aims to empower employees to work more efficiently, improve resident services, and innovate responsibly despite tight budgets."
         ]
       },
       "highlights": {
         "ar": [
-          "Frontier Transformation in local government: The City of Barrie"
+          "استخدام Microsoft Copilot وكلاء الذكاء الاصطناعي في مدينة باري",
+          "تمكين الموظفين لتعزيز كفاءة العمل وتحسين خدمات المقيمين"
         ],
         "en": [
-          "Frontier Transformation in local government: The City of Barrie"
+          "Using Microsoft Copilot and AI agents in the City of Barrie",
+          "Empowering employees to boost work efficiency and improve resident services"
         ]
       }
     },
@@ -1873,31 +1943,39 @@
       "officialDomain": "blogs.nvidia.com",
       "officialUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-        "en": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+        "ar": "كمبيوتر Perplexity يعمل بالحوسبة المعجّلة من NVIDIA لزيادة الإنتاجية",
+        "en": "Perplexity Computer Runs on NVIDIA Accelerated Computing to Boost Productivity"
       },
       "summary": {
-        "ar": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
-        "en": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
+        "ar": "تُوسع Perplexity نطاق عمل وكلائها من السحابة إلى الأجهزة المحلية باستخدام كمبيوتر Perplexity، الذي يعمل بالحوسبة المعجّلة من NVIDIA ونماذج Nemotron المفتوحة، مما يساعد فرق العمل داخل NVIDIA على أداء مهامهم بسرعة ودقة أكبر من خلال ربط المعرفة الداخلية بالبحوث الخارجية.",
+        "en": "Perplexity is extending agents from the cloud to local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models, helping internal NVIDIA teams work faster and more accurately by connecting internal knowledge with outside research."
       },
       "fullText": {
         "ar": [
-          "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
+          "تُوسع شركة Perplexity نطاق عمل وكلائها من السحابة إلى الأجهزة المحلية للمستخدمين من خلال إطلاق 'كمبيوتر Perplexity'.",
+          "يعتمد النظام الجديد على الحوسبة المعجّلة من NVIDIA ونماذج Nemotron المفتوحة.",
+          "يُستخدم نظام وكلاء Perplexity داخل شركة NVIDIA لمساعدة فرق العمل على العمل بشكل أسرع وأكثر دقة عبر ربط المعرفة الداخلية بالأبحاث الخارجية، ويشمل ذلك العمليات الميدانية، واستراتيجيات التنفيذيين، والامتثال لملفات تعريف الارتباط، وأتمتة العمليات."
         ],
         "en": [
-          "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
+          "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer.",
+          "The system runs on NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+          "Inside NVIDIA, Perplexity's agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, ranging from field operations and executive strategy to cookie compliance and operations automation."
         ]
       },
       "highlights": {
         "ar": [
-          "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+          "إطلاق كمبيوتر Perplexity لنقل الوكلاء من السحابة إلى الأجهزة المحلية.",
+          "الاعتماد على الحوسبة المعجّلة ونماذج Nemotron المفتوحة من NVIDIA.",
+          "تحسين الإنتاجية وسرعة الدقة لفرق العمل داخل NVIDIA عبر ربط المعرفة الداخلية بالبحوث الخارجية."
         ],
         "en": [
-          "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+          "Launch of Perplexity Computer to bring agents from the cloud to local machines.",
+          "Powered by NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+          "Enhances productivity and accuracy for NVIDIA internal teams by connecting internal knowledge with external research."
         ]
       }
     },
