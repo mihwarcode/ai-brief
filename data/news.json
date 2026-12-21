@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T23:13:06Z",
+  "last_updated": "2026-12-21T17:43:30Z",
   "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -13,6 +13,136 @@
     "Meta"
   ],
   "articles": [
+    {
+      "id": "openai-introducing-openai-voyager-2026-12-21",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-21",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/voyager",
+      "category": {
+        "ar": "أخبار الذكاء الاصطناعي",
+        "en": "Artificial Intelligence News"
+      },
+      "title": {
+        "ar": "إطلاق OpenAI Voyager",
+        "en": "Introducing OpenAI Voyager"
+      },
+      "summary": {
+        "ar": "أعلنت شركة OpenAI عن برنامج جديد يُسمى OpenAI Voyager يتيح للشركات والباحثين الوصول إلى قفزات جديدة في قدرات الذكاء الاصطناعي لحل المشكلات القديمة وتحقيق نتائج مستحيلة سابقاً.",
+        "en": "OpenAI introduced OpenAI Voyager, a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+      },
+      "fullText": {
+        "ar": [
+          "أعلنت شركة OpenAI عن إطلاق برنامج جديد يحمل اسم OpenAI Voyager.",
+          "يهدف البرنامج إلى منح الشركات والباحثين إمكانية الوصول إلى أحدث قفزات الذكاء الاصطناعي.",
+          "يساعد البرنامج في حل المشكلات القديمة وتحقيق نتائج لم تكن ممكنة من قبل."
+        ],
+        "en": [
+          "OpenAI has announced a new program called OpenAI Voyager.",
+          "The program is designed to give companies and researchers access to the next major leaps in AI capabilities.",
+          "It aims to help solve longstanding problems and achieve previously impossible results."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "إطلاق برنامج OpenAI Voyager الجديد",
+          "توفير إمكانية الوصول إلى قدرات الذكاء الاصطناعي المتقدمة للشركات والباحثين",
+          "المساهمة في حل المشكلات القديمة وتحقيق نتائج غير مسبوقة"
+        ],
+        "en": [
+          "Introduction of the new OpenAI Voyager program",
+          "Providing companies and researchers access to advanced AI capabilities",
+          "Aiding in solving longstanding problems and achieving unprecedented results"
+        ]
+      }
+    },
+    {
+      "id": "openai-gpt-ada-helps-physicists-make-progress-on-decades-old-proble-2026-12-21",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-21",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/gpt-ada-physics",
+      "category": {
+        "ar": "الذكاء الاصطناعي والبحث العلمي",
+        "en": "AI & Scientific Research"
+      },
+      "title": {
+        "ar": "نموذج GPT-Ada يساعد الفيزيائيين في تحقيق تقدم بشأن مشكلات استمرت لعقود",
+        "en": "GPT-Ada helps physicists make progress on decades-old problems"
+      },
+      "summary": {
+        "ar": "أظهر بحثان تم نشرهما مسبقاً كيف ساعد نموذج GPT-Ada الفيزيائيين في نمذجة كون متسارع والاقتراب من محاكاة النموذج المعياري في الوقت الفعلي.",
+        "en": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+      },
+      "fullText": {
+        "ar": [
+          "في ورقتين بحثيتين منشورتين مسبقاً، وصف الفيزيائيون كيف ساعدهم نموذج GPT-Ada في نمذجة كون متسارع.",
+          "ساهم النموذج أيضاً في تقريب الباحثين خطوة أخرى نحو محاكاة النموذج المعياري (Standard Model) في الوقت الفعلي."
+        ],
+        "en": [
+          "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe.",
+          "The model also helped researchers move closer to simulating the Standard Model in real time."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "استخدام نموذج GPT-Ada في الأبحاث الفيزيائية",
+          "التقدم نحو نمذجة كون متسارع ومحاكاة النموذج المعياري"
+        ],
+        "en": [
+          "Use of GPT-Ada in physics research",
+          "Progress toward modeling an accelerating universe and simulating the Standard Model"
+        ]
+      }
+    },
+    {
+      "id": "openai-the-next-generation-of-game-development-2026-12-21",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-21",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/next-generation-game-development",
+      "category": {
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
+      },
+      "title": {
+        "ar": "الجيل القادم من تطوير الألعاب",
+        "en": "The next generation of game development"
+      },
+      "summary": {
+        "ar": "أعلنت شركة أوبن إيه آي عن استخدام نموذج GPT-Ada لبناء لعبتين في غضون أسبوعين، حيث تم تعديل لعبة CRITTERZ بالتعاون مع صناع الأفلام وبناء لعبة Bite Size Town من الصفر.",
+        "en": "OpenAI announced the use of GPT-Ada to build two games in two weeks, adapting CRITTERZ with filmmakers and building Bite Size Town from scratch."
+      },
+      "fullText": {
+        "ar": [
+          "استخدمت شركة أوبن إيه آي نموذج GPT-Ada لبناء لعبتين في غضون أسبوعين.",
+          "تم تكييف لعبة CRITTERZ بالتعاون مع صانعي الأفلام وبناء لعبة Bite Size Town من الصفر."
+        ],
+        "en": [
+          "OpenAI used GPT-Ada to build two games in two weeks.",
+          "We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "بناء لعبتين في أسبوعين باستخدام GPT-Ada",
+          "تعديل لعبة CRITTERZ وبناء Bite Size Town من الصفر"
+        ],
+        "en": [
+          "Built two games in two weeks using GPT-Ada",
+          "Adapted CRITTERZ and built Bite Size Town from scratch"
+        ]
+      }
+    },
     {
       "id": "openai-staying-in-the-loop-measuring-human-oversight-of-agent-media-2026-12-18",
       "companyId": "openai",
@@ -2230,6 +2360,86 @@
         "en": [
           "Integration of Claude models into Microsoft Copilot",
           "Adherence to the EU Data Boundary for consistent protection"
+        ]
+      }
+    },
+    {
+      "id": "huggingface-from-prompt-to-action-agentic-control-of-microduck-in-isaac--2026-12-21",
+      "companyId": "huggingface",
+      "companyName": "Hugging Face",
+      "tier": 2,
+      "importance": 86,
+      "date": "2026-12-21",
+      "officialDomain": "huggingface.co",
+      "officialUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+      },
+      "summary": {
+        "ar": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+      },
+      "fullText": {
+        "ar": [
+          "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+        ],
+        "en": [
+          "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+        ],
+        "en": [
+          "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+        ]
+      }
+    },
+    {
+      "id": "cloudflare-introducing-global-rate-limiting-2026-12-21",
+      "companyId": "cloudflare",
+      "companyName": "Cloudflare",
+      "tier": 2,
+      "importance": 84,
+      "date": "2026-12-21",
+      "officialDomain": "blog.cloudflare.com",
+      "officialUrl": "https://blog.cloudflare.com/global-rate-limiting/",
+      "category": {
+        "ar": "أمن الحوسبة السحابية",
+        "en": "Cloud Security"
+      },
+      "title": {
+        "ar": "إطلاق ميزة تحديد معدل الطلبات العالمي من كلاود فلير",
+        "en": "Introducing global rate limiting by Cloudflare"
+      },
+      "summary": {
+        "ar": "أعلنت شركة كلاود فلير عن إطلاق نظام تحديد المعدل العالمي لحماية الخوادم الأصلية من الهجمات الموزعة على نطاق واسع، مع الاعتماد على نظام نسخ هرمي يعتمد على الدفع لمزامنة العدادات عبر شبكة الحافة.",
+        "en": "Cloudflare introduced new global rate limiting to protect origin servers from highly distributed attacks, utilizing a tiered, push-based replication system to synchronize counters across its edge network."
+      },
+      "fullText": {
+        "ar": [
+          "أطلقت شركة كلاود فلير ميزة تحديد المعدل العالمي الجديدة لحماية الخوادم الأصلية من الهجمات الموزعة بشدة.",
+          "تم بناء نظام نسخ هرمي يعتمد على الدفع لمزامنة العدادات عبر شبكة الحافة التابعة للشركة دون المساس بالأداء."
+        ],
+        "en": [
+          "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks.",
+          "The system was built using a tiered, push-based replication system to synchronize counters across the edge network without sacrificing performance."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "حماية الخوادم الأصلية من الهجمات الموزعة.",
+          "نظام نسخ هرمي قائم على الدفع لمزامنة العدادات عبر شبكة الحافة."
+        ],
+        "en": [
+          "Protects origin servers from highly distributed attacks.",
+          "Tiered, push-based replication system to synchronize counters across the edge network."
         ]
       }
     },
