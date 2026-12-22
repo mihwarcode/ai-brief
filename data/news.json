@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T02:00:56Z",
+  "last_updated": "2026-12-22T11:12:09Z",
   "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -2547,31 +2547,39 @@
       "officialDomain": "huggingface.co",
       "officialUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "ar": "أداء أسرع بنسبة تصل إلى 4.5 أضعاف لنموذج LFM3 على الحواسيب المحمولة والهواتف باستخدام مسودات DFlash2",
         "en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
       },
       "summary": {
-        "ar": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-        "en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+        "ar": "أعلنت Hugging Face عن تحقيق نموذج LFM3 لسرعة أكبر تصل إلى 4.5 أضعاف على الحواسيب المحمولة والهواتف المحمولة عند استخدام مسودات DFlash2.",
+        "en": "Hugging Face announced that the LFM3 model achieves up to 4.5x faster performance on laptops and mobile phones when using DFlash2 drafters."
       },
       "fullText": {
         "ar": [
-          "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+          "أعلنت شركة Hugging Face عن تحسينات كبيرة في الأداء لنموذج LFM3.",
+          "يحقق النموذج سرعة أعلى تصل إلى 4.5 أضعاف على الأجهزة الطرفية مثل الحواسيب المحمولة والهواتف المحمولة.",
+          "تم تحقيق هذه السرعة من خلال دمج مسودات DFlash2."
         ],
         "en": [
-          "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+          "Hugging Face has announced significant performance improvements for the LFM3 model.",
+          "The model achieves up to 4.5x faster performance on edge devices such as laptops and mobile phones.",
+          "This speedup was achieved through the integration of DFlash2 drafters."
         ]
       },
       "highlights": {
         "ar": [
-          "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+          "تسريع نموذج LFM3 بنسبة تصل إلى 4.5 أضعاف",
+          "التحسينات تستهدف الحواسيب المحمولة والهواتف",
+          "استخدام تقنية مسودات DFlash2 لتحسين الأداء"
         ],
         "en": [
-          "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+          "Up to 4.5x speedup for the LFM3 model",
+          "Optimizations target laptops and mobile phones",
+          "Utilizes DFlash2 drafter technology for performance enhancement"
         ]
       }
     },
