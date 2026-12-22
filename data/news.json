@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T11:12:09Z",
+  "last_updated": "2026-12-22T18:58:45Z",
   "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -13,6 +13,92 @@
     "Meta"
   ],
   "articles": [
+    {
+      "id": "openai-opening-an-openai-office-in-canada-2026-12-22",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-22",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "category": {
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
+      },
+      "title": {
+        "ar": "افتتاح مكتب لشركة أوبن إيه آي في كندا",
+        "en": "Opening an OpenAI Office in Canada"
+      },
+      "summary": {
+        "ar": "تعلن شركة أوبن إيه آي عن افتتاح مكتب جديد لها في تورونتو وبدء توظيف الكفاءات المحلية.",
+        "en": "OpenAI announces the opening of a new office in Toronto and is hiring locally."
+      },
+      "fullText": {
+        "ar": [
+          "تفتتح شركة أوبن إيه آي مكتباً لها في مدينة تورونتو الكندية مع بدء التوظيف محلياً.",
+          "تستخدم الشركات الكندية الذكاء الاصطناعي لإدارة المخزون ومراجعة المستندات المالية."
+        ],
+        "en": [
+          "OpenAI is opening an office in Toronto and hiring locally.",
+          "Canadian companies use AI to manage inventory and review financial documents."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "افتتاح مكتب في تورونتو",
+          "بدء التوظيف المحلي",
+          "استخدام الذكاء الاصطناعي في إدارة المخزون والمستندات المالية"
+        ],
+        "en": [
+          "Opening an office in Toronto",
+          "Hiring locally",
+          "Using AI for inventory management and financial document review"
+        ]
+      }
+    },
+    {
+      "id": "google-bringing-real-time-security-oversight-to-ai-agents-2026-12-22",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 97,
+      "date": "2026-12-22",
+      "officialDomain": "deepmind.google",
+      "officialUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "category": {
+        "ar": "الذكاء الاصطناعي والأمان",
+        "en": "AI & Security"
+      },
+      "title": {
+        "ar": "توفير إشراف أمني في الوقت الفعلي لوكلاء الذكاء الاصطناعي",
+        "en": "Bringing real-time security oversight to AI agents"
+      },
+      "summary": {
+        "ar": "تقييم مبكر لوكيل الإشراف الأمني المدمج من Google DeepMind.",
+        "en": "An early assessment of Google DeepMind’s built-in security oversight agent."
+      },
+      "fullText": {
+        "ar": [
+          "تقدم جوجل تقييماً مبكراً لوكيل الإشراف الأمني المدمج من Google DeepMind.",
+          "يهدف هذا الوكيل إلى توفير إشراف أمني في الوقت الفعلي لوكلاء الذكاء الاصطناعي."
+        ],
+        "en": [
+          "Google presents an early assessment of Google DeepMind’s built-in security oversight agent.",
+          "This agent aims to provide real-time security oversight to AI agents."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "تقييم مبكر لوكيل الإشراف الأمني من Google DeepMind",
+          "توفير أمان في الوقت الفعلي لوكلاء الذكاء الاصطناعي"
+        ],
+        "en": [
+          "Early assessment of Google DeepMind's security oversight agent",
+          "Providing real-time security to AI agents"
+        ]
+      }
+    },
     {
       "id": "openai-introducing-openai-voyager-2026-12-21",
       "companyId": "openai",
@@ -2538,6 +2624,132 @@
       }
     },
     {
+      "id": "mistral-mistral-discovery-frontier-ai-in-the-hands-of-scientists-2026-12-22",
+      "companyId": "mistral",
+      "companyName": "Mistral AI",
+      "tier": 2,
+      "importance": 87,
+      "date": "2026-12-22",
+      "officialDomain": "mistral.ai",
+      "officialUrl": "https://mistral.ai/news/mistral-discovery/",
+      "category": {
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
+      },
+      "title": {
+        "ar": "اكتشاف ميسترال: الذكاء الاصطناعي الرائد في أيدي العلماء",
+        "en": "Mistral Discovery: Frontier AI in the hands of scientists"
+      },
+      "summary": {
+        "ar": "أعلنت شركة ميسترال إيه آي عن تأسيس فريق بحثي جديد مخصص للعلوم باسم 'ميسترال ديسكفري'، والذي يهدف إلى توفير نماذج ومجموعات بيانات وأدوات مفتوحة للعلماء في مجالات الفيزياء والكيمياء والرياضيات.",
+        "en": "Mistral AI has announced 'Mistral Discovery', a new research team dedicated to science, aiming to provide open models, datasets, and tools built with scientists in physics, chemistry, and mathematics."
+      },
+      "fullText": {
+        "ar": [
+          "أعلنت شركة ميسترال إيه آي عن إطلاق 'ميسترال ديسكفري'، وهو فريق بحثي جديد يركز على العلوم.",
+          "يقدم الفريق نماذج ومجموعات بيانات وأدوات مفتوحة تم تطويرها بالتعاون مع علماء في مجالات الفيزياء والكيمياء والرياضيات."
+        ],
+        "en": [
+          "Mistral AI announced the launch of 'Mistral Discovery', a new research team focused on science.",
+          "The team provides open models, datasets, and tools built alongside scientists in physics, chemistry, and mathematics."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "إطلاق فريق بحثي جديد باسم 'ميسترال ديسكفري' مخصص للعلوم.",
+          "توفير نماذج ومجموعات بيانات وأدوات مفتوحة لعلماء الفيزياء والكيمياء والرياضيات."
+        ],
+        "en": [
+          "Launch of 'Mistral Discovery', a new research team dedicated to science.",
+          "Provision of open models, datasets, and tools for scientists in physics, chemistry, and mathematics."
+        ]
+      }
+    },
+    {
+      "id": "cloudflare-how-we-built-udp-flood-protection-for-cloudflare-realtime-2026-12-22",
+      "companyId": "cloudflare",
+      "companyName": "Cloudflare",
+      "tier": 2,
+      "importance": 84,
+      "date": "2026-12-22",
+      "officialDomain": "blog.cloudflare.com",
+      "officialUrl": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "category": {
+        "ar": "الأمن السيبراني",
+        "en": "Cybersecurity"
+      },
+      "title": {
+        "ar": "كيف بنينا حماية ضد هجمات غرق بيانات UDP لخدمة Cloudflare Realtime",
+        "en": "How we built UDP flood protection for Cloudflare Realtime"
+      },
+      "summary": {
+        "ar": "بعد تعرضها لحادث بسبب تدفق حركة المرور في عام 2025، طورت شركة Cloudflare نظام حماية خاص ضد هجمات حرمان الخدمة باستخدام مرشحات مقابس eBPF عند الحافة.",
+        "en": "Following a traffic burst incident in 2025, Cloudflare built its own anti-DoS protection using eBPF socket filters at the edge."
+      },
+      "fullText": {
+        "ar": [
+          "تدعم خدمة Cloudflare Realtime منتجات عالمية وعالية الأداء في الوقت الفعلي.",
+          "بعد وقوع حادث ناتج عن تدفق لحركة المرور في عام 2025، قامت الشركة بناء حماية خاصة ضد هجمات حرمان الخدمة (DoS) باستخدام مرشحات مقابس eBPF على مستوى الحافة."
+        ],
+        "en": [
+          "Cloudflare Realtime powers global, high-performance real-time products.",
+          "After a traffic burst caused an incident in 2025, Cloudflare built its own anti-DoS protection using eBPF socket filters at the edge."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "حادث تدفق حركة المرور في عام 2025 أدى إلى تطوير الحماية.",
+          "استخدام مرشحات مقابس eBPF عند الحافة للحماية من هجمات DoS."
+        ],
+        "en": [
+          "A traffic burst incident in 2025 prompted the protection development.",
+          "Implemented eBPF socket filters at the edge for anti-DoS protection."
+        ]
+      }
+    },
+    {
+      "id": "cloudflare-lessons-from-the-front-lines-defending-against-ai-powered-cy-2026-12-22",
+      "companyId": "cloudflare",
+      "companyName": "Cloudflare",
+      "tier": 2,
+      "importance": 84,
+      "date": "2026-12-22",
+      "officialDomain": "blog.cloudflare.com",
+      "officialUrl": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "category": {
+        "ar": "أمن الذكاء الاصطناعي",
+        "en": "AI Security"
+      },
+      "title": {
+        "ar": "دروس من الخطوط الأمامية: التصدي لهجمات السيبرانية المدعومة بالذكاء الاصطناعي",
+        "en": "Lessons from the front lines: Defending against AI-powered cyber attacks"
+      },
+      "summary": {
+        "ar": "قفزت مكالمات الاستجابة للحوادث بنسبة 3000% منذ 1 ديسمبر مع نشر المهاجمين أطر عمل تعتيمية ضد المواقع غير الإنتاجية وواجهات برمجة التطبيقات والرموز المسروقة.",
+        "en": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens."
+      },
+      "fullText": {
+        "ar": [
+          "ارتفعت مكالمات الاستجابة للحوادث بنسبة 3000% منذ 1 ديسمبر.",
+          "يقوم المهاجمون بنشر أطر عمل تعتيمية ضد المواقع غير الإنتاجية، وواجهات برمجة التطبيقات (APIs)، والرموز المسروقة."
+        ],
+        "en": [
+          "Incident response calls have jumped 3,000% since December 1.",
+          "Attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "قفزة بنسبة 3000% في مكالمات الاستجابة للحوادث منذ 1 ديسمبر.",
+          "استهداف المواقع غير الإنتاجية وواجهات برمجة التطبيقات والرموز المسروقة."
+        ],
+        "en": [
+          "3,000% jump in incident response calls since December 1.",
+          "Targeting of non-production sites, APIs, and stolen tokens."
+        ]
+      }
+    },
+    {
       "id": "huggingface-up-to-4-5x-faster-lfm3-on-laptops-and-phones-with-dflash2-dr-2026-12-21",
       "companyId": "huggingface",
       "companyName": "Hugging Face",
@@ -2593,31 +2805,35 @@
       "officialDomain": "huggingface.co",
       "officialUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "ar": "من التوجيه إلى التنفيذ: التحكم الوكيلي في Microduck باستخدام Isaac Sim وJetson Orin Nano",
         "en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
       },
       "summary": {
-        "ar": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-        "en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+        "ar": "تعلن هักينغ فايس (Hugging Face) عن القدرة على التحكم الوكيلي في الروبوت Microduck ضمن بيئة المحاكاة Isaac Sim وباستخدام لوحة Jetson Orin Nano.",
+        "en": "Hugging Face announces agentic control of the Microduck robot within Isaac Sim and powered by Jetson Orin Nano."
       },
       "fullText": {
         "ar": [
-          "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+          "تتناول الإعلان الانتقال من مرحلة التوجيه (Prompt) إلى مرحلة التنفيذ الفعلي (Action).",
+          "يتضمن ذلك تطبيق التحكم الوكيلي لروبوت Microduck باستخدام منصة Isaac Sim ومعالج Jetson Orin Nano."
         ],
         "en": [
-          "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+          "The announcement covers the transition from prompt to action.",
+          "It features agentic control of the Microduck robot using Isaac Sim and the Jetson Orin Nano."
         ]
       },
       "highlights": {
         "ar": [
-          "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+          "التحكم الوكيلي في روبوت Microduck",
+          "الاستخدام المتزامن لبيئة Isaac Sim ومعالج Jetson Orin Nano"
         ],
         "en": [
-          "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+          "Agentic control of the Microduck robot",
+          "Integration with Isaac Sim and Jetson Orin Nano"
         ]
       }
     },
@@ -3256,222 +3472,6 @@
         "en": [
           "Launch of the NVIDIA Kumo-Labs Tabular Language Prediction Model via Hugging Face.",
           "Integration of tabular in-context learning capabilities into Large Language Models."
-        ]
-      }
-    },
-    {
-      "id": "cloudflare-ai-compute-deal-2026-12-15",
-      "companyId": "cloudflare",
-      "companyName": "Cloudflare",
-      "tier": 2,
-      "importance": 85,
-      "date": "2026-12-15",
-      "officialDomain": "cloudflare.com",
-      "officialUrl": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
-      "category": {
-        "ar": "بنية الحوسبة السحابية",
-        "en": "AI Compute Infrastructure"
-      },
-      "title": {
-        "ar": "Cloudflare تكشف عن اتفاقية بنية حوسبة للذكاء الاصطناعي بقيمة 8.6 مليار دولار لمدة 7 سنوات",
-        "en": "Cloudflare Discloses 7-Year, $8.6B AI Compute Infrastructure Agreement"
-      },
-      "summary": {
-        "ar": "أفصحت Cloudflare عن صفقة تمتد لسبع سنوات بقيمة تتجاوز 8.6 مليار دولار تشمل 7.9 مليار دولار لبنية المعالجات CPU وأكثر من 750 مليون دولار لخدمات السحابة.",
-        "en": "Cloudflare disclosed a seven-year agreement exceeding $8.6 billion—including $7.9B in CPU compute infrastructure and $750M+ in cloud services—with a major US AI company."
-      },
-      "fullText": {
-        "ar": [
-          "كشفت Cloudflare في 15 ديسمبر 2026 عن توقيع اتفاقية استراتيجية تمتد لسبع سنوات تتجاوز قيمتها 8.6 مليار دولار مع شركة ذكاء اصطناعي أمريكية كبرى.",
-          "تتوزع الاتفاقية بين 7.9 مليار دولار مخصصة لبنية حوسبة المعالجات (CPU) وأكثر من 750 مليون دولار لخدمات السحابة، بمتوسط يتجاوز 1.2 مليار دولار سنوياً، مع خطة لاستثمار 2.3 مليار دولار في النفقات الرأسمالية التوسعية."
-        ],
-        "en": [
-          "On December 15, 2026, Cloudflare disclosed a landmark seven-year agreement worth over $8.6 billion with an unnamed US AI company.",
-          "The deal allocates $7.9 billion to CPU compute infrastructure and more than $750 million to cloud services—averaging over $1.2 billion annually—backed by roughly $2.3 billion in planned incremental capex."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "اتفاقية لمدة 7 سنوات بقيمة تتجاوز 8.6 مليار دولار.",
-          "7.9 مليار دولار لبنية حوسبة المعالجات CPU و750 مليوناً لخدمات السحابة."
-        ],
-        "en": [
-          "Seven-year contract totaling more than $8.6 billion.",
-          "$7.9B dedicated to CPU compute infrastructure and $750M+ to cloud services."
-        ]
-      }
-    },
-    {
-      "id": "xai-grok-build-sdlc-2026-12-14",
-      "companyId": "xai",
-      "companyName": "xAI (Grok)",
-      "tier": 2,
-      "importance": 89,
-      "date": "2026-12-14",
-      "officialDomain": "grok.com",
-      "officialUrl": "https://grok.com/news",
-      "category": {
-        "ar": "الوكلاء البرمجيون",
-        "en": "Agentic Coding"
-      },
-      "title": {
-        "ar": "xAI تنشر دليل \"إعادة ابتكار دورة تطوير البرمجيات\" مع تحديثات Grok Build وGrok Bot 1.11",
-        "en": "xAI Publishes SDLC Superintelligence Guide Alongside Grok Build & Grok Bot 1.11 Updates"
-      },
-      "summary": {
-        "ar": "نشرت منصة Grok دليلاً تقنياً حول تكييف دورة تطوير البرمجيات للعمل مع الوكلاء الدائمين، مع تحديث Grok Bot 1.11 الذي أضاف ميزة Point and Chat على macOS وتحسينات للفرق.",
-        "en": "xAI’s Grok newsroom published \"Reinventing the SDLC around superintelligence\" for Grok Build and rolled out Grok Bot 1.11 featuring macOS Point and Chat and enhanced team workflows."
-      },
-      "fullText": {
-        "ar": [
-          "نشرت منصة Grok في 14 ديسمبر 2026 دليلاً تقنياً موسعاً بعنوان \"إعادة ابتكار دورة تطوير البرمجيات (SDLC) حول الذكاء الفائق\"، يوضح كيفية تحويل الشيفرة البرمجية إلى ذاكرة مستمرة للوكلاء وتشغيل وكلاء التحقق تلقائياً مع حصر التدخل البشري في القرارات الاستراتيجية.",
-          "كما أطلقت الشركة تحديث Grok Bot 1.11 الذي جلب ميزة Point and Chat على نظام macOS، وتحرير أعمق لعروض Google Slides، وتحسينات في موثوقية الروتين والبحث والأمان."
-        ],
-        "en": [
-          "On December 14, 2026, Grok Build published \"Reinventing the SDLC around superintelligence,\" outlining how engineering teams treat the codebase as persistent agent memory and run autonomous verification agents.",
-          "The release accompanies Grok Bot 1.11, which introduced macOS Point and Chat, richer Google Slides editing, smoother dictation, and improved multi-agent team routines."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "إطار عملي لتحويل دورة تطوير البرمجيات إلى بيئة يقودها وكلاء التحقق.",
-          "تحديث Grok Bot 1.11 بميزة Point and Chat على macOS وتحسينات للفرق."
-        ],
-        "en": [
-          "Comprehensive guide on adapting the SDLC around autonomous coding agents.",
-          "Grok Bot 1.11 adds macOS Point and Chat and improved team connectors."
-        ]
-      }
-    },
-    {
-      "id": "mistral-introducing-mistral-crash-dynamics-2026-12-03",
-      "companyId": "mistral",
-      "companyName": "Mistral AI",
-      "tier": 2,
-      "importance": 87,
-      "date": "2026-12-03",
-      "officialDomain": "mistral.ai",
-      "officialUrl": "https://mistral.ai/news/mistral-crash-dynamics/",
-      "category": {
-        "ar": "الذكاء الاصطناعي",
-        "en": "Artificial Intelligence"
-      },
-      "title": {
-        "ar": "تقديم نموذج Mistral Crash Dynamics",
-        "en": "Introducing Mistral Crash Dynamics"
-      },
-      "summary": {
-        "ar": "أعلنت شركة ميسترال للذكاء الاصطناعي عن إطلاق نظام Mistral Crash Dynamics، المعروف بـ Crashtral، والذي يتوقع مسارات تصادم المركبات الكاملة في ثوانٍ وبدقة تصل إلى مستوى المليمتر.",
-        "en": "Mistral AI has introduced Mistral Crash Dynamics, also known as Crashtral, which predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
-      },
-      "fullText": {
-        "ar": [
-          "أعلنت شركة ميسترال للذكاء الاصطناعي عن نظام Mistral Crash Dynamics، المعروف أيضاً باسم Crashtral.",
-          "يقوم النظام بتوقع مسارات تصادم المركبات الكاملة في ثوانٍ معدودة وبدقة تصل إلى مستوى المليمتر."
-        ],
-        "en": [
-          "Mistral AI has announced Mistral Crash Dynamics, also known as Crashtral.",
-          "The system predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "التنبؤ بمسارات تصادم المركبات الكاملة في ثوانٍ",
-          "دقة تصل إلى مستوى المليمتر"
-        ],
-        "en": [
-          "Predicts full-vehicle crash trajectories in seconds",
-          "Millimeter-scale accuracy"
-        ]
-      }
-    },
-    {
-      "id": "mistral-crash-dynamics-voxtral-2026-12-03",
-      "companyId": "mistral",
-      "companyName": "Mistral AI",
-      "tier": 2,
-      "importance": 87,
-      "date": "2026-12-03",
-      "officialDomain": "mistral.ai",
-      "officialUrl": "https://mistral.ai/news/",
-      "category": {
-        "ar": "الذكاء الفيزيائي والصوتي",
-        "en": "Physics & Audio AI"
-      },
-      "title": {
-        "ar": "Mistral AI تطلق نموذج الفيزياء Crash Dynamics وأدوات التوثيق TextOrca وVoxtral 3",
-        "en": "Mistral AI Introduces Crash Dynamics Physics Model, TextOrca Watermarking, and Voxtral Transcribe 3"
-      },
-      "summary": {
-        "ar": "أعلنت Mistral AI عن نموذج الأساس الفيزيائي Mistral Crash Dynamics للهندسة الصناعية، إلى جانب أدوات العلامة المائية Keyrings وTextOrca ونموذج التفريغ الصوتي Voxtral Transcribe 3 بأكثر من 50 لغة.",
-        "en": "Mistral AI launched Mistral Crash Dynamics from its Forged physics family, Keyrings & TextOrca authenticity tools, and Voxtral Transcribe 3 supporting real-time transcription in 50+ languages."
-      },
-      "fullText": {
-        "ar": [
-          "كشفت Mistral AI مطلع ديسمبر 2026 عن نموذج Mistral Crash Dynamics، وهو نموذج أساس فيزيائي ضمن عائلة Forged مصمم لتسريع محاكاة التصادمات والهندسة الصناعية المعقدة.",
-          "وبالتوازي، أطلقت الشركة أدوات Keyrings وTextOrca لوضع علامات مائية غير مشوّهة وكشف محتوى الذكاء الاصطناعي التوليدي، إضافةً إلى نموذج Voxtral Transcribe 3 الذي يوفر تفريغاً صوتياً فورياً وتمييزاً للمتحدثين بأكثر من 50 لغة."
-        ],
-        "en": [
-          "Mistral AI introduced Mistral Crash Dynamics, a physics foundation model in its Forged family built to accelerate complex engineering and crash-simulation workflows.",
-          "Alongside it, Mistral unveiled Keyrings and TextOrca for distortion-free generative watermarking and detection, plus Voxtral Transcribe 3 delivering real-time transcription and diarization across 50+ languages."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "Mistral Crash Dynamics: نموذج أساس فيزيائي للهندسة الصناعية.",
-          "أدوات Keyrings وTextOrca لشفافية وتوثيق المحتوى المولّد.",
-          "Voxtral Transcribe 3 للتفريغ الصوتي الفوري بأكثر من 50 لغة."
-        ],
-        "en": [
-          "Mistral Crash Dynamics physics foundation model for engineering.",
-          "Keyrings & TextOrca distortion-free watermarking and detection.",
-          "Voxtral Transcribe 3 real-time multilingual transcription (50+ languages)."
-        ]
-      }
-    },
-    {
-      "id": "mistral-keyrings-and-textorca-a-diversity-preserving-distortion-free-2026-12-02",
-      "companyId": "mistral",
-      "companyName": "Mistral AI",
-      "tier": 2,
-      "importance": 87,
-      "date": "2026-12-02",
-      "officialDomain": "mistral.ai",
-      "officialUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
-      "category": {
-        "ar": "الذكاء الاصطناعي",
-        "en": "Artificial Intelligence"
-      },
-      "title": {
-        "ar": "إطلاق Keyrings وTextOrca: تقنية علامة مائية ومعماري كشف متطوران مع التفكيك التخميني",
-        "en": "Keyrings and TextOrca: A Diversity-Preserving, Distortion-Free Watermark and a Stronger Detector, Served Under Speculative Decoding"
-      },
-      "summary": {
-        "ar": "أعلنت شركة ميسترال إيه آي (Mistral AI) عن Keyrings وTextOrca، وهما تقنية علامة مائية تحافظ على التنوع وخالية من التشوه بالإضافة إلى كشف أقوى، ويتم تقديمها باستخدام تقنية التفكيك التخميني.",
-        "en": "Mistral AI announced Keyrings and TextOrca, a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding."
-      },
-      "fullText": {
-        "ar": [
-          "أعلنت شركة ميسترال إيه آي (Mistral AI) عن نظام Keyrings وTextOrca.",
-          "يقدم هذا النظام علامة مائية تحافظ على التنوع وخالية من التشوه إلى جانب كشف أقوى.",
-          "يتم تقديم هذه الخدمات باستخدام تقنية التفكيك التخميني."
-        ],
-        "en": [
-          "Mistral AI announced Keyrings and TextOrca.",
-          "The release features a diversity-preserving, distortion-free watermark alongside a stronger detector.",
-          "These features are served under speculative decoding."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "تقنية علامة مائية تحافظ على التنوع وخالية من التشوه (Keyrings وTextOrca)",
-          "نظام كشف أقوى للعلامات المائية",
-          "تقديم الخدمات تحت تقنية التفكيك التخميني"
-        ],
-        "en": [
-          "Diversity-preserving, distortion-free watermark (Keyrings and TextOrca)",
-          "A stronger detector for watermarking",
-          "Served under speculative decoding"
         ]
       }
     }
