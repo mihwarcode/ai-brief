@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T11:16:31Z",
+  "last_updated": "2026-12-23T18:50:52Z",
   "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -13,6 +13,48 @@
     "Meta"
   ],
   "articles": [
+    {
+      "id": "openai-animating-worlds-2026-12-23",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-23",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/animating-worlds",
+      "category": {
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
+      },
+      "title": {
+        "ar": "تحريك العوالم",
+        "en": "Animating worlds"
+      },
+      "summary": {
+        "ar": "نظرة أعمق على كيفية استخدام الفنانين للذكاء الاصطناعي لإنشاء وتحسين رسوم متحركة قابلة للتعديل بالكامل.",
+        "en": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+      },
+      "fullText": {
+        "ar": [
+          "أصدرت شركة OpenAI معاينة أعمق حول كيفية استخدام الفنانين للذكاء الاصطناعي.",
+          "تتيح التقنية للمستخدمين إنشاء وتحسين رسوم متحركة قابلة للتعديل بالكامل."
+        ],
+        "en": [
+          "OpenAI released a deeper preview of how artists can use AI.",
+          "The technology allows users to create and refine fully editable animations."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "معاينة جديدة لاستخدام الفنانين للذكاء الاصطناعي",
+          "إنشاء وتحسين رسوم متحركة قابلة للتعديل بالكامل"
+        ],
+        "en": [
+          "New preview for artists using AI",
+          "Creation and refinement of fully editable animations"
+        ]
+      }
+    },
     {
       "id": "openai-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-2026-12-22",
       "companyId": "openai",
@@ -3430,56 +3472,6 @@
         ],
         "en": [
           "Launch of the Hugging Face Memo Series"
-        ]
-      }
-    },
-    {
-      "id": "cloudflare-a-year-in-milliseconds-2026-radar-year-in-review-2026-12-16",
-      "companyId": "cloudflare",
-      "companyName": "Cloudflare",
-      "tier": 2,
-      "importance": 84,
-      "date": "2026-12-16",
-      "officialDomain": "blog.cloudflare.com",
-      "officialUrl": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-      "category": {
-        "ar": "الأمن السيبراني وتجارة الإنترنت",
-        "en": "Cybersecurity & Internet Traffic"
-      },
-      "title": {
-        "ar": "ملخص عام 2026: نظرة على تقرير رادار من كلاودفلير",
-        "en": "A year in milliseconds: 2026 Radar Year in Review"
-      },
-      "summary": {
-        "ar": "أصدرت كلاودفلير تقرير رادار لعام 2026، والذي أظهر تحولاً في حركة الإنترنت حيث أصبحت الروبوتات تشكل أغلبية طلبات HTML، وتأثر حركة المرور العالمية بنهائي كأس العالم، وتوسع نطاق ستارلينك لتشمل مناطق نائية، فضلاً عن زيادة مستوى أمان الإنترنت.",
-        "en": "Cloudflare published its 2026 Radar Year in Review, highlighting that bots became the majority of HTML requests, global traffic shifted due to a World Cup final, Starlink expanded to remote regions, and overall internet security improved."
-      },
-      "fullText": {
-        "ar": [
-          "أصبحت الروبوتات تمثل الأغلبية من إجمالي طلبات صفحات HTML على شبكة الإنترنت.",
-          "تسبب نهائي كأس العالم في تحريك وتغيير أنماط حركة المرور العالمية عبر الإنترنت.",
-          "وصلت خدمة ستارلينك إلى المناطق النائية في شتى أنحاء العالم.",
-          "شهد الإنترنت مستويات أعلى من الأمان خلال العام."
-        ],
-        "en": [
-          "Bots became the majority of HTML requests on the internet.",
-          "A World Cup final caused shifts in global internet traffic.",
-          "Starlink reached remote corners of the map.",
-          "The internet became more secure over the course of the year."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "الروبوتات تشكل أغلبية طلبات HTML",
-          "تأثر حركة المرور العالمية ببطولة كأس العالم",
-          "توسيع تغطية ستارلينك للمناطق النائية",
-          "تعزيز أمان الإنترنت بشكل عام"
-        ],
-        "en": [
-          "Bots became the majority of HTML requests",
-          "World Cup final impacted global traffic",
-          "Starlink expanded to remote areas",
-          "Overall improvement in internet security"
         ]
       }
     }
