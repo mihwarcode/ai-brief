@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T18:58:45Z",
+  "last_updated": "2026-12-23T00:15:36Z",
   "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -13,6 +13,94 @@
     "Meta"
   ],
   "articles": [
+    {
+      "id": "openai-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-2026-12-22",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-22",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/chatgpt-financial-services-updates",
+      "category": {
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
+      },
+      "title": {
+        "ar": "تحديث ChatGPT للخدمات المالية يصبح أكثر ذكاءً مع نموذج GPT-6.3 Astra",
+        "en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+      },
+      "summary": {
+        "ar": "أعلنت OpenAI عن إصدار جديد من ChatGPT للخدمات المالية مدعوم بنموذج GPT-6.3 Astra، والذي يتضمن قدرات استدلال مالي أقوى، وبححثاً مالياً محسناً، وأدوات لفحص الشركات، وبيانات مالية موسعة.",
+        "en": "OpenAI has announced the new ChatGPT for Financial Services powered by GPT-6.3 Astra, featuring stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+      },
+      "fullText": {
+        "ar": [
+          "أعلنت شركة OpenAI عن إطلاق إصدار جديد من ChatGPT المخصص للخدمات المالية مدعوم بنموذج GPT-6.3 Astra.",
+          "يقدم التحديث الجديد قدرات استدلال مالي أقوى وبحثاً مالياً محسناً، بالإضافة إلى أدوات متخصصة لفحص الشركات وبيانات مالية موسعة."
+        ],
+        "en": [
+          "OpenAI announced the launch of the new ChatGPT for Financial Services powered by the GPT-6.3 Astra model.",
+          "The new update introduces stronger financial reasoning, improved financial search, specialized company screening tools, and expanded financial data."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "استدلال مالي أقوى",
+          "بحث مالي محسّن",
+          "أدوات فحص الشركات",
+          "بيانات مالية موسعة"
+        ],
+        "en": [
+          "Stronger financial reasoning",
+          "Improved financial search",
+          "Company screening tools",
+          "Expanded financial data"
+        ]
+      }
+    },
+    {
+      "id": "openai-an-update-on-openai-s-approach-to-safety-cases-2026-12-22",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-22",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/openai-safety-cases-update",
+      "category": {
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
+      },
+      "title": {
+        "ar": "تحديث حول نهج OpenAI تجاه حالات الأمان",
+        "en": "An update on OpenAI’s approach to safety cases"
+      },
+      "summary": {
+        "ar": "تستخدِم OpenAI حالات الأمان لتحديد موعد بدء أو إيقاف عملية التدريب مؤقتاً، حيث توضح الشركة كيفية تقييم الفرق لمسائل المحاذاة والاحتواء والمراقبة.",
+        "en": "OpenAI uses safety cases to decide when to start or pause a training run, explaining how teams assess alignment, containment, and monitoring."
+      },
+      "fullText": {
+        "ar": [
+          "تستخدم OpenAI حالات الأمان لاتخاذ قرار بشأن بدء أو إيقاف عملية التدريب مؤقتاً.",
+          "توضح الشركة كيف تقوم فرق العمل بتقييم جوانب المحاذاة والاحتواء والمراقبة."
+        ],
+        "en": [
+          "OpenAI uses safety cases to decide when to start or pause a training run.",
+          "The company explains how teams assess alignment, containment, and monitoring."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "استخدام حالات الأمان لتنظيم عمليات التدريب",
+          "تقييم المحاذاة والاحتواء والمراقبة من قبل الفرق"
+        ],
+        "en": [
+          "Using safety cases to regulate training runs",
+          "Assessment of alignment, containment, and monitoring by teams"
+        ]
+      }
+    },
     {
       "id": "openai-opening-an-openai-office-in-canada-2026-12-22",
       "companyId": "openai",
@@ -2666,6 +2754,52 @@
       }
     },
     {
+      "id": "cloudflare-introducing-autonomous-waf-the-attack-is-in-the-pattern-2026-12-22",
+      "companyId": "cloudflare",
+      "companyName": "Cloudflare",
+      "tier": 2,
+      "importance": 84,
+      "date": "2026-12-22",
+      "officialDomain": "blog.cloudflare.com",
+      "officialUrl": "https://blog.cloudflare.com/autonomous-waf/",
+      "category": {
+        "ar": "الأمن السيبراني",
+        "en": "Cybersecurity"
+      },
+      "title": {
+        "ar": "تقديم جدار حماية التطبيقات الوراثي المستقل: الهجوم يكمن في النمط",
+        "en": "Introducing Autonomous WAF: The attack is in the pattern"
+      },
+      "summary": {
+        "ar": "أعلنت شركة كلاودفلير عن جدار حماية التطبيقات المستقل (Autonomous WAF) الذي يراقب سلوك حركة المرور لاكتشاف هجمات الوكلاء الذكيين والتوصية بقواعد لصدها.",
+        "en": "Cloudflare has introduced Autonomous WAF, which monitors traffic behavior to detect AI agent attacks and recommend rules to stop them."
+      },
+      "fullText": {
+        "ar": [
+          "تقوم وكلاء الذكاء الاصطناعي بفحص التطبيقات بطلبات تبدو غير ضارة عند أخذ كل طلب على حدة.",
+          "يقوم جدار حماية التطبيقات المستقل بمراقبة كيفية سلوك حركة المرور في المنطقة على مدار دقائق، ويكتشف حملات الهجوم والشذوذ، ويوصي بقاعدة لإيقافها.",
+          "الخدمة متاحة حالياً في نسخة تجريبية مغلقة وستكون ميزة اختيارية في جدار حماية التطبيقات من كلاودفلير."
+        ],
+        "en": [
+          "AI agents probe applications with requests that look harmless one at a time.",
+          "Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them.",
+          "It is available in closed beta and will be an optional feature of Cloudflare WAF."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "مراقبة سلوك حركة المرور على مدار الدقائق لاكتشاف الهجمات الشاذة.",
+          "التوصية بقواعد أمان تلقائية لصد حملات الوكلاء الذكيين.",
+          "متوفر حالياً في نسخة تجريبية مغلقة كميزة اختيارية."
+        ],
+        "en": [
+          "Monitors traffic behavior over minutes to detect anomalous attacks.",
+          "Recommends automatic security rules to stop AI agent campaigns.",
+          "Currently available in closed beta as an optional feature."
+        ]
+      }
+    },
+    {
       "id": "cloudflare-how-we-built-udp-flood-protection-for-cloudflare-realtime-2026-12-22",
       "companyId": "cloudflare",
       "companyName": "Cloudflare",
@@ -3346,132 +3480,6 @@
           "World Cup final impacted global traffic",
           "Starlink expanded to remote areas",
           "Overall improvement in internet security"
-        ]
-      }
-    },
-    {
-      "id": "cloudflare-so-much-crawling-goes-to-waste-we-looked-at-how-to-make-it-s-2026-12-16",
-      "companyId": "cloudflare",
-      "companyName": "Cloudflare",
-      "tier": 2,
-      "importance": 84,
-      "date": "2026-12-16",
-      "officialDomain": "blog.cloudflare.com",
-      "officialUrl": "https://blog.cloudflare.com/crawler-waste-freshness/",
-      "category": {
-        "ar": "الذكاء الاصطناعي وتكنولوجيا الويب",
-        "en": "AI & Web Technology"
-      },
-      "title": {
-        "ar": "معالجة هدر عمليات الزحف عبر الويب وجعلها أكثر ذكاءً",
-        "en": "So much crawling goes to waste. We looked at how to make it smarter."
-      },
-      "summary": {
-        "ar": "أظهر قياس جديد من كلاودفلير أن نحو ثلث طلبات الزحف على الويب تعيد جلب محتوى يمتلكه الزاحف بالفعل، مما يسلط الضوء على أسباب حدوث ذلك وكيفية مساعدة الزحف على العودة فقط عند تغير المحتوى.",
-        "en": "A new measurement by Cloudflare shows that about one in three crawler requests fetches content the crawler already has, highlighting why this happens and how to help crawlers return only when content changes."
-      },
-      "fullText": {
-        "ar": [
-          "أظهرت قياسات جديدة أن حوالي واحد من كل ثلاثة طلبات زحف يجلب محتوى يمتلكه الزاحف بالفعل.",
-          "تم تحليل أسباب حدوث هذا الهدر في عمليات الزحف وبحث السبل الكفيلة بمساعدة الزحف للعودة حصرياً عند حدوث تغييرات في المحتوى."
-        ],
-        "en": [
-          "New measurements show that about one in three crawler requests fetches something the crawler already has.",
-          "Cloudflare examined why this happens and what would help crawlers come back only when something has changed."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "حوالي ثلث طلبات الزحف على الويب تعتبر هداراً لأنها تجلب بيانات مكررة.",
-          "الحاجة لعودة الزواحف فقط عند تغير المحتوى لتحسين الكفاءة."
-        ],
-        "en": [
-          "About one in three crawler requests fetches already existing content.",
-          "Aims to help crawlers return only when content changes for better efficiency."
-        ]
-      }
-    },
-    {
-      "id": "cloudflare-oidc-workers-bindings-2026-12-16",
-      "companyId": "cloudflare",
-      "companyName": "Cloudflare",
-      "tier": 2,
-      "importance": 83,
-      "date": "2026-12-16",
-      "officialDomain": "blog.cloudflare.com",
-      "officialUrl": "https://blog.cloudflare.com/oidc-workers-bindings/",
-      "category": {
-        "ar": "أمن الوكلاء والسحابة",
-        "en": "Cloud & AI Security"
-      },
-      "title": {
-        "ar": "Cloudflare تطلق OIDC bindings لمصادقة Workers مع OpenAI وAnthropic دون مفاتيح ثابتة",
-        "en": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers"
-      },
-      "summary": {
-        "ar": "تتيح الميزة الجديدة مصادقة تطبيقات Cloudflare Workers مع AWS وGoogle Cloud وAnthropic وOpenAI دون أي مفاتيح ثابتة ودون كشف رموز OIDC أو رموز الوصول للشيفرة أو السجلات.",
-        "en": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies."
-      },
-      "fullText": {
-        "ar": [
-          "كشفت Cloudflare عن ميزة OIDC bindings لبيئة Workers، ما يسمح للمطورين بمصادقة تطبيقاتهم ووكلائهم مع مزودي السحابة والذكاء الاصطناعي مثل AWS وGoogle Cloud وAnthropic وOpenAI.",
-          "تعالج الميزة مخاطر تسريب الأسرار عبر إلغاء الحاجة للمفاتيح الثابتة وعدم كشف رموز OIDC JWT أو رموز الوصول القصيرة الأجل للشيفرة البرمجية أو السجلات أو الاعتماديات."
-        ],
-        "en": [
-          "Cloudflare introduced OIDC bindings for Workers, enabling zero-static-key authentication to AWS, Google Cloud, Anthropic, and OpenAI.",
-          "By keeping OIDC JWTs and short-lived access tokens out of application code, logs, and dependencies, the design prevents accidental token leakage."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "مصادقة مباشرة مع AWS وGoogle Cloud وAnthropic وOpenAI دون مفاتيح ثابتة.",
-          "عزل كامل لرموز OIDC عن الشيفرة البرمجية والسجلات والاعتماديات."
-        ],
-        "en": [
-          "Zero static keys for AWS, Google Cloud, Anthropic, and OpenAI.",
-          "Keeps OIDC JWTs and short-lived tokens hidden from code, logs, and dependencies."
-        ]
-      }
-    },
-    {
-      "id": "huggingface-nvidia-kumo-labs-tabular-language-prediction-model-brings-ta-2026-12-15",
-      "companyId": "huggingface",
-      "companyName": "Hugging Face",
-      "tier": 2,
-      "importance": 86,
-      "date": "2026-12-15",
-      "officialDomain": "huggingface.co",
-      "officialUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "category": {
-        "ar": "الذكاء الاصطناعي",
-        "en": "Artificial Intelligence"
-      },
-      "title": {
-        "ar": "نموذج التنبؤ اللغوي للبيانات الجدولية من NVIDIA و Kumo-Labs يجلب التعلم ضمن السياق للنماذج اللغوية الكبيرة",
-        "en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
-      },
-      "summary": {
-        "ar": "أعلنت Hugging Face عن إطلاق نموذج التنبؤ اللغوي للبيانات الجدولية من NVIDIA و Kumo-Labs، والذي يتيح ميزة التعلم ضمن السياق للبيانات الجدولية في النماذج اللغوية الكبيرة.",
-        "en": "Hugging Face announced the NVIDIA Kumo-Labs Tabular Language Prediction Model, which brings tabular in-context learning capabilities to Large Language Models."
-      },
-      "fullText": {
-        "ar": [
-          "أعلنت Hugging Face عن نموذج التنبؤ اللغوي للبيانات الجدولية الناتج عن التعاون بين NVIDIA و Kumo-Labs.",
-          "يجلب هذا النموذج الجديد قدرات التعلم ضمن السياق (In-Context Learning) الخاصة بالبيانات الجدولية إلى النماذج اللغوية الكبيرة (LLMs)."
-        ],
-        "en": [
-          "Hugging Face announced the NVIDIA Kumo-Labs Tabular Language Prediction Model resulting from collaboration between NVIDIA and Kumo-Labs.",
-          "This new model brings tabular in-context learning capabilities to Large Language Models (LLMs)."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "إطلاق نموذج التنبؤ اللغوي للبيانات الجدولية من NVIDIA و Kumo-Labs عبر منصة Hugging Face.",
-          "دمج قدرات التعلم ضمن السياق للبيانات الجدولية في النماذج اللغوية الكبيرة."
-        ],
-        "en": [
-          "Launch of the NVIDIA Kumo-Labs Tabular Language Prediction Model via Hugging Face.",
-          "Integration of tabular in-context learning capabilities into Large Language Models."
         ]
       }
     }
