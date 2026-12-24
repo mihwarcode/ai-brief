@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T18:50:52Z",
+  "last_updated": "2026-12-24T00:04:07Z",
   "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -2754,6 +2754,48 @@
       }
     },
     {
+      "id": "cloudflare-beyond-prefill-decode-scaling-open-weight-multimodal-llms-wi-2026-12-23",
+      "companyId": "cloudflare",
+      "companyName": "Cloudflare",
+      "tier": 2,
+      "importance": 84,
+      "date": "2026-12-23",
+      "officialDomain": "blog.cloudflare.com",
+      "officialUrl": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "category": {
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
+      },
+      "title": {
+        "ar": "تجاوز نموذج التضمين وفك التشفير: توسيع نطاق نماذج اللغات الكبيرة متعددة الوسائط ذات الأوزان المفتوحة عبر تفكيك TEPD",
+        "en": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation"
+      },
+      "summary": {
+        "ar": "أعلنت Cloudflare عن تفكيك أداة الترميز الرامز ورؤية الكمبيوتر لتمكين توجيه أكثر كفاءة وإنتاجية أعلى في خدمة نماذج اللغات الكبيرة متعددة الوسائط على نطاق واسع.",
+        "en": "Cloudflare announced the disaggregation of the tokenizer and vision encoder to enable more efficient routing and greater throughput when serving multimodal LLMs at scale."
+      },
+      "fullText": {
+        "ar": [
+          "فصل نموذج التضمين وفك التشفير القياسي لا يكفي لخدمة نماذج اللغات الكبيرة متعددة الوسائط على نطاق واسع.",
+          "قامت Cloudflare بتفكيك أداة الترميز ورؤية الكمبيوتر لتمكين توجيه أكثر كفاءة وتحقيق إنتاجية أعلى."
+        ],
+        "en": [
+          "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale.",
+          "Cloudflare disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "قصور التفكيك القياسي لنموذج التضمين وفك التشفير عند خدمة النماذج متعددة الوسائط.",
+          "تفكيك أداة الترميز ورؤية الكمبيوتر لتحسين التوجيه وزيادة الإنتاجية."
+        ],
+        "en": [
+          "Standard prefill-decode disaggregation falls short at scale.",
+          "Disaggregation of the tokenizer and vision encoder enables efficient routing and greater throughput."
+        ]
+      }
+    },
+    {
       "id": "mistral-mistral-discovery-frontier-ai-in-the-hands-of-scientists-2026-12-22",
       "companyId": "mistral",
       "companyName": "Mistral AI",
@@ -3434,44 +3476,6 @@
         "en": [
           "Major v1.0.0 release of Hugging Face’s tokenizers library.",
           "Focused on speed, correctness, and broad portability."
-        ]
-      }
-    },
-    {
-      "id": "huggingface-hugging-face-memo-series-2026-12-16",
-      "companyId": "huggingface",
-      "companyName": "Hugging Face",
-      "tier": 2,
-      "importance": 86,
-      "date": "2026-12-16",
-      "officialDomain": "huggingface.co",
-      "officialUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "category": {
-        "ar": "الذكاء الاصطناعي",
-        "en": "Artificial Intelligence"
-      },
-      "title": {
-        "ar": "سلسلة مذكرات هوغين فيس",
-        "en": "Hugging Face Memo Series"
-      },
-      "summary": {
-        "ar": "أعلنت شركة هوغين فيس عن إطلاق سلسلة مذكرات هوغين فيس.",
-        "en": "Hugging Face has announced the launch of the Hugging Face Memo Series."
-      },
-      "fullText": {
-        "ar": [
-          "أعلنت شركة هوغين فيس عن إطلاق سلسلة مذكرات هوغين فيس."
-        ],
-        "en": [
-          "Hugging Face announced the release of the Hugging Face Memo Series."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "إطلاق سلسلة مذكرات هوغين فيس"
-        ],
-        "en": [
-          "Launch of the Hugging Face Memo Series"
         ]
       }
     }
