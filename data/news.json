@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T00:04:07Z",
+  "last_updated": "2026-12-24T11:15:27Z",
   "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -13,6 +13,44 @@
     "Meta"
   ],
   "articles": [
+    {
+      "id": "openai-a-sonnet-for-another-machine-2026-12-23",
+      "companyId": "openai",
+      "companyName": "OpenAI",
+      "tier": 1,
+      "importance": 98,
+      "date": "2026-12-23",
+      "officialDomain": "openai.com",
+      "officialUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "category": {
+        "ar": "تحديث رسمي",
+        "en": "Official Update"
+      },
+      "title": {
+        "ar": "A Sonnet for Another Machine",
+        "en": "A Sonnet for Another Machine"
+      },
+      "summary": {
+        "ar": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+        "en": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+      },
+      "fullText": {
+        "ar": [
+          "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+        ],
+        "en": [
+          "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "A Sonnet for Another Machine"
+        ],
+        "en": [
+          "A Sonnet for Another Machine"
+        ]
+      }
+    },
     {
       "id": "openai-animating-worlds-2026-12-23",
       "companyId": "openai",
@@ -3434,48 +3472,6 @@
         "en": [
           "Mapping the AI evaluation ecosystem",
           "Focusing on expertise, access, and openness"
-        ]
-      }
-    },
-    {
-      "id": "huggingface-tokenizers-v1-2026-12-16",
-      "companyId": "huggingface",
-      "companyName": "Hugging Face",
-      "tier": 2,
-      "importance": 88,
-      "date": "2026-12-16",
-      "officialDomain": "huggingface.co",
-      "officialUrl": "https://huggingface.co/blog/tokenizers-v1-release",
-      "category": {
-        "ar": "أدوات المطورين مفتوحة المصدر",
-        "en": "Open-Source Tooling"
-      },
-      "title": {
-        "ar": "Hugging Face تطلق الإصدار tokenizers v1.0.0 بأداء أسرع ودقة أعلى",
-        "en": "tokenizers v1.0.0: Faster. Correct. Everywhere."
-      },
-      "summary": {
-        "ar": "أعلنت Hugging Face عبر مدونتها الرسمية عن إطلاق الإصدار الرئيسي tokenizers v1.0.0 لتحسين سرعة وصحة وتوافق معالجة الرموز (Tokenization) عبر البيئات المختلفة.",
-        "en": "Hugging Face officially released tokenizers v1.0.0, focusing on speed, correctness, and portability across environments."
-      },
-      "fullText": {
-        "ar": [
-          "أطلقت Hugging Face الإصدار الرئيسي v1.0.0 من مكتبة tokenizers المفتوحة المصدر، وهي إحدى الركائز الأساسية في تشغيل وتدريب نماذج اللغة الكبيرة.",
-          "يركّز الإصدار الجديد وفق الإعلان الرسمي على ثلاثة محاور: السرعة، وصحة النتائج، والعمل بسلاسة في جميع البيئات."
-        ],
-        "en": [
-          "Hugging Face announced the v1.0.0 milestone release of its open-source tokenizers library, a core component in modern LLM training and inference.",
-          "The release emphasizes faster performance, correctness, and cross-environment availability."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "وصول مكتبة tokenizers إلى الإصدار الرئيسي المستقر v1.0.0.",
-          "تحسينات متركزة حول السرعة وصحة التقطيع والتوافق عبر المنصات."
-        ],
-        "en": [
-          "Major v1.0.0 release of Hugging Face’s tokenizers library.",
-          "Focused on speed, correctness, and broad portability."
         ]
       }
     }
