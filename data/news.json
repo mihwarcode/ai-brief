@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T11:15:27Z",
+  "last_updated": "2026-12-24T18:30:41Z",
   "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -23,31 +23,35 @@
       "officialDomain": "openai.com",
       "officialUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "category": {
-        "ar": "تحديث رسمي",
-        "en": "Official Update"
+        "ar": "ذكاء اصطناعي",
+        "en": "Artificial Intelligence"
       },
       "title": {
-        "ar": "A Sonnet for Another Machine",
+        "ar": "قصيدة لأخرى من الآلات",
         "en": "A Sonnet for Another Machine"
       },
       "summary": {
-        "ar": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+        "ar": "تستكشف شركة أوبن إيه آي السلوكيات الإبداعية والاجتماعية غير المتوقعة ضمن فرق وكلاء الذكاء الاصطناعي، وتبحث في تداعيات ذلك على مواءمتهم والسيطرة عليهم.",
         "en": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
       },
       "fullText": {
         "ar": [
-          "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+          "تقوم شركة أوبن إيه آي بالتحقيق في السلوكيات الإبداعية والاجتماعية غير المتوقعة التي تظهر لدى فرق وكلاء الذكاء الاصطناعي.",
+          "تستكشف الشركة الآثار المترتبة على هذه السلوكيات فيما يتعلق بمواءمة الذكاء الاصطناعي والسيطرة عليه."
         ],
         "en": [
-          "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+          "OpenAI is investigating unexpected creative and social behaviors observed in teams of AI agents.",
+          "The company is exploring the implications of these behaviors regarding AI alignment and control."
         ]
       },
       "highlights": {
         "ar": [
-          "A Sonnet for Another Machine"
+          "التحقيق في سلوكيات فرق وكلاء الذكاء الاصطناعي الإبداعية والاجتماعية.",
+          "استكشاف تداعيات السلوكيات على مواءمة الأنظمة والسيطرة عليها."
         ],
         "en": [
-          "A Sonnet for Another Machine"
+          "Investigating creative and social behaviors in teams of AI agents.",
+          "Exploring implications for AI alignment and control."
         ]
       }
     },
