@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T05:45:36Z",
+  "last_updated": "2026-12-25T15:34:45Z",
   "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -13,6 +13,54 @@
     "Meta"
   ],
   "articles": [
+    {
+      "id": "deepseek-search-api-now-supports-image-search-2026-12-25",
+      "companyId": "deepseek",
+      "companyName": "DeepSeek",
+      "tier": 1,
+      "importance": 95,
+      "date": "2026-12-25",
+      "officialDomain": "api-docs.deepseek.com",
+      "officialUrl": "https://api-docs.deepseek.com/updates#search-api-now-supports-image-search",
+      "category": {
+        "ar": "ذكاء اصطناعي",
+        "en": "Artificial Intelligence"
+      },
+      "title": {
+        "ar": "واجهة برمجة تطبيقات البحث تدعم الآن البحث عن الصور",
+        "en": "Search API now supports image search"
+      },
+      "summary": {
+        "ar": "أعلنت شركة ديب سيك عن دعم واجهة برمجة تطبيقات البحث لخاصية البحث عن الصور، مدعومة بمحرك البحث الخاص بالشركة.",
+        "en": "DeepSeek announced that its Search API now supports image search, powered by the company's in-house search engine."
+      },
+      "fullText": {
+        "ar": [
+          "تدعم واجهة برمجة تطبيقات البحث (Search API) الآن البحث عن الصور، مدعومة بمحرك البحث الخاص بشركة ديب سيك.",
+          "تتيح الميزة البحث عن الصور باستخدام النص، أو العثور على صور مشابهة باستخدام صورة للاستعلام، اختيارياً مع وصف نصي ومنطقة محددة من الصورة للبحث.",
+          "تحتوي النتائج على صور ونص، ويتم محاسبة خدمة البحث عن الصور بنفس معدل البحث النصي.",
+          "يمكن الاطلاع على دليل البحث عبر الويب لمزيد من التفاصيل."
+        ],
+        "en": [
+          "The Search API now supports image search, powered by DeepSeek's in-house search engine.",
+          "Users can search images with text, or find similar images with a query image, optionally with a text description and a region of the image to search.",
+          "Results contain images and text, and image search is billed at the same rate as text search.",
+          "See the Web Search guide for details."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "إطلاق ميزة البحث عن الصور في واجهة برمجة تطبيقات البحث من ديب سيك.",
+          "إمكانية البحث بالنصوص أو الصور المشابهة مع خيارات التحديد.",
+          "حساب تكلفة البحث عن الصور بنفس معدل البحث النصي."
+        ],
+        "en": [
+          "Launch of image search in DeepSeek's Search API.",
+          "Ability to search using text or similar images with region selection options.",
+          "Image search is billed at the same rate as text search."
+        ]
+      }
+    },
     {
       "id": "openai-a-sonnet-for-another-machine-2026-12-23",
       "companyId": "openai",
@@ -3434,48 +3482,6 @@
         "en": [
           "Release of Granite Switch 4.1.2",
           "Augmenting frontier models with Granite Switch"
-        ]
-      }
-    },
-    {
-      "id": "huggingface-mapping-the-ai-evaluation-ecosystem-expertise-access-and-ope-2026-12-17",
-      "companyId": "huggingface",
-      "companyName": "Hugging Face",
-      "tier": 2,
-      "importance": 86,
-      "date": "2026-12-17",
-      "officialDomain": "huggingface.co",
-      "officialUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "category": {
-        "ar": "الذكاء الاصطناعي",
-        "en": "Artificial Intelligence"
-      },
-      "title": {
-        "ar": "رسم خريطة بيئة تقييم الذكاء الاصطناعي: الخبرة والوصول والانفتاح",
-        "en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
-      },
-      "summary": {
-        "ar": "أعلنت شركة هاغينغ فيس عن رسم خريطة لبيئة تقييم الذكاء الاصطناعي مع التركيز على الخبرة والوصول والانفتاح.",
-        "en": "Hugging Face announced the mapping of the AI evaluation ecosystem, focusing on expertise, access, and openness."
-      },
-      "fullText": {
-        "ar": [
-          "رسم خريطة بيئة تقييم الذكاء الاصطناعي: الخبرة والوصول والانفتاح.",
-          "تسلط هذه المبادرة الضوء على جوانب الخبرة والوصول والانفتاح في مجال تقييم أنظمة الذكاء الاصطناعي."
-        ],
-        "en": [
-          "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness.",
-          "This initiative highlights the aspects of expertise, access, and openness within the field of AI systems evaluation."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "رسم خريطة بيئة تقييم الذكاء الاصطناعي",
-          "التركيز على الخبرة والوصول والانفتاح"
-        ],
-        "en": [
-          "Mapping the AI evaluation ecosystem",
-          "Focusing on expertise, access, and openness"
         ]
       }
     }
