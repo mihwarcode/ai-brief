@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T05:00:35Z",
+  "last_updated": "2026-12-27T15:12:26Z",
   "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -13,6 +13,48 @@
     "Meta"
   ],
   "articles": [
+    {
+      "id": "google-dedicated-cryptanalysis-safeguards-for-gemini-2026-12-27",
+      "companyId": "google",
+      "companyName": "Google",
+      "tier": 1,
+      "importance": 97,
+      "date": "2026-12-27",
+      "officialDomain": "deepmind.google",
+      "officialUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "category": {
+        "ar": "الأمن السيبراني الذكاء الاصطناعي",
+        "en": "AI Cybersecurity"
+      },
+      "title": {
+        "ar": "ضمانات تحليل التشفير المخصصة لنموذج جيميني",
+        "en": "Dedicated cryptanalysis safeguards for Gemini"
+      },
+      "summary": {
+        "ar": "أعلنت جوجل عن توفير ضمانات مخصصة لتحليل التشفير لنموذج جيميني لتعزيز الأمان.",
+        "en": "Google announced dedicated cryptanalysis safeguards for Gemini to enhance security."
+      },
+      "fullText": {
+        "ar": [
+          "أعلنت جوجل عن تقديم ضمانات تحليل تشفير مخصصة لنموذج جيميني.",
+          "تهدف هذه الإجراءات إلى تعزيز أمان وحماية بيانات المستخدمين المرتبطة بالنموذج."
+        ],
+        "en": [
+          "Google has announced dedicated cryptanalysis safeguards for Gemini.",
+          "These measures aim to enhance security and protect user data associated with the model."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "ضمانات تشفير مخصصة لنموذج جيميني",
+          "تعزيز الأمان والحماية بواسطة جوجل"
+        ],
+        "en": [
+          "Dedicated cryptanalysis safeguards for Gemini",
+          "Enhanced security and protection by Google"
+        ]
+      }
+    },
     {
       "id": "deepseek-search-api-now-supports-image-search-2026-12-25",
       "companyId": "deepseek",
@@ -3440,48 +3482,6 @@
         "en": [
           "Added segmentation for Molmo 3",
           "Supported text-free pointing within vLLM"
-        ]
-      }
-    },
-    {
-      "id": "huggingface-granite-switch-4-1-2-augmenting-frontier-models-with-granite-2026-12-17",
-      "companyId": "huggingface",
-      "companyName": "Hugging Face",
-      "tier": 2,
-      "importance": 86,
-      "date": "2026-12-17",
-      "officialDomain": "huggingface.co",
-      "officialUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "category": {
-        "ar": "ذكاء اصطناعي",
-        "en": "Artificial Intelligence"
-      },
-      "title": {
-        "ar": "إصدار Granite Switch 4.1.2: تعزيز النماذج الرائدة باستخدام Granite Switch",
-        "en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
-      },
-      "summary": {
-        "ar": "أعلنت هักينغ فايس (Hugging Face) عن إطلاق تحديث Granite Switch 4.1.2 الذي يهدف إلى تعزيز النماذج الرائدة.",
-        "en": "Hugging Face announced the release of Granite Switch 4.1.2, aimed at augmenting frontier models using Granite Switch."
-      },
-      "fullText": {
-        "ar": [
-          "أعلنت هักينغ فايس عن إصدار Granite Switch 4.1.2.",
-          "يركز هذا الإصدار على تعزيز النماذج الرائدة باستخدام تقنية Granite Switch."
-        ],
-        "en": [
-          "Hugging Face announced the release of Granite Switch 4.1.2.",
-          "This release focuses on augmenting frontier models with Granite Switch."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "إطلاق الإصدار Granite Switch 4.1.2",
-          "تعزيز النماذج الرائدة باستخدام تقنية Granite Switch"
-        ],
-        "en": [
-          "Release of Granite Switch 4.1.2",
-          "Augmenting frontier models with Granite Switch"
         ]
       }
     }
