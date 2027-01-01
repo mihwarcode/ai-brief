@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T16:08:53Z",
+  "last_updated": "2027-01-01T01:17:30Z",
   "agent_version": "1.3.0",
   "verification_policy": "100% official company domains only",
   "priority_companies": [
@@ -3010,6 +3010,48 @@
       }
     },
     {
+      "id": "huggingface-agentic-resource-discovery-1-0-and-banyan-connecting-agents--2026-12-30",
+      "companyId": "huggingface",
+      "companyName": "Hugging Face",
+      "tier": 2,
+      "importance": 86,
+      "date": "2026-12-30",
+      "officialDomain": "huggingface.co",
+      "officialUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+      "category": {
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
+      },
+      "title": {
+        "ar": "إطلاق اكتشاف الموارد الموجهة للوكلاء 1.0 وبانيان: ربط الوكلاء بالبيانات المفتوحة في العالم",
+        "en": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data"
+      },
+      "summary": {
+        "ar": "أعلنت شركة هاغينغ فايس عن إطلاق 'اكتشاف الموارد الموجهة للوكلاء 1.0' ونظام 'بانيان'، بهدف ربط وكلاء الذكاء الاصطناعي بالبيانات المفتوحة حول العالم.",
+        "en": "Hugging Face announced the release of Agentic Resource Discovery 1.0 and Banyan, aimed at connecting AI agents to the world's open data."
+      },
+      "fullText": {
+        "ar": [
+          "أعلنت شركة هاغينغ فايس عن إطلاق 'اكتشاف الموارد الموجهة للوكلاء 1.0' ونظام 'بانيان'.",
+          "يهدف هذا الإطلاق إلى ربط وكلاء الذكاء الاصطناعي بالبيانات المفتوحة المتاحة في جميع أنحاء العالم."
+        ],
+        "en": [
+          "Hugging Face announced the release of Agentic Resource Discovery 1.0 and Banyan.",
+          "This release aims to connect AI agents to open data available around the world."
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "إطلاق اكتشاف الموارد الموجهة للوكلاء 1.0",
+          "تقديم نظام بانيان لربط الوكلاء بالبيانات المفتوحة"
+        ],
+        "en": [
+          "Launch of Agentic Resource Discovery 1.0",
+          "Introduction of Banyan to connect agents to open data"
+        ]
+      }
+    },
+    {
       "id": "cloudflare-beyond-prefill-decode-scaling-open-weight-multimodal-llms-wi-2026-12-23",
       "companyId": "cloudflare",
       "companyName": "Cloudflare",
@@ -3436,50 +3478,6 @@
           "Launch of the new Qwen4 harness adapters",
           "Use of a single LoRA adapter for efficient agentic coding",
           "Support for every reasoning level"
-        ]
-      }
-    },
-    {
-      "id": "cloudflare-observing-bgp-during-an-rpki-outage-2026-12-18",
-      "companyId": "cloudflare",
-      "companyName": "Cloudflare",
-      "tier": 2,
-      "importance": 84,
-      "date": "2026-12-18",
-      "officialDomain": "blog.cloudflare.com",
-      "officialUrl": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-      "category": {
-        "ar": "أمن الشبكات والأمن السيبراني",
-        "en": "Network Security and Cybersecurity"
-      },
-      "title": {
-        "ar": "مراقبة نظام توجيه الحدود (BGP) أثناء انقطاع بنية مفتاح المصادقة لتوجيه الإنترنت (RPKI)",
-        "en": "Observing BGP during an RPKI outage"
-      },
-      "summary": {
-        "ar": "في 18 نوفمبر 2026، أصدرت منظمة RIPE NCC شهادة جذر جديدة لبنية مفتاح المصادقة لتوجيه الإنترنت (RPKI) مما أدى إلى حدوث انقطاع لبعض الشبكات، ويستعرض هذا التقرير تأثير ذلك الانقطاع على نظام توجيه الحدود (BGP) ويقترح حلولاً تخفيفية للمستقبل.",
-        "en": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks, and this report examines how it impacted BGP and suggests future mitigations."
-      },
-      "fullText": {
-        "ar": [
-          "في 18 نوفمبر 2026، نشرت منظمة RIPE NCC شهادة جذر جديدة لبنية مفتاح المصادقة لتوجيه الإنترنت (RPKI) تسببت في حدوث انقطاع لبعض الشبكات.",
-          "تتناول هذه المراجعة تأثير هذا الانقطاع على نظام توجيه الحدود (BGP) وتقدم مقترحات لتخفيف هذه المشكلات في المستقبل."
-        ],
-        "en": [
-          "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks.",
-          "Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future."
-        ]
-      },
-      "highlights": {
-        "ar": [
-          "تاريخ الحدث: 18 نوفمبر 2026.",
-          "السبب: نشر شهادة جذر جديدة لبنية مفتاح المصادقة (RPKI) بواسطة RIPE NCC.",
-          "الأثر: حدوث انقطاع في بعض الشبكات وتأثر نظام توجيه الحدود (BGP)."
-        ],
-        "en": [
-          "Event Date: November 18, 2026.",
-          "Cause: RIPE NCC published a renewed RPKI Trust Anchor certificate.",
-          "Impact: Caused an RPKI outage for some networks and affected BGP."
         ]
       }
     }
